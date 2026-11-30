@@ -1,6 +1,192 @@
 {
- "generated_at": "2026-11-29 15:51",
+ "generated_at": "2026-11-30 16:53",
  "days": [
+  {
+   "date": "2026-11-30",
+   "papers": [
+    {
+     "id": "arxiv:2611.37700",
+     "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation",
+     "authors": [
+      "Haifeng Zhang",
+      "Yuchen Wang",
+      "Yuchen Bian",
+      "Ningze Qi",
+      "Shengze Xu",
+      "Qizhao Geng",
+      "Haoyang Luo",
+      "Hanbing Zhang",
+      "Qimai Yan",
+      "Zhexiong Wang",
+      "Zengxiang Huang",
+      "Rui Song",
+      "Jianjie Chen",
+      "Guangxin Yang",
+      "Junhan Sun",
+      "Qiaozhi Wang"
+     ],
+     "url": "https://arxiv.org/abs/2611.37700",
+     "abstract": "Embodied AI is moving toward long-horizon loco-manipulation and large-scale pretraining, yet such data are costly to collect on real robots, which calls for generating whole-home scenes and trajectories automatically in simulation. We present RoboHome, a whole-home simulation scene and data generation framework for embodied long-horizon loco-manipulation. Scene generation is constrained by robot loco-manipulation affordance: on real floorplans, it performs floorplan selection, room pre-layout, and joint asset-pose search, keeping assets at their original dimensions and checking robot traversal from the entrance. For data generation, a coding agent specifies the task goals and writes each task as a program, with generated videos providing human-like motion references; simulation ground truth, state rollback, and deterministic replay yield dynamically feasible long-horizon trajectories without human demonstrations. Over 60 generation attempts on 20 real floorplans, RoboHome saves a scene in 91.7% of the attempts, 28.3 and 43.3 percentage points more than Holodeck and EmbodiedGen V2; its functional completeness and layout plausibility exceed the strongest baseline by 23.9 and 22.8 points, with a collision object rate of only 0.2%. We generate data for six long-horizon tasks on the Unitree G1, the RoboParty RP1, and the wheeled dual-arm Luna. On G1, the average generation pass rate is 87.3%, authoring the expert programs costs about $70 of API fees per hour of generated data, and the generated trajectories are validated effective across multiple policy models.",
+     "published": "2026-11-27",
+     "comment": "",
+     "score": 11.4,
+     "routes": [
+      "affordance",
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "learn": 1,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出RoboHome全屋仿真场景与数据生成框架，以机器人移动操作可供性约束真实户型选择、房间预布局和资产姿态联合搜索，并用编程代理编写任务程序、生成视频作类人运动参考，结合仿真真值、状态回滚和确定性回放生成无需真人示教的长程可行轨迹。<br><b>✨ 亮点</b> 20个真实户型60余次生成中场景保存成功率91.7%，较Holodeck和EmbodiedGen V2分别高28.3和43.3个百分点；功能完整性与布局合理性超最强基线23.9和22.8分，碰撞物率仅0.2%；Unitree G1上长程任务平均生成通过率87.3%，每小时生成数据的专家程序API费约70美元。<br><b>💡 启发</b> 可供性约束的全屋场景合成与真实户型自动布局；编程代理结合状态回滚和确定性回放的免示教长程轨迹生成，可迁移到家庭服务机器人多形态策略预训练与数据扩增。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2611.37282",
+     "title": "ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos",
+     "authors": [
+      "Qiushen Pan",
+      "Haoming Zhao",
+      "Chen Lin",
+      "Song Ran",
+      "Ruicheng Zhong"
+     ],
+     "url": "https://arxiv.org/abs/2611.37282",
+     "abstract": "Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining. Although open web videos span diverse chores, crafts, and repairs, clean continuous manipulation is scarce---diluted by non-manipulative footage, narration, and rapid cuts, while tool occlusions and blur cause single hand detectors to drop frames intermittently. We present a scalable multi-stage curation and annotation methodology for mining egocentric manipulation clips from web videos, together with the ZEGO dataset. Across $\\sim$230M candidate videos queried via $\\sim$900K multilingual search keywords, a sparse preview gate evaluates keyframes via heterogeneous hand-and-face voting prior to full download, discarding $\\sim$96% of deduplicated candidates ($\\sim$4% admitted), followed by decode-level integrity checks and neural shot-boundary partitioning ($\\le$10 s cuts removed). Over 1 Hz streams, our pipeline jointly runs cascaded palm-to-landmark regression and full-frame 2D hand detection, performing same-frame instance association and confidence-weighted 2D keypoint fusion alongside face-hand detachment, dual-track occlusion tolerance, and palm-scale-normalized kinematic trimming. Multimodal large models then inspect ordered frame sequences to reject virtual/CG scenes, vehicle driving, and residual non-first-person angles while generating structured English action, object, tool, and overlay annotations. Controlled ablations show 30.7% to 238.5% higher continuous yield over single detectors. Across 6.66M admitted videos (2.07M hours), front-end curation isolates 314.5K hours of candidates at 89.71% precision ($\\approx$0.54% net yield). ZEGO comprises 5,117,314 $\\ge$1080p clips (39,400.16 hours) from 686,914 videos, including ZEGO-Clean, a 2,583,138-clip (21,018.85-hour) watermark- and subtitle-free single-view subset.",
+     "published": "2026-11-27",
+     "comment": "15 pages, 2 figures, 8 tables. Dataset: https://huggingface.co/datasets/zatt-ai/ZEGO",
+     "score": 10.4,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出从无约束网络视频大规模挖掘第一人称操作视频的多阶段筛选与标注流程，联合稀疏预览门控、镜头切分、级联手掌关键点回归与全帧手检测融合、多模态大模型序列审核和结构化标注，并构建ZEGO数据集。<br><b>✨ 亮点</b> 从约2.3亿候选视频和90万多语言关键词中构建ZEGO，含5,117,314个≥1080p片段、39,400.16小时，ZEGO-Clean为2,583,138片段/21,018.85小时，连续片段产出较单检测器提升30.7%至238.5%。<br><b>💡 启发</b> 可迁移至VLA与具身智能预训练数据引擎；多阶段门控与多模态审核降低大规模视频标注成本，手脸解耦与双轨遮挡容忍可复用于第一人称技能学习。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2611.37091",
+     "title": "Benchmarking Bimanual Occluded Grasping through State-Grounded Progress and Interaction Precision",
+     "authors": [
+      "Haodi Liu",
+      "Xinhang Yang",
+      "Zijie Wei",
+      "Sen Cui",
+      "Zeyu Zhang",
+      "Changshui Zhang"
+     ],
+     "url": "https://arxiv.org/abs/2611.37091",
+     "abstract": "In bimanual occluded grasping (BOG), one arm creates and, when needed, maintains space for the other to grasp and lift an otherwise inaccessible object. BOG is a representative setting for complex manipulation, combining precise contact, coordination between arms, and multi-stage physical dependencies. As task success alone offers little insight into the execution process, we present Bi-TRACE, a diagnostic benchmark that systematically evaluates bimanual policies along four complementary dimensions: selecting appropriate grasp-enabling strategies from visual observations, assigning assisting and grasping roles according to scene layout, achieving verifiable physical progress across successive task stages, and accurately posing grippers at critical interaction sites. We train six general-purpose policies jointly on four tasks and test them on new layouts of these tasks and on four additional tasks with unseen objects and recolored surroundings. Policies often attempt suitable actions without producing the required physical changes: 98% of failures on the training tasks occur before a firm grasp is secured, and the best policy succeeds in only 30.8% of episodes on these tasks and 2.5% on the new tasks. Moreover, accurate gripper positioning alone does not guarantee successful task execution. These systematic evaluations reveal capability boundaries of current policies and identify concrete targets for improving bimanual grasping and multi-stage manipulation.",
+     "published": "2026-11-27",
+     "comment": "8 pages, 5 figures",
+     "score": 13.4,
+     "routes": [
+      "grasp",
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "grasp": 2,
+      "learn": 1,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出 Bi-TRACE 双臂遮挡抓取诊断基准，从抓取使能策略选择、辅助与抓取角色分配、跨阶段可验证物理进展、关键交互点夹爪位姿四个维度系统评估策略，并在四个任务上联合训练六种通用策略后迁移到新布局和新任务。<br><b>✨ 亮点</b> 最佳策略在训练任务仅30.8%成功率、新任务仅2.5%，且训练任务98%的失败发生在形成牢固抓取之前，说明准确夹爪定位本身不能保证任务成功。<br><b>💡 启发</b> 多阶段双臂操作需以物理状态进展而非末端定位作为诊断核心；可迁移到遮挡抓取策略选择、双臂角色协同及新物体新布局泛化评估。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2611.37830",
+     "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+     "authors": [
+      "Weihang Li",
+      "Junwen Huang",
+      "Muayad Chalabi",
+      "Yuan Feng",
+      "Yuming Li",
+      "Junsheng Ding",
+      "Yuan Tian",
+      "Can Lin",
+      "Slobodan Ilic",
+      "Benjamin Busam"
+     ],
+     "url": "https://arxiv.org/abs/2611.37830",
+     "abstract": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and determining how much remains to reach the target, quantities that current VLAs typically leave implicit. We present Metric-VLA, which closes the loop directly between 3D object pose and action. A goal reasoner combines visual grounding with geometric composition to translate the instruction into a 3D object goal pose. Two continuous pose tokens provide the action expert with the current pose of the commanded object and its remaining residual to the goal. After each action chunk, a CAD-free tracker fuses visual tracks with gripper kinematics to update the object pose and goal residual. The consequence of acting becomes the next condition for planning. We evaluate metric instructions, spatial relations, and their compositions using the achieved object pose. For this, we introduce LIBERO-Pose and ROP to benchmark simulated and real robot actions. On LIBERO-Pose, Metric-VLA outperforms the strongest of seven learned baselines, raising overall success from 17.4% to 71.3%; on ROP, it improves over $π_{0.5}$ from 24.0% to 72.7%. Project page: https://colin-de.github.io/Metric-VLA/",
+     "published": "2026-11-27",
+     "comment": "Project page: https://colin-de.github.io/Metric-VLA/",
+     "score": 13.4,
+     "routes": [
+      "learn",
+      "data",
+      "grasp"
+     ],
+     "route_hits": {
+      "grasp": 1,
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> Metric-VLA用目标推理器将度量指令转成3D物体目标位姿，并以两个连续位姿token向动作专家提供当前位姿与目标残差，动作块后由无CAD跟踪器融合视觉跟踪和夹爪运动学更新位姿与残差，形成位姿到动作再回到位姿的闭环。<br><b>✨ 亮点</b> LIBERO-Pose整体成功率从最强七个学习基线的17.4%提升到71.3%，ROP上从π0.5的24.0%提升到72.7%。<br><b>💡 启发</b> 度量操作中的位姿残差闭环反馈；无CAD视觉跟踪加运动学的在线物体状态估计可迁移到装配与移动操作；连续位姿token可作为VLA的条件接口。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2611.36563",
+     "title": "The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation",
+     "authors": [
+      "Gokul Kannan Thiruvenkadam",
+      "Vishal M. Patel",
+      "Homanga Bharadhwaj"
+     ],
+     "url": "https://arxiv.org/abs/2611.36563",
+     "abstract": "Reinforcement learning (RL) can improve robot policies beyond imitation learning, but it requires rewards that capture task progress and failure. Learning such rewards requires not only successful demonstrations, but also informative counterfactual failures that can guide the model on behaviors to penalize. However, large-scale robot datasets are dominated by successful behavior, and collecting failures on real hardware is expensive. This raises a practical question: given a limited data-collection budget, which sources of counterfactual experience are worth investing in? We compare four sources of failure data: kinesthetic-teaching failures, policy rollouts, human video, and real2sim rollouts, across five real-world manipulation tasks. By keeping the task suite, successful demonstrations, and the evaluation setup fixed, we study the effect of these sources through LoRA adaptation of a reward model and few-shot prompting of a frozen model in two different data scale scenarios. We evaluate the resulting reward models on a custom held-out benchmark of 250 human-annotated policy rollouts, measuring trajectory ranking and success detection. Finally, we use selected reward models to guide RL post-training of $π_0$ and test whether improvements in offline reward quality translate into better robot behavior. In sum, our study examines whether inexpensive counterfactual sources can match or surpass smaller amounts of faithful real-robot failure data when scaled, for improving rewards models in robot manipulation.",
+     "published": "2026-11-26",
+     "comment": "",
+     "score": 12.0,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 系统比较动觉教学失败、策略rollout、人类视频和real2sim rollout四类反事实失败数据，在固定任务与成功演示下通过LoRA适配奖励模型及冻结模型few-shot提示，检验其对操作任务奖励学习的影响，并用选定奖励模型指导π0的RL后训练。<br><b>✨ 亮点</b> 在5个真实操作任务、2种数据规模下比较4类失败数据源，并用250条人工标注rollout基准评估轨迹排序与成功检测，最终验证离线奖励质量能否转化为机器人行为提升。<br><b>💡 启发</b> 低成本反事实失败数据可扩展用于奖励学习；数据源选择需权衡规模与保真度；人类视频和real2sim可作为真实失败数据的替代；奖励质量应通过下游RL后训练验证。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-11-27",
    "papers": [
@@ -5380,297 +5566,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 提出 LIBERO-PeRM 仿真基准，在 LIBERO 上程序化生成有/无偏好的成对演示，构建覆盖运动、技能、用户画像且不改变任务目标的语言可表达偏好分类，并用偏好满足度指标将任务完成与偏好满足分离，系统评测零样本、演示学习、效率、泛化、组合与冲突。<br><b>✨ 亮点</b> 构建5个任务套件共312个任务；当前VLA策略零样本个性化困难，SFT可学会偏好，混合训练比顺序适应更好保留无偏好能力并在上下文提示下优于仅偏好训练，但运动偏好学习可能变弱，偏好泛化、分解和冲突处理仍难。<br><b>💡 启发</b> 可迁移到家庭服务机器人个性化操作评测与训练；后续应优先研究偏好组合、冲突处理和跨布局跨任务泛化。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "papers": [
-    {
-     "id": "arxiv:2610.18443",
-     "title": "PACT: Posture-Aligned Co-Design Technique for Hand Configuration and Retargeting in Multi-Finger Imitation Learning",
-     "authors": [
-      "Koyo Sasazaki",
-      "Satoshi Funabashi",
-      "Pranav Ponnivalavan",
-      "Alexander Schmitz",
-      "Tetsuya Ogata",
-      "Shigeki Sugano"
-     ],
-     "url": "https://arxiv.org/abs/2610.18443",
-     "abstract": "The fidelity of teleoperated demonstrations used for imitation learning is determined by how faithfully a robot hand can replicate the operator's posture. The posture retargeting law that the robot will execute is typically selected only once the hardware has been finalized, and conventional hand designs often neglect human-like grasping postures. We introduce PACT, an optimization based on human grasping postures that jointly optimizes the mechanical parameters of a 17-servo robot hand (link lengths, joint offsets, mounting angles, and base placements) and its nonlinear posture retargeter (a linear human-to-robot joint map, per-joint posture-IK weights, and damping). The optimization enforces full-finger correspondence (MCP, PIP, DIP, and tip of each finger) to human poses from the DexYCB dataset, and is constrained by servo interference, assembly clearances, and flat-hand protrusion, so the resulting design can be physically assembled. We fabricate the PACT Hand and validate it through teleoperation experiments and an imitation-learning demonstration. The hand reproduces all human hand keypoints with a kinematic RMSE of 3.9 mm, compared to 12.8 mm for the LEAP Hand baseline, and keeps all fingertips within 10 mm on every grasping posture, while the baseline achieves this for only 21.6% of the poses. Under matched per-joint torque limits, it lifts twice the baseline payload, 2 kg against 1 kg, and deforms a held paper cup seven times less, reaching a deformation level comparable to a human hand. It also achieves an 86% grasping success rate on YCB daily objects, compared to 64% for the baseline. Finally, as a demonstration, an imitation-learning policy trained on demonstrations collected with the PACT Hand achieved a 75% success rate at held-out placements in a can pick-and-place task. Project page: https://pact-hand-2027.github.io",
-     "published": "2026-10-13",
-     "comment": "9 pages, 6 figures, 2 tables. Submitted to IEEE ICRA 2027. Project page: https://pact-hand-2027.github.io",
-     "score": 14.9,
-     "routes": [
-      "data",
-      "grasp",
-      "learn"
-     ],
-     "route_hits": {
-      "grasp": 1,
-      "learn": 1,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "ICRA",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出PACT，用DexYCB人类抓取姿态联合优化17舵机灵巧手的连杆长度、关节偏置、安装角、基座位置与非线性姿态重定向器（线性人-机关节映射、每关节姿态IK权重、阻尼），并施加全指MCP/PIP/DIP/指尖对应及伺服干涉、装配间隙、平手突出约束。<br><b>✨ 亮点</b> PACT Hand运动学RMSE为3.9 mm，优于LEAP Hand的12.8 mm；所有抓取姿态指尖误差在10 mm内，基线仅21.6%；同扭矩下负载2 kg对1 kg；YCB抓取成功率86%对64%；罐子抓放模仿策略成功率75%。<br><b>💡 启发</b> 硬件与重定向算法协同设计；高保真遥操作示教用于模仿学习。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.18118",
-     "title": "ForeTac: Predictive Contact Guidance for Generative Robot Policies",
-     "authors": [
-      "Zhiyuan Chen",
-      "Shuai Chen",
-      "Haoran Zhou",
-      "Yizhe Zhao",
-      "Kaiyuan Yang",
-      "Zhixiang Duan",
-      "Shaoqing Xu",
-      "Ran Cao",
-      "Diyun Xiang",
-      "Yangwei You"
-     ],
-     "url": "https://arxiv.org/abs/2610.18118",
-     "abstract": "Visually similar actions can produce contact loss, jamming, slippage, or irreversible damage, while tactile feedback may arrive after a critical transition. Contact-rich manipulation therefore requires generative policies to anticipate and evaluate whether candidate actions will produce desirable contact outcomes, then adjust action generation before execution. We present ForeTac, a predictive contact-guidance framework organized as a represent-predict-evaluate-guide loop. ForeTac encodes the current tactile state, predicts the tactile consequences of a candidate action sequence, and evaluates the predicted trajectory using a contact-quality objective learned from successful and failed physical interactions. At deployment, its gradient propagates through the tactile predictor to guide action generation while the pretrained model parameters remain frozen. We evaluate ForeTac on four real-robot tasks (planar and curved-surface wiping, card swiping, and fragile-object grasping) with diffusion and flow-matching policies. Across these tasks, ForeTac raises the average task success rate from 36.3% to 71.3% and the average contact success rate (CSR) from 20.0% to 66.3% compared with vision-only Diffusion Policy. Component analyses support the tactile representation and action-conditioned foresight, and show that predicted touch preserves contact-quality ordering. Project page: https://foretac.github.io/.",
-     "published": "2026-10-13",
-     "comment": "",
-     "score": 13.4,
-     "routes": [
-      "learn",
-      "affordance",
-      "grasp",
-      "tactile"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "grasp": 1,
-      "tactile": 1,
-      "learn": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出ForeTac预测接触引导框架，按表征-预测-评估-引导闭环，用当前触觉状态预测候选动作序列的触觉后果，并以成功/失败物理交互学习的接触质量目标评估，部署时经触觉预测器梯度引导动作生成且冻结预训练策略参数。<br><b>✨ 亮点</b> 在平面/曲面擦拭、卡片滑动、易碎物体抓取四类真实机器人任务中，结合扩散与流匹配策略，平均任务成功率由36.3%升至71.3%，平均接触成功率由20.0%升至66.3%，对比仅视觉Diffusion Policy。<br><b>💡 启发</b> 接触丰富操作的预测性触觉引导与接触质量评估；易碎抓取、擦拭、滑动等场景的风险预判与生成策略外挂模块。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.20320",
-     "title": "TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation",
-     "authors": [
-      "Fucai Zhu",
-      "Xidong Zhang",
-      "Yichi Zhang",
-      "Yipan Wang",
-      "Fubo Wang",
-      "Zibin Wu",
-      "Kaiqi Li",
-      "Jianhao Jiao",
-      "Shihan Lu",
-      "Di Hu",
-      "Mengdi Xu",
-      "Siyu Zhu",
-      "Xiaoxiao Long",
-      "Yao Yao",
-      "Xun Cao",
-      "Zhuo Xu",
-      "Koichi Hashimoto",
-      "Qifeng Chen",
-      "Zhe Li",
-      "Jianfei Yang",
-      "Haofei Lu",
-      "Danica Kragic",
-      "Shuicheng Yan",
-      "Jianghua Duan",
-      "Michael Yu Wang",
-      "Weihao Yuan"
-     ],
-     "url": "https://arxiv.org/abs/2610.20320",
-     "abstract": "Large-scale robot learning increasingly relies on diverse human demonstrations, yet tactile manipulation data remain difficult to scale, and existing multimodal datasets often lack consistent quality control and structured supervision. We present TacClaw-Infinity, a large-scale structured Vision-Tactile-Language-Action (VTLA) dataset for contact-rich manipulation, collected with TacClaw, a tactile-enabled UMI-style handheld interface that records synchronized visual observations, fingertip tactile signals, and end-effector trajectories without requiring a target robot during data collection. TacClaw-Infinity is built through a distributed worldwide collection across homes, laboratories, industrial workplaces, retail stores, and outdoor environments including tasks contributed by academic and industrial collaborators. Together, these efforts yield over 10,000 hours, 1 million episodes, and 1 billion frames spanning more than 1,000 task types. We develop a scalable pipeline for trajectory reconstruction, multimodal quality control, embodiment-aware filtering, and structured annotation, covering contact-centric segmentation, subtask description, and spatial grounding. We validate TacClaw-Infinity at both the data and model levels: At the data level, we assess the collection interface, the action-space compatibility of the curated demonstrations, and the structured annotations, while for the model level, we demonstrate cross-embodiment transfer across three heterogeneous robots without robot-specific demonstrations.",
-     "published": "2026-10-14",
-     "comment": "",
-     "score": 18.0,
-     "routes": [
-      "data",
-      "affordance",
-      "tactile",
-      "learn"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "tactile": 1,
-      "learn": 1,
-      "data": 2
-     },
-     "top_pis": [
-      "danica kragic"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出 TacClaw-Infinity 大规模结构化视觉-触觉-语言-动作数据集，用 TacClaw 触觉 UMI 式手持接口同步采集视觉、指尖触觉和末端轨迹，无需目标机器人；构建轨迹重建、多模态质控、具身过滤和结构化标注流水线。<br><b>✨ 亮点</b> 覆盖超 10000 小时、100 万个回合、10 亿帧、1000+ 任务类型，在三种异构机器人上实现无需机器人特定示范的跨具身迁移。<br><b>💡 启发</b> 触觉增强的跨具身灵巧操作与接触丰富任务基础模型预训练；全球分布式无机器人采集、多模态质控和结构化触觉标注管线可复用。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.19155",
-     "title": "FACT: A Multimodal Force-Action-Track Foundation Model for Human-to-Robot Dexterity",
-     "authors": [
-      "Zhi Cao",
-      "Yining Hong",
-      "Jiaolong Yang",
-      "Yejin Choi",
-      "Li Fei-Fei",
-      "Jiajun Wu",
-      "Huang Huang"
-     ],
-     "url": "https://arxiv.org/abs/2610.19155",
-     "abstract": "Human demonstrations offer a scalable alternative to costly robot data collection for dexterous manipulation, but most human datasets lack force measurements. Dexterous manipulation requires not only visual and proprioceptive understanding but also the ability to anticipate and regulate interaction forces. To scale force-aware human-robot co-training, we introduce EgoForce, a large-scale human tactile dataset capturing force-rich manipulation experience, and combine it with robot demonstrations for pretraining. We present FACT, a robot foundation model that cascades from prospective visual planning to force-aware refinement for dexterous manipulation. FACT comprises two jointly trained components. A Track-Guided Coarse Planner jointly predicts actions, future video, and visual tracks. Future video and visual tracks also provide a shared task representation that facilitates cross-embodiment knowledge transfer and coarse action generation. Building on this coarse plan, a Force-Action Joint Refiner jointly predicts future force and refines the coarse action, allowing anticipated force and action to shape each other during refinement. We evaluate the model on ten tasks requiring fine-grained coordination and force feedback, including tool use, musical instruments, and precision laboratory procedures. Using as few as 10 robot trajectories with 90 human trajectories for fine-tuning, FACT outperforms both baselines, with success-rate gains of up to 60 percentage points over T-Rex. Ablations show that force supervision in human pretraining data is crucial for downstream robot performance after fine-tuning, while visual track prediction and training with future-force prediction improve dexterous execution. Experiments varying the human-robot data ratio during fine-tuning further suggest that FACT learns from human demonstrations nearly as effectively as from robot demonstrations.",
-     "published": "2026-10-13",
-     "comment": "",
-     "score": 18.0,
-     "routes": [
-      "learn",
-      "data",
-      "tactile"
-     ],
-     "route_hits": {
-      "tactile": 1,
-      "learn": 2,
-      "data": 2
-     },
-     "top_pis": [
-      "li fei-fei",
-      "jiajun wu"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出 EgoForce 大规模人类触觉数据集与 FACT 多模态基础模型，先用 Track-Guided Coarse Planner 联合预测动作、未来视频和视觉轨迹生成粗动作并共享跨本体任务表示，再由 Force-Action Joint Refiner 联合预测未来力并精炼粗动作，实现从人类示范到机器人灵巧操作的力感知迁移。<br><b>✨ 亮点</b> 在10个需精细协调和力反馈任务上，仅用10条机器人轨迹加90条人类轨迹微调，FACT 成功率比 T-Rex 最高提升60个百分点，消融显示人类预训练中的力监督对下游机器人性能关键。<br><b>💡 启发</b> 人类触觉数据规模化用于力感知预训练；视觉轨迹与未来力联合建模可迁移至工具使用、乐器和精密实验室等力反馈场景。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.20504",
-     "title": "Graph-Reweighted Behavior Cloning with Human Interventions for Precise Robotic Manipulation",
-     "authors": [
-      "Xiaoman Li",
-      "Zhiqiang Yang",
-      "Jiayu Hu",
-      "Jipeng Kong",
-      "Yang Zhang",
-      "Jingwei Zhang",
-      "Fangzheng Yan",
-      "Chunhua Shen",
-      "Chenjia Bai"
-     ],
-     "url": "https://arxiv.org/abs/2610.20504",
-     "abstract": "Long-horizon precise manipulation produces mixed-quality data for post-training vision-language-action (VLA) models: even successful demonstrations and intervention-assisted rollouts may contain detours, hesitations, failed attempts, and imperfect recoveries. The key challenge is to identify which action chunks actually advance the task, rather than uniformly cloning or discarding imperfect trajectories. We propose Graph-Reweighted Behavior Cloning (GR-BC), an offline iterative post-training framework that builds a task-conditioned goal-reachability graph over demonstrations and iteratively collected rollouts, including both successful and failed episodes with human interventions. Reverse graph search computes minimal remaining steps to task success within the dataset support, and each action chunk is weighted by how much its execution reduces this potential. This consequence-based weighting reuses recoverable segments from failed trajectories, leverages interventions as recovery paths, and down-weights locally regressive chunks even inside successful trajectories. New rollouts are incorporated by appending them to the graph and rerunning search, without training a reward model, action-conditioned critic, or progress predictor. Across four precise manipulation tasks and three VLA backbones, GR-BC improves single-round supervised fine-tuning and reaches 91% success after a few offline iterations, without trajectory comparisons or progress labels. More details and videos are available at: https://gr-bc.github.io",
-     "published": "2026-10-14",
-     "comment": "Accepted at CoRL 2026. 25 pages, 16 figures, including appendix. Project page: https://gr-bc.github.io/",
-     "score": 16.3,
-     "routes": [
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "learn": 4,
-      "data": 1
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "CoRL",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出图重加权行为克隆（GR-BC）离线迭代后训练框架，在演示和含人工干预的成功/失败采样轨迹上构建任务条件目标可达图，反向搜索每个动作块到成功的最小剩余步数，并按该动作块减少此潜力的贡献重加权行为克隆。<br><b>✨ 亮点</b> 在4个精细操作任务和3种VLA骨干上提升单轮监督微调，经少量离线迭代达到91%成功率，无需轨迹比较或进度标签。<br><b>💡 启发</b> 失败轨迹与人工干预可作为可恢复路径复用；基于目标可达图的结果式加权可迁移至长程机器人数据筛选和离线后训练。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.19604",
-     "title": "ForceBench: Benchmarking Force Integration for Robotic Manipulation",
-     "authors": [
-      "Xuan Han",
-      "Zinuo Jin",
-      "Tianlin Li",
-      "Yunfan Lou",
-      "Xin Liu",
-      "Yuchen Xue",
-      "Yuanpeng He",
-      "Boxian Yao",
-      "Shuhan Zhan",
-      "Ruihai Wu",
-      "Zhibo Pang"
-     ],
-     "url": "https://arxiv.org/abs/2610.19604",
-     "abstract": "Force feedback provides vision-language-action (VLA) policies with physical observations that can guide action selection and execution. However, differences in tasks, demonstrations, and control settings across existing systems hinder reliable comparisons of force integration designs. We introduce ForceBench, a simulation benchmark for evaluating six-axis wrist-force integration under a unified protocol. ForceBench combines eight tasks spanning physical-property inference, resistance-dependent interaction, and contact-rich assembly with 1,600 synchronized demonstrations and task-specific success criteria. We compare one no-force baseline and six force integration designs on a shared $π_{0.5}$ backbone. Prompt Fusion achieves the highest observed mean simulation success of 35.31%, compared with 23.25% for the baseline, and improves success rates across all three task categories. Predictive and temporal gains in simulation concentrate on physical-property inference, while both temporal designs underperform the baseline on assembly. Real-world evaluation of eight systems across five tasks supports the main qualitative trends: Prompt Fusion and Dual-Path Fusion achieve 63.00% mean success, compared with 40.00% for the baseline, but only Prompt Fusion improves every task. These findings support ForceBench's practical value for identifying the benefits and limitations of force integration across manipulation demands. The project page is available at https://forcebench-platform.github.io/.",
-     "published": "2026-10-14",
-     "comment": "14 pages, 8 figures. Project page: https://forcebench-platform.github.io/",
-     "score": 15.4,
-     "routes": [
-      "learn",
-      "data",
-      "affordance"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "learn": 2,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 构建ForceBench，在统一协议下评测六轴腕部力觉集成，含8类任务、1600条同步示范和任务特定成功判据，并在共享π0.5骨干上对比无力反馈基线与六种力集成设计。<br><b>✨ 亮点</b> Prompt Fusion仿真平均成功率达35.31%，高于无力基线23.25%，且在物理属性推断、阻力交互、接触丰富装配三类任务均提升；真实世界5任务中Prompt Fusion和Dual-Path Fusion平均成功率达63.00%，高于基线40.00%，但仅Prompt Fusion各任务均提升。<br><b>💡 启发</b> 统一力觉基准与真实迁移验证；任务自适应力融合优先于固定时序融合，避免装配任务负迁移。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.20134",
-     "title": "Tactile-Guided Robot Learning: From Representation Learning to Foundation Models",
-     "authors": [
-      "Kiyanoush Nazari",
-      "Luchen Li",
-      "Haoshu Fang",
-      "Nima Fazeli",
-      "Zhibin Li",
-      "Fumiya Iida",
-      "Thomas George Thuruthel"
-     ],
-     "url": "https://arxiv.org/abs/2610.20134",
-     "abstract": "Tactile sensing is becoming central to robust, adaptive, and dexterous robotic manipulation. Beyond its traditional role in contact detection and reactive control, touch is increasingly used to learn transferable representations, condition manipulation policies, and support embodied physical reasoning. Yet existing surveys largely emphasize tactile hardware and perception, leaving the rapid shift toward learning-based tactile manipulation insufficiently synthesized. This paper reviews tactile-guided skill learning from a learning-centric perspective, organized by the functional role of touch across the learning and control pipeline. We examine tactile representation and policy learning, tactile foundation models, predictive and adaptive control, and generalization across objects, tasks, sensors, embodiments, and simulation-to-real transfer. Across these directions, we identify common design principles and remaining challenges in learning transferable physical representations, integrating semantic reasoning with contact-level control, and scaling tactile learning across heterogeneous data and hardware. Finally, we outline emerging directions toward tactile foundation and world models that can predict, reason about, and adapt physical interactions. Together, this review characterizes the transition of touch from a task-specific feedback signal toward a core modality for general-purpose embodied intelligence. An accompanying database of the reviewed literature and associated resources is available at https://sites.google.com/view/touch-in-robot-learning-review.",
-     "published": "2026-10-14",
-     "comment": "",
-     "score": 15.0,
-     "routes": [
-      "learn",
-      "data",
-      "tactile"
-     ],
-     "route_hits": {
-      "tactile": 1,
-      "learn": 3,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 以学习为中心综述触觉引导机器人技能学习，按触觉在学习与控制流程中的功能角色组织，覆盖触觉表征与策略学习、触觉基础模型、预测与自适应控制，以及对象、任务、传感器、本体和仿真到现实迁移的泛化。<br><b>✨ 亮点</b> 提出触觉正从任务特定反馈信号转向通用具身智能核心模态的框架，并给出触觉基础模型与世界模型的未来方向及配套文献资源库。<br><b>💡 启发</b> 触觉基础模型与世界模型；跨异构数据与硬件的规模化触觉学习；语义推理与接触级控制的融合；仿真到现实和跨本体迁移。",
      "summary_source": "deepseek"
     }
    ]
