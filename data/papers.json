@@ -1,6 +1,235 @@
 {
- "generated_at": "2026-11-30 16:53",
+ "generated_at": "2026-12-02 00:30",
  "days": [
+  {
+   "date": "2026-12-02",
+   "papers": [
+    {
+     "id": "arxiv:2611.41502",
+     "title": "SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning",
+     "authors": [
+      "Tianyuan Dai",
+      "Kevin Lin",
+      "Yunfan Jiang",
+      "Minghuan Liu",
+      "Junhong Xu",
+      "Justin Tran",
+      "Benjamin Nguyen",
+      "Yingrui Huang",
+      "Linxi \"Jim\" Fan",
+      "Ajay Mandlekar",
+      "Yuke Zhu"
+     ],
+     "url": "https://arxiv.org/abs/2611.41502",
+     "abstract": "Simulation offers a scalable source of robot training data, but constructing diverse, physically plausible assets and generating demonstrations across their different geometries remain two major bottlenecks. We introduce SimScale, an agentic synthetic data generation framework for policy generalization across diverse object geometries. Given a short description of an object category, SimScale searches diverse internet images and distills their shared structures and geometric variations into a category-level procedural generator. The generator is iteratively revised until it passes independent reviews for category coverage and geometric validity, yielding diverse, physically plausible, and simulation-ready assets. Given one human demonstration in simulation, SimScale adapts it across the diverse geometric variations, scaling it into thousands of trajectories across geometries and poses. RGB visuomotor policies trained on this data transfer zero-shot to diverse real-world objects. Across more than 5,000 real-robot trials spanning three bimanual manipulation tasks and two policy architectures, SimScale outperforms policies trained on real-world demonstrations and on simulation data from existing asset libraries, real-to-sim methods, and agentic asset generation methods, by approximately 30% on average over the strongest baseline. Scaling SimScale data steadily improves real-world policy performance to more than 96% in all three tasks without any real-world data, from 10 to 160 assets and from 1,000 to 16,000 trajectories per task, totaling over 300 hours of data automatically generated from one human demonstration per task. Additional results are at simscale-agentic.github.io.",
+     "published": "2026-11-30",
+     "comment": "Project Website: simscale-agentic.github.io",
+     "score": 19.6,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 3
+     },
+     "top_pis": [
+      "yuke zhu"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出SimScale智能体式合成数据生成框架，从互联网图像蒸馏类别级程序化生成器并经覆盖度与几何有效性独立评审迭代修订，再将单个仿真人类演示跨几何和位姿扩增为大规模轨迹，训练RGB视觉运动策略实现零样本真机迁移。<br><b>✨ 亮点</b> 在5000余次真实机器人试验、3个双臂操作任务和2种策略架构中平均超越最强基线约30%；每任务仅用1个人类演示，从10至160个资产、1000至16000条轨迹自动生成超300小时数据，三任务真实成功率均超96%且不使用真实世界数据。<br><b>💡 启发</b> 类别级程序化资产生成与互联网图像先验可迁移到其他机器人数据合成；单演示跨几何位姿轨迹扩增加独立评审机制可复用于其他sim-to-real策略学习任务。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2611.41337",
+     "title": "HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation",
+     "authors": [
+      "Jiajun Fu",
+      "Shuanghao Bai",
+      "Youyi Kou",
+      "Changjing He",
+      "Baohua Yin",
+      "Hengtao Li",
+      "Jiacheng Liu",
+      "Peiyang Li",
+      "Yulong Wu",
+      "Zijian Yang",
+      "Qishen Wang",
+      "Mingyang Sun",
+      "Junyu Wu",
+      "Yao Mu",
+      "Badong Chen",
+      "Pengxiang Ding"
+     ],
+     "url": "https://arxiv.org/abs/2611.41337",
+     "abstract": "Recent advances in vision-language-action models and whole-body control have rapidly expanded the capabilities of humanoid loco-manipulation, enabling generalist policies to perform increasingly diverse tasks with a single model. However, existing benchmarks often focus on individual tasks or small task suites, making it difficult to systematically evaluate multi-task capabilities and generalization. To fill this gap, we present HUMANO, a large-scale benchmark for generalist humanoid loco-manipulation. HUMANO contains 100 tasks organized into eight complementary suites, spanning 90 interactive scenes and over 2K object assets, with 5K in-distribution whole-body demonstrations. The benchmark covers fundamental skills, goal-directed loco-manipulation, generalization across spatial configurations, objects, robot configurations, and goals, as well as long-horizon skill composition and state-dependent reasoning. HUMANO further provides 30K OOD demonstrations covering six non-linguistic distribution shifts (distractors, lighting, background, camera viewpoint, sensor noise, and robot initialization), along with 17.5K evaluation episodes across all seven OOD settings, including language variation. All policies operate through a shared SONIC-based motion-latent interface, enabling standardized comparison under a common whole-body execution framework. Experiments with representative imitation and vision-language-action policies demonstrate the emerging potential of generalist models for multi-task humanoid loco-manipulation. Although multi-task learning remains more challenging than single-task training, performance continues to improve with increasing demonstration scale. Preliminary sim-to-real results show that policies trained on HUMANO simulation data can transfer executable whole-body behaviors to a physical humanoid robot.",
+     "published": "2026-11-30",
+     "comment": "Technical report. Project page: https://symbiosis-robotics.github.io/HUMANO/",
+     "score": 13.0,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出HUMANO大规模人形全身移动操作基准，以共享SONIC运动潜变量接口统一策略执行，覆盖100个任务、8类任务套件及同分布/OOD演示与评测，系统评估多任务、泛化、长程组合和状态依赖推理。<br><b>✨ 亮点</b> 构建90个交互场景、2K+物体资产、5K同分布演示、30K OOD演示（6类非语言分布偏移）和17.5K评测回合（含语言变化），并初步验证仿真训练策略可向真实人形机器人迁移可执行全身行为。<br><b>💡 启发</b> 统一运动潜变量接口支撑跨策略标准化比较；大规模OOD与语言变化评测可迁移到人形机器人多任务泛化、长程技能组合及仿真到真实研究。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2611.41658",
+     "title": "RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation",
+     "authors": [
+      "Kun Song",
+      "Luyao Zhang",
+      "Wenqi Ge",
+      "Yin Zhang",
+      "Zejia Liu",
+      "Tengye Xu",
+      "Dongjie Yu",
+      "Zhen Fu",
+      "Hua Chen",
+      "Jia Pan"
+     ],
+     "url": "https://arxiv.org/abs/2611.41658",
+     "abstract": "Humanoid robots promise versatile deployment across domestic and industrial settings by unifying legged mobility with bimanual dexterity. While pretrained vision-language-action (VLA) models, world action models (WAMs), and agentic policies provide broad visuomotor priors, their performance degrades sharply under real-world distribution shifts. Yet adapting foundation policies on physical hardware remains bottlenecked by prohibitive fine-tuning compute, inaccessible weights in proprietary models, and non-differentiable hybrid architectures. We present RAPID, an architecture-agnostic post-training framework that transforms arbitrary black-box teacher policies into compact, high-performing whole-body student controllers without accessing teacher parameters or internal features. Grounded in a theoretical adaptation bound, RAPID unifies three synergistic stages: offline distillation establishes safe behavioral priors; on-policy distillation (OPD) with teacher takeover and counterfactual masked-action alignment eliminates compounding state-distribution shift; and Intervention-guided Policy Refinement (IPR) couples chunk-level implicit Q-learning (IQL) with jump-free whole-body human corrections to surpass the teacher ceiling. With approximately one hour of post-training per task on a single consumer GPU, RAPID elevates the mean success rate across four real-world humanoid tasks from 20.51% to 89.72%, reduces deployment compute by 98.68%, and generalizes seamlessly across VLA, WAM, and agentic teachers. Project website: https://song-kun.github.io/RAPID/.",
+     "published": "2026-11-30",
+     "comment": "15 pages, 12 figures. Project website: https://song-kun.github.io/RAPID/",
+     "score": 11.4,
+     "routes": [
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 2
+     },
+     "top_pis": [
+      "jia pan"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出架构无关的后训练框架RAPID，无需教师参数或内部特征即可将任意黑盒教师策略转化为紧凑全身学生控制器，统一离线蒸馏建立安全行为先验、带教师接管与反事实掩码动作对齐的在线策略蒸馏消除分布偏移、结合分块IQL与无跳变全身人类纠正的干预引导策略精化以超越教师上限。<br><b>✨ 亮点</b> 四类真实人形任务平均成功率由20.51%提升至89.72%，部署计算减少98.68%，单消费GPU每任务约1小时完成后训练。<br><b>💡 启发</b> 黑盒基础策略的硬件落地适配；人类纠错与在线蒸馏结合的人形全身控制；跨VLA、WAM与智能体教师的通用迁移。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2611.40739",
+     "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+     "authors": [
+      "Angyuan Ma",
+      "Boyuan Wang",
+      "Bingyao Yu",
+      "Chaojun Ni",
+      "Fengnian Zhang",
+      "Guan Huang",
+      "Guo Li",
+      "Guosheng Zhao",
+      "Hao Huang",
+      "Haoyun Li",
+      "Jiwen Lu",
+      "Jiangnan Shao",
+      "Lingfeng Wang",
+      "Mingxuan Ma",
+      "Peng Li",
+      "Qiuping Deng",
+      "Songling Liu",
+      "Wentao Tan",
+      "Xinze Chen",
+      "Xiaojie Jin",
+      "Xiaoyu Tian",
+      "Xiaofeng Wang",
+      "Xinyu Zhou",
+      "Yifan Chang",
+      "Yanping Fu",
+      "Yiquan Gao",
+      "Yang Wang",
+      "Yun Ye",
+      "Zongyan Deng",
+      "Zihan Guan",
+      "Zhanqian Wu",
+      "Zhekai Wang",
+      "Zheng Zhu"
+     ],
+     "url": "https://arxiv.org/abs/2611.40739",
+     "abstract": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity. Compared with gripper-based manipulation, dexterous manipulation also demands more complex coordination and contact control, resulting in conservative demonstration speeds that imitation-learned policies inherit. We introduce GigaWorld-Policy-0.6, a WAM that addresses these limitations through unified human-robot action representations and temporally compressed policy learning. Our key insight is to express human arm motion and retargeted hand motion in a robot-compatible action space, enabling human videos and robot demonstrations to jointly supervise action generation and visual dynamics. We curate a large-scale egocentric dataset with arm end-effector and dexterous-hand joint trajectories and combine it with real-robot demonstrations for hybrid training, translating diverse human interaction experience into executable robot skills. To address the slow execution of imitation-learned policies, we introduce temporally compressed policy learning, using synchronized frame-strided action and video targets to teach faster, coordinated arm-hand motions while preserving action-visual alignment. Evaluations in simulation and the real world show that GigaWorld-Policy-0.6 ranks first on Bench2Dex and HandsOn, while achieving the strongest real-world performance, demonstrating the benefits of human-robot data integration and temporal compression.",
+     "published": "2026-11-30",
+     "comment": "",
+     "score": 17.0,
+     "routes": [
+      "data",
+      "learn",
+      "affordance",
+      "grasp"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "grasp": 1,
+      "learn": 2,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出GigaWorld-Policy-0.6世界动作模型，将人类手臂运动与重定向手部运动映射到机器人兼容动作空间，使人类视频与机器人演示联合监督动作生成和视觉动态，并用同步帧跨步动作与视频目标的时间压缩策略学习更快协调的手臂-手部运动。<br><b>✨ 亮点</b> 在Bench2Dex和HandsOn上排名第一，并取得最强真实世界性能。<br><b>💡 启发</b> 人类视频到灵巧操作的跨具身迁移；时间压缩缓解模仿学习执行慢；统一动作空间支持人机数据混合训练与动作-视觉联合建模。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2611.40769",
+     "title": "RoboVerify: A Self-Verification Framework for Agentic Robotics",
+     "authors": [
+      "Yize Liu",
+      "Jacky Kwok",
+      "Yining Hong",
+      "Luis Pabon",
+      "Jadelynn Dao",
+      "Zhi Cao",
+      "Chongkai Gao",
+      "Yejin Choi",
+      "Azalia Mirhoseini",
+      "Leonidas Guibas",
+      "Marco Pavone"
+     ],
+     "url": "https://arxiv.org/abs/2611.40769",
+     "abstract": "Large language model (LLM) agents are a promising way to control robots, but frontier agents are costly. A hierarchical design eases this: a vision-language-action (VLA) policy (System 1) executes most manipulation steps, and a tool-using agent (System 2) takes over only when it fails. This cuts agent calls and latency, but each call stays costly: reliable frontier agents are expensive, while cheaper models fail far more often. We find that this gap is mostly one of reliability, not capability: a cheaper model can often produce the right recovery action, but a single sample is unstable. We introduce RoboVerify, a model-agnostic, training-free self-verification framework that samples several candidate actions per decision and lets the same model verify them and choose one. At its core is grounded self-verification: the verifier judges candidates against code-computed geometric evidence pooled across samples, not their explanations. To evaluate failure-time takeover, we build TakeOver-520, a benchmark of 520 real pi0.5 failures in three simulation suites (RoboDojo, RoboCasa, PolaRiS). On TakeOver-520, RoboVerify closes 83% of the gap in recovery success between DeepSeek-V4.1-Flash and the frontier agent GPT-6 Astra, at 7.4-10.3x lower cost. It also transfers to complete tasks: on a real robot, it raises success from 20.8% to 75.0%, close to the frontier agent. These results suggest that, on some tasks, cheaper models can replace frontier models in robot control at much lower cost.",
+     "published": "2026-11-30",
+     "comment": "Project page: https://roboverify.github.io/",
+     "score": 14.4,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [
+      "marco pavone"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出RoboVerify，一种模型无关、免训练的自验证框架，在每个决策采样多个候选动作，并由同一模型依据代码计算的几何证据跨样本池化进行 grounded self-verification 选出动作，用于分层机器人控制中的失败接管恢复。<br><b>✨ 亮点</b> 在TakeOver-520上补齐DeepSeek-V4.1-Flash与GPT-6 Astra之间83%的恢复成功率差距，成本低7.4-10.3倍；真机任务成功率由20.8%提升到75.0%。<br><b>💡 启发</b> 用低成本模型替代前沿模型执行机器人控制；将候选采样加同模型几何证据验证迁移至其他智能体动作选择与故障恢复。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "papers": [
@@ -5358,214 +5587,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 提出WBD框架，将机器人躯干和手臂等身体表面作为接触面，通过生成可行全身抓取数据集、训练任意初始到目标抓取重定位的强化学习专家并蒸馏为单一策略，实现仅凭本体感知和物体几何的全身操作。<br><b>✨ 亮点</b> 蒸馏策略零样本迁移到Unitree G1，真实全身操作试验成功率90%，显著高于直接重定向18%和通用全身控制器4%，并完成夹箱、从货架搬到桌面并放置的长时程任务。<br><b>💡 启发</b> 躯干和手臂作为接触面可拓展操作空间；任意到任意重定位加专家蒸馏可迁移至长时程搬运与遥操作辅助。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-16",
-   "papers": [
-    {
-     "id": "arxiv:2610.22342",
-     "title": "Spark-0: Scaling Spatially Aligned Tactile Pretraining for Robot Dexterous Manipulation",
-     "authors": [
-      "Tianxing Chen",
-      "Wenwei Lin",
-      "Chuqiao Lyu",
-      "Peicheng Xiang",
-      "Junyuan Tang",
-      "Tian Nian",
-      "Zijian Cai",
-      "Kehe Ye",
-      "Chenze Yu",
-      "Wenxuan Zhu",
-      "Eric J. Chen",
-      "Yan Qin",
-      "Yue Chen",
-      "Tongyu Wu",
-      "Junhao Gong",
-      "Kai-Chong Lei",
-      "Jiahao Zhang",
-      "Kailun Su",
-      "Qiwei Liang",
-      "Renjing Xu",
-      "Ping Luo",
-      "Wenbo Ding"
-     ],
-     "url": "https://arxiv.org/abs/2610.22342",
-     "abstract": "Generalist robot policies benefit from large-scale visual pretraining but often struggle with contact-rich dexterous manipulation, where force, compliance, and incipient slip are hard to observe from images. We present Spark-0, a spatially aligned vision-tactile-language-action (VTLA) model that uses touch in two complementary ways. During pretraining, image-space contact maps derived from tactile gloves, together with features from a frozen 3D geometry teacher, supervise the visual tokens; these objectives are removed at inference. In parallel, a tactile pathway encodes regional force histories and 3D taxel states to condition the action expert. A single checkpoint therefore supports both vision-only and tactile-conditioned deployment. To scale this supervision, we build HumanTouch, a 1,000-hour dataset of full-hand tactile human manipulation, and pretrain Spark-0 on it together with egocentric video, robot data, and simulation. We also release SparkArena, which pairs vision-only simulated tasks with tactile-conditioned real-robot tasks on one dexterous embodiment. Spark-0 achieves the highest mean success rate on both SparkArena tracks and ranks first on all eight aggregate metrics of the Ego Humanoid Manipulation Benchmark. Compared with vision-only pretraining on the same data and compute with touch discarded, retaining the touch of 1,000 hours of HumanTouch raises vision-only success on Ego Humanoid from 52.5% to 71.7%, and success on SparkArena-Real, where touch is also used at deployment, from 44.0% to 52.0%, indicating that touch serves not only as a policy input but also as scalable supervision for dexterous visuomotor pretraining. The Website is available at: https://xsparkai.com/Spark-0.",
-     "published": "2026-10-15",
-     "comment": "Website: https://xsparkai.com/Spark-0",
-     "score": 20.4,
-     "routes": [
-      "data",
-      "affordance",
-      "tactile",
-      "learn"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "tactile": 1,
-      "learn": 1,
-      "data": 4
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出空间对齐的VTLA模型Spark-0，预训练用触觉手套生成的图像空间接触图和冻结3D几何教师特征监督视觉token，推理时移除；同时用触觉通路编码区域力历史和3D taxel状态来条件动作专家，单个checkpoint支持纯视觉与触觉条件部署。<br><b>✨ 亮点</b> 在SparkArena两条赛道取得最高平均成功率，Ego Humanoid Manipulation Benchmark八项聚合指标全部第一；相比同数据同算力丢弃触觉的纯视觉预训练，保留1000小时HumanTouch触觉将Ego Humanoid纯视觉成功率从52.5%提升到71.7%，SparkArena-Real成功率从44.0%提升到52.0%。<br><b>💡 启发</b> 触觉可作为大规模视觉运动预训练的可扩展监督信号，而不只是部署输入；图像空间接触图与3D几何监督对齐、单checkpoint双模式部署可迁移到接触丰富灵巧操作和低成本真机扩展。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.22340",
-     "title": "Dexterity from Supervised Play",
-     "authors": [
-      "Botao He",
-      "Yiming Dou",
-      "Yiannis Aloimonos",
-      "Jitendra Malik",
-      "Akash Sharma",
-      "Ruoshi Liu"
-     ],
-     "url": "https://arxiv.org/abs/2610.22340",
-     "abstract": "How can robots autonomously collect the contact-rich experience needed to learn dexterous manipulation? We present DSP: Dexterity from supervised play, a framework in which a robot learns a play policy from minutes of human play through behavior cloning, then deploys it autonomously to collect hours of interaction data to train a world model. During inference, the same play policy then guides model-predictive control (MPC) by proposing candidate action sequences for evaluation under the learned world model. To accelerate inference, we also introduce a method for distilling a closed-loop, goal-conditioned policy through self-play within the learned world model. We evaluate this framework on underactuated pushing and any-to-any in-hand pose reorientation with a multifingered hand, in simulation and real world. In real world experiment, our method outperforms hindsight behavior cloning by 69.6% in success rate and achieves comparable success to reinforcement learning with 490 times less interaction data. These results demonstrate that supervised play can autonomously collect interaction data, guide model-based planning, and enable policy learning without any task-specific demonstrations or sim-to-real transfer.",
-     "published": "2026-10-15",
-     "comment": "",
-     "score": 16.8,
-     "routes": [
-      "learn",
-      "data",
-      "affordance"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "learn": 4,
-      "data": 3
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": false,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出 DSP 框架，先用数分钟人类玩耍数据行为克隆出 play policy，再让机器人自主收集数小时交互数据训练世界模型，并由同一 play policy 为 MPC 提议候选动作序列，同时通过世界模型内自博弈蒸馏闭环目标条件策略。<br><b>✨ 亮点</b> 真实实验中成功率比 hindsight behavior cloning 高 69.6%，并以少 490 倍交互数据达到与强化学习相当的成功率。<br><b>💡 启发</b> 可迁移到接触丰富的手内操作、推动等数据稀缺场景；用世界模型自博弈蒸馏降低 MPC 推理成本，并减少对任务示教和 sim-to-real 的依赖。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.21180",
-     "title": "Evo-DexBench: Benchmarking Generalization across Related Tasks for Dexterous Manipulation",
-     "authors": [
-      "Bing Cheng",
-      "Yiran Mao",
-      "Zewei Ye",
-      "Yifan Jin",
-      "Xinyi Chen",
-      "Ruifeng Tu",
-      "Shuhuai Wang",
-      "Tao Lin",
-      "Zhimu Zhou",
-      "Yuxin Du",
-      "Fangwei Zhong",
-      "Junchi Yan",
-      "Bo Zhao"
-     ],
-     "url": "https://arxiv.org/abs/2610.21180",
-     "abstract": "General-purpose dexterous manipulation requires policies to transfer knowledge from related tasks to new tasks with only a few target demonstrations. Existing benchmarks often provide too many target demonstrations. They also leave the differences between source and target tasks uncontrolled. As a result, they cannot clearly distinguish knowledge transfer from task memorization. Our key insight is the Core-Gen principle. Core tasks are related tasks that share a functional interaction and provide source knowledge, while a Gen task is a novel target within the same functional family that has only a few demonstrations. This setup tests whether a policy can reuse functional interaction knowledge. Based on this principle, we propose Evo-DexBench, which controls both source-task relatedness and target-task exposure. It comprises 30 tasks in six functional families and a VR teleoperation pipeline. The resulting dataset covers three everyday scenes per task. It contains 1,248 multimodal demonstrations collected with simulated Shadow Hands equipped with 123 taxels. Experiments show that even the best-performing method achieves an average success rate of only 38.5%, highlighting the challenges existing methods face in transferring functional interaction knowledge. Further analysis shows that, across the two tasks, joint Core+Gen training improves performance by 12% and 38%, respectively, over training on Core followed by fine-tuning on Gen. This indicates that joint training makes better use of Core knowledge and that functionally matched Core data yields greater gains in success rate than mismatched data. We release the Evo-DexBench dataset and benchmark to support the evaluation of dexterous manipulation policies' generalization across related tasks.",
-     "published": "2026-10-15",
-     "comment": "",
-     "score": 16.4,
-     "routes": [
-      "data",
-      "learn"
-     ],
-     "route_hits": {
-      "learn": 1,
-      "data": 4
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出基于Core-Gen原则的Evo-DexBench，用共享功能交互的Core任务提供源知识、仅少样本示教的Gen任务作为同功能族新目标，并控制源任务相关性与目标暴露来评测灵巧操作跨相关任务泛化。<br><b>✨ 亮点</b> 包含30个任务、6个功能家族和1,248条多模态示教；最佳方法平均成功率仅38.5%，联合Core+Gen训练比先Core后Gen微调在两个任务上分别提升12%和38%。<br><b>💡 启发</b> 功能匹配的源任务设计与联合Core+Gen训练可提升少样本迁移；可用于机器人灵巧操作与具身智能泛化评测。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.21735",
-     "title": "Uni-PNP: Unified Prehensile and Non-prehensile Policy Learning for Generalizable Object Pose Reaching",
-     "authors": [
-      "Wenxuan Zhu",
-      "Yuze Wang",
-      "Jiangran Lyu",
-      "Jiayi Chen",
-      "Yixin Zheng",
-      "Mi Yan",
-      "Li Yi",
-      "Zhizheng Zhang",
-      "He Wang"
-     ],
-     "url": "https://arxiv.org/abs/2610.21735",
-     "abstract": "Object manipulation often requires combining non-prehensile actions with grasping. However, existing approaches typically develop these capabilities separately and integrate them by sequencing distinct primitives through prescribed intermediate objectives, limiting the coordination of contact motions and grasping. Their integration also remains sensitive to object and gripper geometry and depends on particular environmental supports, complicating real-world deployment. We present Uni-PNP, a unified policy that jointly learns prehensile and non-prehensile manipulation for object pose reaching across diverse objects and grippers. To achieve this, we first pretrain a geometry encoder to predict contact-induced object motion using a contact-dynamics dataset constructed from simulated interactions between diverse objects and grippers. We then train the policy in a two-stage reinforcement learning curriculum from graspable objects to ungraspable peers, encouraging the discovery of non-prehensile interactions and their integration with grasping. Experiments show 76.39% success on hundreds of seen objects with grippers, and 57.91% on unseen peers, outperforming the strongest pose-reaching baseline by 20.52 and 17.79 percentage points, respectively. We also analyze emergent behaviors, including nonprehensile and prehensile repositioning, grasp acquisition that requires grasping after tipping, and table-assisted reorientation while grasping, and transfer to the real-world scenario. Project page available at lgswdn.github.io/Uni-PNP.",
-     "published": "2026-10-15",
-     "comment": "",
-     "score": 15.6,
-     "routes": [
-      "learn",
-      "grasp",
-      "data"
-     ],
-     "route_hits": {
-      "grasp": 2,
-      "learn": 3,
-      "data": 1
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出 Uni-PNP 统一策略，先用多样物体与夹爪交互数据预训练几何编码器预测接触诱导物体运动，再通过从可抓取到不可抓取物体的两阶段强化学习课程，联合学习抓取与非抓取操作完成跨物体与夹爪的位姿到达。<br><b>✨ 亮点</b> 在数百个已知物体配合夹爪上成功率达76.39%，未见物体上为57.91%，分别比最强位姿到达基线高20.52和17.79个百分点，并展现倾斜后抓取、桌面辅助重定向等行为及真实迁移。<br><b>💡 启发</b> 接触动力学预训练可用于接触丰富操作；可抓取到不可抓取的两阶段课程可促进抓取与非抓取协同。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.22372",
-     "title": "LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation",
-     "authors": [
-      "Zhixu Li",
-      "Keqian Tang",
-      "Litian Gong",
-      "Jingyu Yao",
-      "Wenqian Zhang",
-      "Tianze Xu",
-      "Zehao Wang",
-      "Yuping Wang",
-      "Junge Zhang",
-      "Jiachen Li"
-     ],
-     "url": "https://arxiv.org/abs/2610.22372",
-     "abstract": "Personalization is essential for general-purpose robots to transition into household environments and achieve true practicality. While general robotic manipulation has been extensively studied, personalized robotic manipulation (PeRM) lacks a controlled benchmark for separating task completion from preference satisfaction. We introduce LIBERO-PeRM, a benchmark for preference learning in embodied agents. LIBERO-PeRM studies five questions: 1) how policies follow preferences in zero-shot settings; 2) how they learn single preferences from demonstrations; 3) how efficiently they acquire preferences as demonstrations increase; 4) how learned preferences generalize across layouts and tasks; and 5) how policies compose preferences and behave under conflicts. We propose a controlled formulation and taxonomy of observable preferences in simulation, covering motion, skill, and user-profile choices. This formulation is restricted to language-expressible preferences that can be instantiated in LIBERO without changing the task goal, evaluated automatically, and reused across tasks. Building on LIBERO, our procedural pipeline generates paired demonstrations with and without preferences. We create five task suites (312 tasks) with high-quality demonstrations, rich metadata, and preference-satisfaction metrics. Experiments show that current VLA policies struggle with zero-shot personalization, while SFT makes preferences learnable. Mixed training achieves better no-preference retention than sequential adaptation and improves performance with contextual prompts compared with preference-only training, but can weaken motion-preference learning; preference generalization, decomposition, and conflict handling remain difficult. The code, datasets, and demos can be found on the project website: https://libero-perm.github.io/.",
-     "published": "2026-10-15",
-     "comment": "Conference on Neural Information Processing Systems (NeurIPS 2026); Project Website: https://libero-perm.github.io/",
-     "score": 15.5,
-     "routes": [
-      "data",
-      "learn"
-     ],
-     "route_hits": {
-      "learn": 2,
-      "data": 3
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "NeurIPS",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出 LIBERO-PeRM 仿真基准，在 LIBERO 上程序化生成有/无偏好的成对演示，构建覆盖运动、技能、用户画像且不改变任务目标的语言可表达偏好分类，并用偏好满足度指标将任务完成与偏好满足分离，系统评测零样本、演示学习、效率、泛化、组合与冲突。<br><b>✨ 亮点</b> 构建5个任务套件共312个任务；当前VLA策略零样本个性化困难，SFT可学会偏好，混合训练比顺序适应更好保留无偏好能力并在上下文提示下优于仅偏好训练，但运动偏好学习可能变弱，偏好泛化、分解和冲突处理仍难。<br><b>💡 启发</b> 可迁移到家庭服务机器人个性化操作评测与训练；后续应优先研究偏好组合、冲突处理和跨布局跨任务泛化。",
      "summary_source": "deepseek"
     }
    ]
