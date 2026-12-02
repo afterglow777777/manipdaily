@@ -1,6 +1,200 @@
 {
- "generated_at": "2026-12-02 00:30",
+ "generated_at": "2026-12-03 05:54",
  "days": [
+  {
+   "date": "2026-12-03",
+   "papers": [
+    {
+     "id": "arxiv:2612.01678",
+     "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
+     "authors": [
+      "Tengjie Zhu",
+      "Guanzhu Ren",
+      "Tianshuo Yang",
+      "Fulong Liu",
+      "Yuyao Zhu",
+      "Jiancong Ma",
+      "Jiacheng Yang",
+      "Guanyu Cai",
+      "Quanbao Lin",
+      "Zhongshan Liu",
+      "Ru Ying",
+      "Ping Luo",
+      "Xiaokang Yang",
+      "Liang Xu",
+      "Yichao Yan",
+      "Yao Mu"
+     ],
+     "url": "https://arxiv.org/abs/2612.01678",
+     "abstract": "Whole-body humanoid loco-manipulation is crucial and challenging for general-purpose embodied intelligence, requiring the integration of locomotion, dexterous manipulation, and adaptive posture control. However, existing datasets and benchmarks offer limited coverage of these coordinated behaviors or narrow task suites, hindering systematic assessment of humanoid capabilities. We introduce LocoMan, a large-scale dataset and benchmark comprising 121 tasks across six capability categories, emphasizing active lower-body engagement, coordinated manipulation, and long-horizon execution. With immersive whole-body teleoperation, we collect 14,510 human demonstration trajectories involving 301 objects and totaling 42.37 hours of motion. LocoMan is further enriched with diverse visual observations through hybrid rendering across 384 3D Gaussian Splatting scenes and domain randomization. We systematically design and benchmark four downstream evaluation tasks: humanoid policy capability assessment, high- and low-level policy integration, sim-to-real transfer, and unseen-task generalization. Extensive evaluation on representative policies reveals persistent challenges for whole-body coordination, long-horizon execution, and policy-controller compatibility. Real-world evaluation on established corresponding simulated and physical tasks demonstrates zero-shot sim-to-real transfer. The evaluated policies also achieve modest success on unseen tasks involving novel objects and goal combinations. Our benchmark and dataset provide a unified resource for learning whole-body skills and systematically assessing humanoid capabilities and generalization.",
+     "published": "2026-12-01",
+     "comment": "26 pages",
+     "score": 18.0,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 1,
+      "data": 6
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 构建LocoMan大规模全身人形 loco-manipulation 数据集与基准，通过沉浸式全身遥操作采集121类任务、六类能力的演示，并用384个3D高斯泼溅场景混合渲染和域随机化增强视觉观测，设置策略能力、高低层集成、sim-to-real和未见任务泛化四类下游评测。<br><b>✨ 亮点</b> 覆盖121个任务、14510条演示轨迹、301个物体、42.37小时运动数据；真实世界对应任务实现零样本sim-to-real迁移，未见新物体与目标组合任务取得有限成功。<br><b>💡 启发</b> 全身协调与长时程执行评估；高低层策略集成及策略-控制器兼容性；3DGS混合渲染与域随机化支撑sim-to-real和未见任务泛化。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.01057",
+     "title": "3D Manipulation Sketches Make Robot Data Generation Controllable",
+     "authors": [
+      "Yangtao Chen",
+      "Chuan Mao",
+      "Zijun Pan",
+      "Hongyu Duan",
+      "Ziheng Xi",
+      "Sipeng Zheng",
+      "Haiweng Xu",
+      "Chaoyi Xu",
+      "Yanwei Fu",
+      "Yong-Lu Li",
+      "Zongqing Lu"
+     ],
+     "url": "https://arxiv.org/abs/2612.01057",
+     "abstract": "Robot learning relies on demonstrations that are costly to collect through teleoperation and difficult to synthesize for dexterous manipulation. Generated human videos offer an alternative, but controlling interactions and recovering executable robot actions remain challenging. We introduce Sketch, a robot demonstration synthesis framework built around lightweight, editable 3D manipulation sketches. Each sketch combines coarse object proxies made of a few planar faces with a moving sphere representing intended hand motion. Its rendering guides video generation, while the retained object geometry and trajectories provide metric references for action recovery. Temporal alignment and contact refinement connect video-derived hand motion to these prescribed object trajectories and surfaces. Robot grasp and motion synthesis, followed by compositing, produce synchronized visual observations, states, and action targets for policy learning. Across 384 requests per method, Sketch achieves 70.31% motion-control accuracy, compared with 9.11% under text-only conditioning. On a 72-case simulation benchmark, trajectory replay success reaches 40.3%, compared with 18.1% for the strongest evaluated baseline. On five physical-robot tasks, expanding synthetic demonstrations from 216 to 648 with broader layout coverage raises $π_{0.5}$ policy success from 23% to 41% under the same training update budget.",
+     "published": "2026-12-01",
+     "comment": "29 pages, 11 figures. Project page at https://research.beingbeyond.com/sketch",
+     "score": 16.4,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 4
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出Sketch框架，用由少量平面物体代理和移动球手部轨迹构成的可编辑3D操作草图同时控制视频生成，并为动作恢复提供物体几何与轨迹度量参考，经时序对齐、接触细化、抓取与运动合成生成同步观测、状态和动作目标。<br><b>✨ 亮点</b> 运动控制准确率达70.31%，纯文本条件仅9.11%；72例仿真轨迹回放成功率达40.3%，最强基线仅18.1%；五类物理任务中合成演示由216增至648后，π0.5策略成功率由23%升至41%。<br><b>💡 启发</b> 可编辑3D中间表示控制生成数据；几何先验加接触细化支撑动作恢复；面向少样本机器人策略的数据扩增与仿真到真实迁移。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.02194",
+     "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
+     "authors": [
+      "Jin-Chuan Shi",
+      "Yangjinhui Xu",
+      "Liyang Li",
+      "Muzhi Zhu",
+      "Jiadong Hong",
+      "Yue Hu",
+      "Hao Chen",
+      "Chunhua Shen"
+     ],
+     "url": "https://arxiv.org/abs/2612.02194",
+     "abstract": "Dexterous retargeting requires robot hands to reproduce human manipulation despite differences in hand morphology and contact geometry. Kinematic mappings provide robot commands, but preserving the demonstrated object motion often requires further optimization for each trajectory. We present ReDexT, a shared residual policy that adjusts these commands using the execution state and reference motion. Our training combines control augmentation with broader motion coverage to improve generalization to new trajectories. We first perturb successful optimized control sequences while retaining their motion targets, then expand training to additional trajectories using inverse-kinematics commands. On 256 benchmark cases in single-hand simulation, ReDexT achieves 56.12% zero-shot success, compared with 51.72% for ManipTrans and 49.87% for SPIDER. Adapting one policy on the evaluated targets raises success to 81.38% after 10k updates. Single-trajectory adaptation raises unseen-object success from 28.25% to 60.45% in 7.3 minutes per trajectory on average. Ablations identify control augmentation and motion coverage as the main contributors to zero-shot performance. Separately trained policies extend the procedure to four additional robot hands. Project page: https://aim-uofa.github.io/ReDexT/.",
+     "published": "2026-12-01",
+     "comment": "16 pages, 7 figures, including supplementary material",
+     "score": 14.4,
+     "routes": [
+      "data",
+      "affordance",
+      "learn"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "learn": 1,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出共享残差策略ReDexT，用执行状态和参考运动修正运动学映射命令；训练时扰动成功优化控制序列并保留运动目标，同时用逆运动学命令扩展轨迹覆盖，提升对新轨迹的泛化。<br><b>✨ 亮点</b> 单手仿真256个基准案例零样本成功率56.12%，高于ManipTrans的51.72%和SPIDER的49.87%；单策略适配10k次更新后达81.38%，单轨迹适配平均7.3分钟把未见物体成功率从28.25%提升到60.45%。<br><b>💡 启发</b> 残差策略结合控制增广可迁移到其他机器人重定向与模仿学习；用逆运动学命令扩展运动覆盖以提升零样本泛化和单轨迹快速适配。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.01027",
+     "title": "AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models",
+     "authors": [
+      "JunLin Cui",
+      "Min Ren",
+      "Liuyu Xiang",
+      "Zhenbo Xu",
+      "Zhaofeng He"
+     ],
+     "url": "https://arxiv.org/abs/2612.01027",
+     "abstract": "Vision-Language-Action (VLA) models trained on large amounts of robotic demonstrations show considerable potential for generalizing manipulation skills to complex environment tasks. However, their performance often degrades sharply under perturbations, limiting reliable operation in changing conditions. This paper introduces AlignVLA, a perturbation alignment framework for robust robotic manipulation. Its core insight is that different perturbations affect expert demonstrations and their perturbed trajectories in different ways, requiring distinct alignment objectives. Uniform treatment of perturbations can hinder adaptation, while AlignVLA applies action and progress consistency selectively to preserve behavioral stability without suppressing necessary action changes. Combined with diffusion behavior cloning, these objectives encourage consistent behavior under irrelevant changes while allowing actions to adapt when control requirements change. Extensive experiments demonstrate strong performance and generalization across standard simulation benchmarks and real world scenarios. AlignVLA outperforms previous methods on both standard tasks and perturbed scenarios, demonstrating the effectiveness of exploiting perturbation relationships for robust VLA learning.",
+     "published": "2026-12-01",
+     "comment": "",
+     "score": 14.0,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 4,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出AlignVLA扰动对齐框架，针对不同扰动选择性施加动作一致性与进度一致性约束，并与扩散行为克隆结合，使无关变化下行为稳定、控制需求变化时动作可适应。<br><b>✨ 亮点</b> 在标准仿真基准和真实场景中，标准任务与扰动场景均优于先前方法，验证了利用扰动关系提升VLA鲁棒性的有效性。<br><b>💡 启发</b> 按扰动类型解耦对齐目标；将进度一致性用于机器人操作鲁棒学习与真实环境部署。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.01109",
+     "title": "TouchMem: Improving Embodied Coding Agents with Tactile Memory",
+     "authors": [
+      "Jizhong Li",
+      "Mufan Shi",
+      "Nan Min",
+      "DaLi Zhou",
+      "Shunlin Lu",
+      "Ziyi Ye",
+      "Zuxuan Wu",
+      "Yu-Gang Jiang"
+     ],
+     "url": "https://arxiv.org/abs/2612.01109",
+     "abstract": "Code-as-Policies enables vision-language models (VLMs) to perform robotic manipulation by generating code that coordinates perception and control. However, existing coding agents typically rely on visual and proprioceptive signals, while lacking mechanisms to manage and reuse tactile information for contact-rich manipulation. We introduce TouchMem, a robotic manipulation framework built on CaP-X that enables VLM-based coding agents to acquire, remember, and reuse tactile manipulation skills. Corresponding to these three operations, TouchMem integrates three components: tactile representation, memory compression, and memory retrieval. Specifically, the representation module acquires contact information by encoding raw sensor readings into compact physical features for code generation. Memory compression remembers interaction histories under a limited context budget as concise contact records and reusable skills, while memory retrieval reuses relevant records and skills verified against online sensor feedback for closed-loop control. To validate TouchMem, we build TouchMem-Bench, an eight-task simulation benchmark, and compare different representations and memory mechanisms across this benchmark and two real-world robot tasks. Experiments show that TouchMem reaches 86.3% and 77.5% average success in representation and memory evaluations on TouchMem-Bench, while also outperforming baselines on real-world tasks.",
+     "published": "2026-12-01",
+     "comment": "28 pages, 12 figures, 8 tables (including supplementary material)",
+     "score": 13.6,
+     "routes": [
+      "data",
+      "affordance",
+      "tactile",
+      "learn"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 1,
+      "learn": 1,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> TouchMem基于CaP-X让VLM编码智能体获取、记忆并复用触觉技能，通过触觉表征将原始传感器读数编码为紧凑物理特征，结合有限上下文下的接触记录与可复用技能压缩，以及经在线传感器反馈验证的记忆检索实现闭环控制。<br><b>✨ 亮点</b> 在TouchMem-Bench的表示与记忆评估中平均成功率达86.3%和77.5%，并在两个真实机器人任务上优于基线。<br><b>💡 启发</b> 接触密集型操作的触觉记忆复用；有限上下文下的技能压缩与在线反馈验证闭环。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "papers": [
@@ -5510,83 +5704,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 仅用关节位置、速度和动作历史训练强化学习盲装配策略，在仿真中随机化工件与夹具位姿、抓取和接触，使机器人纯靠本体感觉通过接触完成插销插入、齿轮啮合和螺母拧入。<br><b>✨ 亮点</b> 插销策略零样本迁移到真实世界，对不同形状和尺寸插销成功率为73%，仿真对照显示盲策略对未见零件形状和尺寸的泛化明显优于视觉策略但速度较慢。<br><b>💡 启发</b> 无视觉/力触觉的接触丰富装配与本体感觉接触感知；精确间隙程序化仿真生成支撑sim-to-real。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-17",
-   "papers": [
-    {
-     "id": "arxiv:2610.21349",
-     "title": "CQDC-Warp: GPU-Accelerated Differentiable Quasi-Dynamic Simulation for Contact-Rich Manipulation",
-     "authors": [
-      "Yanchen Ding",
-      "Jiayi Chen",
-      "Jianfeng Xu",
-      "Wei Zhao",
-      "Li Yi",
-      "He Wang"
-     ],
-     "url": "https://arxiv.org/abs/2610.21349",
-     "abstract": "Efficient synthesis of contact-rich manipulation trajectories is essential for downstream robot learning. Gradient-based planning offers a promising approach, but jointly optimizing motion and contact decisions remains challenging. Meanwhile, many existing planners run on CPUs with limited throughput. We present CQDC-Warp, a GPU-accelerated differentiable quasi-dynamic simulator for batched model predictive control (MPC). We use it to study contact-guided trajectory optimization, in which intended robot--object contacts are specified before planning and encouraged through soft costs, while the simulated dynamics determine contact geometry and frictional response without a prescribed contact-mode schedule. Across $17{,}408$ trials on the $17$-object Allegro in-hand rotation benchmark, our framework achieves $79.8\\%$ success, compared with $73.7\\%$ for CFree and $65.2\\%$ for IMPACT, and reduces mean trajectory-generation time by factors of $27.0$ and $50.2$, respectively. On a single NVIDIA RTX 4090 with $2{,}048$ parallel worlds, forward and backward throughput reach $2.06\\times10^5$ and $2.25\\times10^5$ world-steps per second, respectively. Further experiments cover manipulation with LEAP and Shadow hands, environmental contact exploitation, bimanual manipulation, whole-body control, and real-world trajectory replay on a Sharpa hand.",
-     "published": "2026-10-15",
-     "comment": "",
-     "score": 15.5,
-     "routes": [
-      "affordance",
-      "data",
-      "learn"
-     ],
-     "route_hits": {
-      "affordance": 2,
-      "learn": 1,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [
-      "nvidia"
-     ],
-     "venue": "",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出GPU加速的可微准动态模拟器CQDC-Warp用于批量模型预测控制，并在规划前指定预期机器人—物体接触、以软代价引导，接触几何与摩擦响应由模拟动力学决定而无需预设接触模式调度。<br><b>✨ 亮点</b> 在17物体Allegro灵巧手内旋转基准的17408次试验中成功率达79.8%，高于CFree的73.7%和IMPACT的65.2%，平均轨迹生成时间分别缩短27.0倍和50.2倍；单张RTX 4090、2048个并行世界下前向与反向吞吐达20.6万和22.5万世界步/秒。<br><b>💡 启发</b> 接触引导加可微软约束可迁移至多指灵巧手、双臂与全身控制；GPU批量可微仿真适合大规模MPC及真实机器人轨迹回放验证。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.22184",
-     "title": "Whole-Body Dexterity",
-     "authors": [
-      "Conor Mc Gartoll",
-      "An Dang",
-      "Pranay Thangeda",
-      "Arjun Gupta",
-      "Carolina Higuera",
-      "Nima Fazeli",
-      "Mustafa Mukadam",
-      "Manikantan Nambi"
-     ],
-     "url": "https://arxiv.org/abs/2610.22184",
-     "abstract": "Current humanoid dexterous manipulation remains largely confined to end-effectors and simple grasps, falling short of humans' ability to engage the entire body by bracing and sliding bulky objects against the arms and torso. We introduce Whole-Body Dexterity (WBD), a general framework that uses the robot's body and appendages as contact surfaces to grasp and manipulate objects. Our sim-to-real pipeline first generates a dataset of feasible whole-body grasps, then trains reinforcement-learning experts on a general any-to-any repositioning objective by sampling initial and goal grasps from the dataset, and distills these experts into a single policy that uses proprioception and object geometry. We show that the distilled policy transfers zero-shot to a real Unitree G1, where it repositions a basketball and a cardboard box to regions around the torso and completes a long-horizon task that stows a box under one arm, carries it from a shelf to a table, and places it. The controller operates interactively, steered by coarse motion references from a human teleoperator. Across real-world whole-body manipulation tasks, the distilled controller completes 90% of trials, compared with 18% for direct retargeting and 4% for a generalist whole-body controller.",
-     "published": "2026-10-15",
-     "comment": "20 pages, 13 figures",
-     "score": 11.4,
-     "routes": [
-      "data",
-      "learn"
-     ],
-     "route_hits": {
-      "learn": 1,
-      "data": 3
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出WBD框架，将机器人躯干和手臂等身体表面作为接触面，通过生成可行全身抓取数据集、训练任意初始到目标抓取重定位的强化学习专家并蒸馏为单一策略，实现仅凭本体感知和物体几何的全身操作。<br><b>✨ 亮点</b> 蒸馏策略零样本迁移到Unitree G1，真实全身操作试验成功率90%，显著高于直接重定向18%和通用全身控制器4%，并完成夹箱、从货架搬到桌面并放置的长时程任务。<br><b>💡 启发</b> 躯干和手臂作为接触面可拓展操作空间；任意到任意重定位加专家蒸馏可迁移至长时程搬运与遥操作辅助。",
      "summary_source": "deepseek"
     }
    ]
