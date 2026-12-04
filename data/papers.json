@@ -1,6 +1,247 @@
 {
- "generated_at": "2026-12-03 05:54",
+ "generated_at": "2026-12-04 09:22",
  "days": [
+  {
+   "date": "2026-12-04",
+   "papers": [
+    {
+     "id": "arxiv:2612.04362",
+     "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+     "authors": [
+      "Chengyang Li",
+      "Bai Xu",
+      "Chi Su",
+      "Anqi Li",
+      "Haowen Sun",
+      "Kui Wu",
+      "Li Lin",
+      "Yiming Shi",
+      "Jinshan Ren",
+      "Fengrui Tian",
+      "Chenhao Li",
+      "Maximilian Schmitz",
+      "Zhiyang Dou",
+      "Zhen Wu",
+      "Zihan Wang",
+      "Shuangyu Xie",
+      "Kaiyuan Chen",
+      "Yuxin Chen",
+      "Thomas Tian",
+      "Boris Ivanovic",
+      "Yi Ru Wang",
+      "Kolento Hou",
+      "Yuxuan Kuang",
+      "Xiangtong Yao",
+      "Yi Xie",
+      "Jiahui Lei",
+      "Wentao Zhu",
+      "Yizhou Wang",
+      "Yueqi Duan",
+      "Mingsheng Long",
+      "Mingyu Ding",
+      "Alois Knoll",
+      "Jan Peters",
+      "Danica Kragic",
+      "Aude Billard",
+      "Robert Katzschmann",
+      "Dhruv Shah",
+      "Wojciech Matusik",
+      "Marco Pavone",
+      "Abhishek Gupta",
+      "Dieter Fox",
+      "Masayoshi Tomizuka",
+      "Ken Goldberg",
+      "Jitendra Malik",
+      "Zhaoshuo Li",
+      "C. Karen Liu",
+      "Jiajun Wu",
+      "Jianfei Yang",
+      "Shuran Song",
+      "Linxi \"Jim\" Fan",
+      "Ming-Yu Liu",
+      "Pieter Abbeel",
+      "Jialong Wu",
+      "Fangfu Liu",
+      "Jiangran Lyu"
+     ],
+     "url": "https://arxiv.org/abs/2612.04362",
+     "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+     "published": "2026-12-02",
+     "comment": "",
+     "score": 42.5,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 1
+     },
+     "top_pis": [
+      "abbeel",
+      "goldberg",
+      "abhishek gupta",
+      "shuran song",
+      "jiajun wu",
+      "c. karen liu",
+      "karen liu",
+      "marco pavone",
+      "danica kragic",
+      "jan peters",
+      "dieter fox"
+     ],
+     "orgs": [
+      "physical intelligence"
+     ],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出EmbodiVerse，通过真实到仿真管线从真实场景构建覆盖开放世界具身与任务的大规模基准，并系统引入缺失配置信息、传感器故障和执行器故障等部署扰动，评估跨未见表征与意外条件的适应能力。<br><b>✨ 亮点</b> 构建1000项任务、143种具身的大规模基准并覆盖三类部署扰动；实验显示前沿基础模型跨形态操作与移动中涌现具身感知和在线识别，但精确接触控制与连续动态稳定仍是可靠安全动作瓶颈。<br><b>💡 启发</b> 开放世界具身泛化评测；故障鲁棒性与在线系统辨识；跨形态接触控制与动态稳定研究。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.03165",
+     "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+     "authors": [
+      "Zhongjin Luo",
+      "Haiyang Sun",
+      "Naiyu Fang",
+      "Zhenwei Wu",
+      "Shuhan Fang",
+      "Zhoujian Li",
+      "Siyuan Huang",
+      "Jianbo Liu",
+      "Hongsheng Li"
+     ],
+     "url": "https://arxiv.org/abs/2612.03165",
+     "abstract": "Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dexterous hands requires resources that capture fine-grained hand-object interactions within functional tasks. Script-based generators require task-specific engineering, while teleoperation incurs substantial operator effort, limiting the behaviors available for learning and evaluation. We introduce DexUnison, a simulation benchmark comprising 100 tabletop tasks across diverse application settings, covering sustained in-hand manipulation and independent finger actuation within functional activities. Each task pairs demonstrations for policy learning with executable environments, configurable initial states, and task-specific evaluators. We propose DexFactory, an automated Data Engine coordinating scene construction, manipulation synthesis, and evaluator generation. Code-as-Policy (CaP) generates task objects and control programs from language prompts, while reference-guided reinforcement learning transforms retargeted human interactions from videos and 3D data into robot policies. These learned policies provide demonstrations and callable skills, connecting dexterous contact control with CaP's geometric reasoning and task sequencing. CaP incorporates a recursive self-improvement (RSI) mechanism, coupling within-task debugging with cross-task reuse of validated code and procedural knowledge to support incremental benchmark expansion. Evaluation of representative policies shows that DexUnison remains highly challenging, establishing a testbed for advancing reliable dexterous manipulation. The project page is available at https://dexunison.github.io/",
+     "published": "2026-12-02",
+     "comment": "Project page: https://dexunison.github.io/",
+     "score": 24.0,
+     "routes": [
+      "data",
+      "learn",
+      "affordance",
+      "grasp"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "grasp": 1,
+      "learn": 3,
+      "data": 5
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出DexUnison仿真基准与DexFactory自动数据引擎，用Code-as-Policy从语言生成任务对象和控制程序，并用参考引导强化学习将视频与3D重定向的人类交互转为灵巧手策略，产出演示和可调用技能。<br><b>✨ 亮点</b> 构建覆盖100项桌面任务的基准，包含持续手内操作与独立手指驱动，并提供演示、可配置初始状态和任务评估器，代表性策略评估显示仍极具挑战。<br><b>💡 启发</b> 自动化数据引擎可迁移到其他具身操作数据构建；Code-as-Policy结合递归自提升与可调用技能，支持跨任务复用和基准增量扩展。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.03667",
+     "title": "WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning",
+     "authors": [
+      "Liyou Zhou",
+      "Omar Faris",
+      "Sebastian Pattinson",
+      "Fulvio Forni"
+     ],
+     "url": "https://arxiv.org/abs/2612.03667",
+     "abstract": "Teleoperation of robot arms is the backbone of dataset collection for imitation learning methods. Existing human-to-robot teleoperation solutions typically rely on mapping the human hand pose to the robot end-effector, rendering them ineffective for whole-arm teleoperation of redundant robot arms where null-space control is necessary for task execution. In this work, we propose WARM-T, a Whole-ARM Teleoperation framework that enables the intuitive control of the full robot arm articulation. Our method bridges the morphological difference between the human and robot arms by leveraging virtual model control, enabling the operation of different robot arms using a single algorithm. We demonstrate tasks where null-space control is crucial for success and highlight how the compliance and low-latency properties inherent to our approach enhance task performance. Finally, we show that the collected data can be used to train robotic policies for autonomous manipulation. All software is open-sourced and can be found at https://cam-cambridge.github.io/warm-t-website",
+     "published": "2026-12-02",
+     "comment": "8 pages, 10 figures, 3 tables. Submitted to IEEE RA-L. Project website and open-source code: https://cam-cambridge.github.io/warm-t-website",
+     "score": 16.5,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "RA-L",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出WARM-T全臂遥操作框架，用虚拟模型控制桥接人臂与机器人臂的形态差异，将人手操作映射为含冗余关节的全臂控制并实现零空间控制，单一算法可操作不同机械臂。<br><b>✨ 亮点</b> 在零空间控制关键任务中实现成功遥操作，并验证采集数据可训练自主操作策略；方法固有的顺应性与低延迟提升任务表现。<br><b>💡 启发</b> 冗余机械臂全臂遥操作与跨本体映射；虚拟模型控制结合低延迟顺应遥操作数据用于模仿学习。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.03290",
+     "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+     "authors": [
+      "Xiwen Chen",
+      "Zelin Li",
+      "Zhiruo Zhou",
+      "Yinghao Wang",
+      "Xiaojun Zhu",
+      "Houde Liu"
+     ],
+     "url": "https://arxiv.org/abs/2612.03290",
+     "abstract": "Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units. Vision-language-action models encode this information in latent features, making state errors difficult to measure or link to failures. We present MetricBridge, the first metric state interface between a frozen embodied vision-language model and a shared multi-embodiment policy. A lightweight readout head estimates state from the frozen model's features. A dynamics prediction module, learned autonomously from positions, provides controller states unavailable from images. A shared policy converts these states into short action sequences (action chunks) for three robot types. With only 17M trainable parameters (0.4% of the frozen 4B backbone), checkpoints trained with the same setup cover four benchmark suites under official protocols. Replacing state estimates with ground truth one component at a time links the WidowX performance loss to the grasped object's pose. MetricBridge achieves state-of-the-art success on WidowX (77.8%) and Google Robot Variant Aggregation (75.9%) among simulator-trained methods that use no reinforcement learning or test-time search, matching or exceeding several recent systems fine-tuned on real-robot data. Without training on perturbed data, it reaches 55.2% on the LIBERO-Plus robot-initial-state tests, well above the highest official leaderboard score. On a real robot arm, initializing from simulation-trained weights raises success from 57.6% to 78.8% compared with training from scratch across five tasks, bridging the sim-to-real gap and generalizing to a task absent from simulation.",
+     "published": "2026-12-02",
+     "comment": "",
+     "score": 16.4,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> MetricBridge 在冻结的具身视觉语言模型与共享多本体策略间建立度量状态接口，用轻量读出头从冻结特征估计物体和末端位姿，并用自主学习的动力学预测模块补足控制器状态，再由共享策略生成短动作块；仅训练17M参数（占4B主干0.4%）。<br><b>✨ 亮点</b> WidowX成功率77.8%、Google Robot Variant Aggregation 75.9%，LIBERO-Plus机器人初始状态测试55.2%超官方最高榜分，真实机械臂从零训练57.6%提升至78.8%。<br><b>💡 启发</b> 冻结大模型特征复用与低参数适配；多本体共享策略、可解释状态接口定位失败及仿真到真实迁移。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.03209",
+     "title": "AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models",
+     "authors": [
+      "Sehee Kweon",
+      "Wooyul Jung",
+      "Geunhee Kim",
+      "Donghwa Kang",
+      "Jiwon Mun",
+      "Byoung-Tak Zhang",
+      "Frank C. Park",
+      "Ali Pesaranghader",
+      "Alexander W. Olson"
+     ],
+     "url": "https://arxiv.org/abs/2612.03209",
+     "abstract": "Recent work has explored augmenting Vision-Language-Action (VLA) models with Chain-of-Thought (CoT) reasoning to improve robotic manipulation by generating intermediate deliberative representations prior to action prediction. While CoT can improve task performance, it also introduces significant inference overhead and may even degrade performance in simple or unambiguous situations where direct action prediction is sufficient. This raises a practical question for closed-loop robot control: When is reasoning necessary before acting? To address this, we propose Action-Uncertainty-Conditioned Chain-of-Thought (AUC-CoT), a training-free, inference-time framework for token-based VLA models that invokes CoT reasoning based on action uncertainty. A key challenge is measuring uncertainty over tokenized actions. Unlike language tokens, action tokens are discretized values of continuous motions, yet existing measures such as entropy treat them as unordered categories. We therefore propose Action-Uncertainty Metric, which incorporates distances between action bins to capture ambiguity between meaningfully different actions. CoT reasoning is triggered only when the resulting action-uncertainty score exceeds a threshold; otherwise, the model executes the action directly. Empirical results on four tasks of the LIBERO benchmark show that (i) AUC-CoT preserves or improves task success while reducing inference latency by more than 79%, and (ii) our Action-Uncertainty Metric identifies decision-critical moments more accurately than entropy.",
+     "published": "2026-12-02",
+     "comment": "Accepted at the CoRL 2026 Workshop on Modeling Uncertainty in Robotic World Models. 9 pages, 3 figures",
+     "score": 13.3,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "CoRL",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出免训练、推理时启用的AUC-CoT框架，面向token化VLA模型，用动作不确定性决定是否触发CoT：提出Action-Uncertainty Metric，将动作分箱间距离纳入不确定性度量，超过阈值才推理，否则直接执行动作。<br><b>✨ 亮点</b> 在LIBERO四个任务上保持或提升任务成功率，同时将推理延迟降低超过79%；Action-Uncertainty Metric比熵更准确识别决策关键时刻。<br><b>💡 启发</b> 按需推理与自适应计算；不确定性驱动的机器人闭环控制；将离散动作距离引入置信度评估。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "papers": [
@@ -5612,98 +5853,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 提出首个公开的语言标注水下遥操作数据集AQUAACT，将相机图像与人类摇杆指令及惯性测量配对，并建立闭环基准，用人类驾驶机制连接感知、语言指令与飞行控制。<br><b>✨ 亮点</b> 包含1.9小时真实和17.9小时仿真人类演示，仿真演示可迁移到真实并减少真实演示需求；七个策略闭环测试中无策略完成超过五分之一回合，陆上预训练大VLA未优于小策略从零训练。<br><b>💡 启发</b> 水下机器人数据采集与遥操作接口可迁移到水下巡检和作业；后续应研究陆上VLA向水下感知与控制的迁移及闭环基准评测。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-19",
-   "papers": [
-    {
-     "id": "arxiv:2610.22496",
-     "title": "Scaling Online Exploration for Robot Agents",
-     "authors": [
-      "Runhan Huang",
-      "Xiangcheng Zhang",
-      "Haoyu Chen",
-      "Yitong Li",
-      "Yen-Jen Wang",
-      "Bohan Lyu",
-      "Haotian Ye",
-      "Chuye Hong",
-      "Yixuan Wang",
-      "Chloe Su",
-      "Haoyu Xiong",
-      "Yangzhen Wu",
-      "Enze Xie",
-      "Travis Manderson",
-      "Stefano Ermon",
-      "Pieter Abbeel",
-      "Antonio Torralba",
-      "Dawn Song",
-      "Weirui Ye",
-      "Yilun Du"
-     ],
-     "url": "https://arxiv.org/abs/2610.22496",
-     "abstract": "Robot learning has advanced by scaling demonstration datasets and model capacity; however, deploying a new robot embodiment or task typically necessitates a dedicated teleoperation corpus. The resulting policies remain bounded by their imitation distributions, limiting generalization and continual self-improvement. We introduce RAX (Robot Agent eXploration), an open-source framework for robot agents centered on scaling exploration: enabling agents to improve by acquiring online experience and synthesizing executable programs. In RAX, a general-purpose coding agent generates robot control code, operating without action demonstration data, hand-engineered action primitives, or value-function guidance. Through online exploration, the agent identifies decision sequences that achieve task goals and compiles them into modular programs encapsulating the full perception-planning-control loop. Using RAX, we present a systematic multi-embodiment study on scaling online exploration across precision and long-horizon manipulation tasks using single-arm, bimanual, dexterous, mobile, and humanoid systems in simulation and on real robots. Generalization performance on unseen environments improves consistently as exploration scales. In simulation, RAX outperforms top baseline models by +37.4% on average. On real robots, RAX autonomously learns memory-dependent, articulated, high-precision, deformable, and long-horizon mobile manipulation tasks without human demonstrations, continually improving performance by composing verified skills from prior exploration sessions. As exploration scales, we observe emergent capabilities including active perception, error recovery, safety guardrails, and human-robot collaboration. We open-source RAX as a generalist robot-agent platform in which new robot embodiments are integrated through their APIs alone, without teleoperated data collection or policy training.",
-     "published": "2026-10-15",
-     "comment": "Project website is at https://robot-agent-exploration.com/",
-     "score": 17.8,
-     "routes": [
-      "data",
-      "learn"
-     ],
-     "route_hits": {
-      "learn": 1,
-      "data": 4
-     },
-     "top_pis": [
-      "abbeel",
-      "yilun du"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出开源机器人智能体框架RAX，用通用编程智能体在无动作演示、手工动作原语和价值函数下生成控制代码，通过在线探索识别达成目标的决策序列并编译为封装感知—规划—控制闭环的模块化程序，实现跨本体规模化探索。<br><b>✨ 亮点</b> 仿真中平均超过顶级基线+37.4%，未见环境泛化随探索规模持续提升；真实机器人无需人类演示即可学习记忆依赖、铰接、高精度、可变形和长时移动操作任务，并涌现主动感知、错误恢复、安全护栏和人机协作能力。<br><b>💡 启发</b> 代码智能体驱动的在线探索与技能编译；仅靠API集成新本体、免遥操作数据采集与策略训练。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.23849",
-     "title": "Blind Precise Assembly: Proprioceptive Sim-to-Real Peg-in-Hole for Diverse Parts",
-     "authors": [
-      "Antonia Bronars",
-      "Younghyo Park",
-      "Kushal Kedia",
-      "Pulkit Agrawal"
-     ],
-     "url": "https://arxiv.org/abs/2610.23849",
-     "abstract": "Every robot already carries high-resolution contact sensors: its own joints. Legged robots and humanoids exploit them to walk, run, and track whole-body motions without vision, but there the contacts are large and forceful. Is joint sensing also enough for precise, contact-rich assembly, where the robot must find a millimeter-scale opening, mesh gear teeth, or catch a thread through light contact? We study this question by training blind assembly policies that observe only a short history of joint positions, velocities, and their own actions, without visual, force, torque, or tactile sensing. The poses of both the fixture and the part are unknown to the policy, and the grasp is randomized substantially. The policy must therefore assemble the parts through contact, sensed exclusively through its own proprioception. Trained with reinforcement learning entirely in simulation over randomized parts, grasps, and contacts, such policies learn peg insertion, gear meshing, and nut threading. The peg insertion policy transfers zero-shot to the real world and inserts pegs of different shapes and sizes in 73% of trials. Controlled comparisons with matched visual policies in simulation show that blind policies generalize far better to unseen part shapes and sizes, though they can be slower. Training such policies needs thousands of different assemblies, each simulated with its clearance intact, so we also release an open-source generator that builds them procedurally from exact convex pieces for MuJoCo; it is more accurate and faster than convex decomposition or MuJoCo's signed-distance collision. Videos and interactive simulations are at https://younghyopark.me/blind-proprioceptive-assembly/.",
-     "published": "2026-10-16",
-     "comment": "21 pages, 15 figures, 7 tables. Antonia Bronars and Younghyo Park contributed equally. Project page: https://younghyopark.me/blind-proprioceptive-assembly/",
-     "score": 15.8,
-     "routes": [
-      "data",
-      "affordance",
-      "tactile",
-      "learn"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "tactile": 1,
-      "learn": 1,
-      "data": 2
-     },
-     "top_pis": [
-      "pulkit agrawal"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 仅用关节位置、速度和动作历史训练强化学习盲装配策略，在仿真中随机化工件与夹具位姿、抓取和接触，使机器人纯靠本体感觉通过接触完成插销插入、齿轮啮合和螺母拧入。<br><b>✨ 亮点</b> 插销策略零样本迁移到真实世界，对不同形状和尺寸插销成功率为73%，仿真对照显示盲策略对未见零件形状和尺寸的泛化明显优于视觉策略但速度较慢。<br><b>💡 启发</b> 无视觉/力触觉的接触丰富装配与本体感觉接触感知；精确间隙程序化仿真生成支撑sim-to-real。",
      "summary_source": "deepseek"
     }
    ]
