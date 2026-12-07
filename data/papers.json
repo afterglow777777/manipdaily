@@ -1,6 +1,176 @@
 {
- "generated_at": "2026-12-06 16:00",
+ "generated_at": "2026-12-07 16:48",
  "days": [
+  {
+   "date": "2026-12-07",
+   "papers": [
+    {
+     "id": "arxiv:2612.07365",
+     "title": "MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction",
+     "authors": [
+      "Weijin Lv",
+      "Chaozheng Guo",
+      "Guodong Wang",
+      "Yuqi Jiang",
+      "Yunlong Zhang",
+      "Siyou Tang",
+      "Xichen Zhang",
+      "Huilin Li",
+      "Zhe Xin",
+      "Jiacheng Liu",
+      "Shilong Jin",
+      "Xiangyi Zheng",
+      "You Sun",
+      "Mengxin Pei",
+      "Li Zeng",
+      "Jialun Zhang",
+      "Xinmin Liu",
+      "Junjie Liu",
+      "Yinian Mao"
+     ],
+     "url": "https://arxiv.org/abs/2612.07365",
+     "abstract": "Reliable hand-object contact labels are essential for understanding contact-rich interactions, yet individual modalities are limited by visibility, sensor coverage, and geometric errors. We introduce MT-HOI, a benchmark jointly collecting time-aligned egocentric visual, bimanual tactile, and optical motion capture (mocap) data. MT-HOI comprises approximately 100 hours and 43 million frames across 1,800 episodes, 454 tasks, and 219 objects. Human annotators integrate multimodal evidence to provide frame-level contact ground truth per hand-object pair. The dataset associates annotations with object names and interaction types, covers successful manipulation and simulated failures, and provides event-level semantic annotations. The synchronized observations and annotations support applications including hand-pose estimation and evaluation against mocap-based references, hand-object contact detection, visual-tactile learning and pressure prediction, and manipulation-failure analysis. Data collection is ongoing, and the dataset continues to expand.",
+     "published": "2026-12-04",
+     "comment": "15 pages, 9 figures, 2 tables",
+     "score": 16.0,
+     "routes": [
+      "affordance",
+      "data",
+      "tactile",
+      "learn"
+     ],
+     "route_hits": {
+      "affordance": 2,
+      "tactile": 1,
+      "learn": 1,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 构建MT-HOI多模态第一人称手-物交互基准，时间对齐视觉、双手触觉与光学动捕，并由人工融合多模态证据生成逐帧、每手-物对的接触真值，标注关联物体名称、交互类型、成功/模拟失败及事件级语义。<br><b>✨ 亮点</b> 约100小时、4300万帧、1800个片段、454项任务、219个物体。<br><b>💡 启发</b> 可用于手姿估计与动捕参考评估、接触检测、视觉-触觉学习与压力预测；支撑操作失败分析与事件级语义建模。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.07450",
+     "title": "AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models",
+     "authors": [
+      "Shichao Fan",
+      "Kun Wu",
+      "Zhuo Zhou",
+      "Wenxi Huang",
+      "Ensong Liu",
+      "Xinhua Wang",
+      "Chengshi Shi",
+      "Hongxi Yan",
+      "Yifei Li",
+      "Xiang Cheng",
+      "Zhengping Che",
+      "Qingjie Liu",
+      "Min Wan"
+     ],
+     "url": "https://arxiv.org/abs/2612.07450",
+     "abstract": "Vision-language-action (VLA) models provide general-purpose capabilities for robotic manipulation. However, adapting them to downstream sensory configurations does not always benefit from richer inputs: single-view observations can outperform multi-view fusion, while introducing modalities scarce or absent during pretraining, such as tactile sensing, can reduce performance. These results suggest that uniformly processing all sensory tokens may be suboptimal because their relevance to action generation varies across task stages. To address this issue, we propose \\ourmethod (\\textbf{A}ction-Relevant \\textbf{M}ultimodal \\textbf{T}oken Routing via \\textbf{E}xpert \\textbf{C}hoice), a mixture-of-experts framework in which an always-on Shared Expert processes the complete multimodal sequence and an \\emph{Expert-Choice Token Router} selects a subset of tokens for additional expert processing. We further introduce \\emph{Temporal Motion-Saliency Guidance}, which uses temporal motion information to guide ECTR toward motion-salient tokens. % experiments result Experiments on long-horizon and visuo-tactile simulation benchmarks, as well as real-world tasks with a humanoid robot, show that \\ourmethod improves manipulation performance over baseline methods and makes more effective use of tactile sensing in contact-rich manipulation.",
+     "published": "2026-12-04",
+     "comment": "Accepted to AAAI 2027. Includes supplementary material",
+     "score": 14.0,
+     "routes": [
+      "learn",
+      "data",
+      "affordance",
+      "tactile"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 1,
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出AM-TEC，一种基于专家选择的多模态token路由MoE框架：常开共享专家处理完整多模态序列，专家选择路由器仅将部分token分派给额外专家，并用时序运动显著性引导路由器关注运动显著token。<br><b>✨ 亮点</b> 在长时程与视触觉仿真基准及真实人形机器人任务上优于基线，并更有效地利用触觉完成接触丰富操作。<br><b>💡 启发</b> 按任务阶段动态路由多模态token；以时序运动显著性作为路由先验，可迁移至多传感器机器人策略与触觉融合研究。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.07741",
+     "title": "MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control",
+     "authors": [
+      "Chenchang Li",
+      "Wanxin Jin",
+      "Haoyong Yu"
+     ],
+     "url": "https://arxiv.org/abs/2612.07741",
+     "abstract": "Transferring human manipulation demonstrations across robot embodiments offers a scalable alternative to collecting robot-specific demonstrations, but differences in contact geometry and actuation make such transfer challenging. We present MorphMPC, a morphology-aware framework that formulates adaptive contact assignment and differentiable contact model predictive control as a bilevel optimization problem. The outer level selects human-to-robot correspondences of contact sites based on closed-loop manipulation performance, while the inner level optimizes robot controls through differentiable contact dynamics. The same contact-implicit MPC formulation supports closed-loop execution on hardware without requiring a simulation-trained policy to be transferred or adapted. We evaluate MorphMPC on 12 simulated manipulation tasks across a four-finger dexterous hand, reduced-finger configurations, and a parallel-jaw gripper. The results show improved task success and tracking accuracy through adaptive contact assignment, particularly when fewer robot fingers are available. Average per-demonstration retargeting time yields an approximately 85x speedup over the RL-based pipeline. Physical experiments achieve 82.5% task success, compared with 47.5% for a fixed-correspondence sampling-based baseline. These results demonstrate the potential to scale human demonstration reuse across robot morphologies within a shared contact-aware control framework.",
+     "published": "2026-12-04",
+     "comment": "16 pages, 9 figures",
+     "score": 12.6,
+     "routes": [
+      "data",
+      "affordance",
+      "grasp",
+      "learn"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "grasp": 1,
+      "learn": 1,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出形态感知的MorphMPC，将人-机器人接触点自适应对应与可微接触模型预测控制组成双层优化：外层按闭环操作性能选择接触对应，内层用可微接触动力学优化机器人控制。同一接触隐式MPC可直接在硬件闭环执行，无需迁移或适配仿真训练策略。<br><b>✨ 亮点</b> 在12个仿真任务（四指灵巧手、减指配置和平行夹爪）上，自适应接触分配提升成功率与跟踪精度，少指时尤明显；每演示平均重定向较RL流程约85倍加速，实物任务成功率82.5%，固定对应采样基线47.5%。<br><b>💡 启发</b> 跨形态人演示复用与自适应接触对应；接触隐式MPC直接硬件闭环可迁移至少指灵巧手、夹爪及接触丰富操作。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.07033",
+     "title": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models",
+     "authors": [
+      "Zixuan Huang",
+      "Yanxiang Ma",
+      "Jianyuan Guo",
+      "Jiaqi Liu",
+      "Leyang Wang",
+      "Jiahang Bai",
+      "Ze Chen",
+      "Kaixin Liu",
+      "Erjin Zhou",
+      "Chang Xu"
+     ],
+     "url": "https://arxiv.org/abs/2612.07033",
+     "abstract": "Vision-language-action (VLA) models provide a foundation for lightweight online reinforcement learning in fine manipulation. However, reconstructing their hidden features does not guarantee that control-relevant information is preserved, and a lightweight controller must also learn to use the resulting readouts effectively. To address these challenges, we propose Sight-RLT, a framework for extracting and aggregating control-relevant readouts from frozen VLA features. Hidden pooling serves as our primary readout, exposing the mean response of each original VLA feature channel without additional readout training. We complement hidden pooling with Action-Q, which uses demonstration actions to learn scoped token-wise attention and emphasize local cues that global averaging can dilute. To enable effective joint use of these readouts, we develop context-conditioned late fusion in the actor and critics. Each branch processes its readout with the same control context before fusion. To support controlled comparisons, we introduce ManiSkill-Fine, a simulation suite for evaluating online policy improvement in visual fine manipulation. Sight-RLT achieves state-of-the-art performance on ManiSkill tasks and ManiSkill-Fine, where relative improvements over RLT reach 22.3% on seen initializations and 26.7% on unseen initializations. Real-world experiments, ablation studies, and geometry probes further support the effectiveness of our readouts and fusion design across diverse manipulation tasks. The code will be released.",
+     "published": "2026-12-04",
+     "comment": "22 pages, 16 figures. Project page: https://thesleepypig.github.io/Sight-RLT-web/",
+     "score": 12.6,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 4,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出Sight-RLT，从冻结VLA特征中以隐藏池化提取各通道均值响应，并用示范动作训练Action-Q的token级注意力补充局部线索，再在actor与critic中按控制上下文晚期融合这些readout，用于轻量在线强化学习精细操作。<br><b>✨ 亮点</b> 在ManiSkill与ManiSkill-Fine达到SOTA，相对RLT在已见初始化上提升22.3%、未见初始化上提升26.7%。<br><b>💡 启发</b> 冻结VLA特征复用与通道级readout；控制上下文晚期融合用于视觉精细操作在线强化学习。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "papers": [
@@ -5561,191 +5731,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 提出ASTEROID学生-教师监督框架，让学生先在部分可观测环境中收集在线策略上下文，再由特权专家基于该上下文提供动作标签并直接蒸馏，从而学会测试时探索，即不确定时搜索、隐藏状态揭示后利用。<br><b>✨ 亮点</b> 在11类环境中固定探索预算下回报约2倍，交互量比RL基线少约100倍，探索优于前沿模型；迁移到视觉受限真实机器人操作，成功率较标准蒸馏提升40%。<br><b>💡 启发</b> 在线历史条件化的特权专家蒸馏；部分可观测机器人操作、导航及仿真到现实的测试时主动探索迁移。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-22",
-   "papers": [
-    {
-     "id": "arxiv:2610.30097",
-     "title": "AtomicRL: Atomic Reinforcement Learning for Long-Horizon Robotic Manipulation",
-     "authors": [
-      "Likui Zhang",
-      "Zhe Zhu",
-      "Zhihao Zhan",
-      "Yibo Bai",
-      "Hanlin Wang",
-      "Dongwei Li",
-      "Bin Wang",
-      "Tianle Zhang",
-      "Xiaodan Liang",
-      "Liang Lin"
-     ],
-     "url": "https://arxiv.org/abs/2610.30097",
-     "abstract": "Vision-language-action (VLA) models have shown promise in robotic manipulation, but imitation learning (IL) alone often struggles to master complex long-horizon skills. Reinforcement learning (RL) offers an effective avenue for further improving VLA policies. However, existing VLA-RL methods typically suffer from delayed and biased credit assignment due to trajectory-level sparse rewards, while imbalanced subtask mastery creates bottlenecks that limit overall performance. To address these challenges, we propose AtomicRL, an RL post-training framework that leverages atomic task structures for reliable credit assignment and adaptive exploration. AtomicRL introduces Semantic-Aware Policy Optimization (SAPO), which uses semantic-aware gating to constrain TD residuals from failed atomic subtasks from propagating across task boundaries, mitigating credit contamination while preserving intra-subtask credit assignment and value bootstrapping. In addition, Bottleneck-Adaptive Target Exploration (BATE) dynamically coordinates task sampling and local exploration incentives based on the mastery of individual atomic subtasks, directing learning toward the remaining bottlenecks. Finally, we develop a Real2Sim2Real pipeline that bridges online RL in simulation with real-world deployment, facilitating practical transfer to physical robots. On LIBERO-LONG, AtomicRL achieves absolute performance gains of 3.6% and 4.0% over PPO across two VLA architectures. On CALVIN ABC-D, it improves full-task performance by up to 9.5% over PPO. Combined with the Real2Sim2Real pipeline, AtomicRL further improves real-world task performance by an average of 21.3%. These results demonstrate that AtomicRL effectively improves the learning efficiency and manipulation performance of VLA policies on long-horizon tasks.",
-     "published": "2026-10-21",
-     "comment": "",
-     "score": 18.4,
-     "routes": [
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "learn": 5,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": false,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出AtomicRL强化学习后训练框架，利用原子任务结构实现可靠信用分配与自适应探索；SAPO用语义感知门控阻断失败原子子任务的TD残差跨任务边界传播，BATE按各原子子任务掌握度动态调度采样与局部探索以聚焦瓶颈。<br><b>✨ 亮点</b> LIBERO-LONG上较PPO在两种VLA架构上绝对提升3.6%和4.0%，CALVIN ABC-D全任务最高提升9.5%，结合Real2Sim2Real管线真实任务平均提升21.3%。<br><b>💡 启发</b> 原子子任务结构可用于长程操作信用分配与瓶颈驱动探索；Sim2Real在线强化学习管线可迁移至真实机器人策略后训练。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.29676",
-     "title": "DriveMLP: When Training Strategy Outperforms Model Complexity in Autonomous Driving",
-     "authors": [
-      "Alessandro Canevaro",
-      "Julian Schmidt",
-      "Hang Yu",
-      "Ye Jin",
-      "Sajad Marvi",
-      "Georg Martius",
-      "Julian Jordan"
-     ],
-     "url": "https://arxiv.org/abs/2610.29676",
-     "abstract": "Learning motion planning policies that remain reliable under closed-loop execution is a central challenge in Autonomous Driving (AD). Imitation Learning (IL) scales well to large AD datasets but suffers from distribution shift, causal confusion, and compounding errors under closed-loop execution. In contrast, Reinforcement Learning (RL) typically requires handcrafted rule-based rewards and massive simulation. We study a simple closed-loop IL framework that uses RL purely as an optimization tool, guided by a trajectory-distance reward derived from logged expert data. We refer to this training strategy as Expert-Guided RL (EGRL). Through a controlled empirical study we find evidence that the training procedure, rather than model size and complexity, accounts for a substantial part of the performance gains. We then introduce DriveMLP, a lightweight MLP policy trained with EGRL, as a simple instantiation of these findings. It achieves a score of 86.51 on the nuPlan Val14 Reactive benchmark, a +3.2 point improvement over the previous best IL planner (Flow Planner), with >15x faster inference. Code is available at: https://github.com/alessandro-canevaro/DriveMLP .",
-     "published": "2026-10-21",
-     "comment": "Accepted at 2026 Conference on Robot Learning (CoRL)",
-     "score": 16.5,
-     "routes": [
-      "data",
-      "learn"
-     ],
-     "route_hits": {
-      "learn": 2,
-      "data": 3
-     },
-     "top_pis": [
-      "georg martius"
-     ],
-     "orgs": [],
-     "venue": "CoRL",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出EGRL训练策略，将强化学习仅作为闭环模仿学习的优化工具，并用日志专家轨迹距离构造奖励，据此以轻量MLP实现DriveMLP；受控实验表明性能增益主要来自训练过程而非模型规模与复杂度。<br><b>✨ 亮点</b> DriveMLP在nuPlan Val14 Reactive基准取得86.51分，较此前最佳IL规划器Flow Planner提升3.2分，推理速度超过15倍。<br><b>💡 启发</b> 训练策略优先于模型复杂度；专家轨迹奖励驱动的闭环优化可迁移至实时机器人规划控制。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.28948",
-     "title": "COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation",
-     "authors": [
-      "Jiahui Yang",
-      "Jason Jingzhou Liu",
-      "Ray Muxin Liu",
-      "Andrew E. Wang",
-      "Kenneth Shaw",
-      "Deepak Pathak",
-      "Ruslan Salakhutdinov"
-     ],
-     "url": "https://arxiv.org/abs/2610.28948",
-     "abstract": "Mobile manipulators must adapt not only to objects, but also to the spatial context in which they appear: where to position the base, how to manipulate, and where to look while navigating surrounding scene geometry. To address this, we present COWBOY, a scalable sim-to-real framework for learning such contextual whole-body manipulation. On whole-body dexterous grasping, COWBOY transfers zero-shot to hundreds of objects and diverse in-the-wild scenes, spanning cluttered tabletops, shelves, drawers, and other unstructured settings. Rather than learning scene adaptation directly with RL in simulation, a vectorized environment-aware whole-body controller (WBC) handles reaching in thousands of scenes by coordinating base-arm motion, collision avoidance, and active vision. Then, local RL experts are trained in local scenes for object interaction and can be reused across thousands of full-scene layouts. We distill these composed WBC-RL teachers into a single vision policy that controls the mobile base, arm, dexterous hand, and actuated camera from point-cloud observations. The resulting policy exhibits contextual whole-body behavior, automatically adapting base placement, camera viewpoint, arm trajectory, and grasp strategy to observed scene and object geometry. Videos are available at https://cowboy-manip.com",
-     "published": "2026-10-20",
-     "comment": "Website at https://cowboy-manip.com",
-     "score": 15.0,
-     "routes": [
-      "data",
-      "grasp",
-      "learn"
-     ],
-     "route_hits": {
-      "grasp": 1,
-      "learn": 1,
-      "data": 3
-     },
-     "top_pis": [
-      "deepak pathak"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": false,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出COWBOY仿真到现实框架，用向量化环境感知全身控制器协调底座-机械臂运动、避障和主动视觉完成数千场景到达，并将可跨场景复用的局部物体交互RL专家蒸馏为单一点云视觉策略，联合控制移动底座、机械臂、灵巧手与主动相机。<br><b>✨ 亮点</b> 零样本迁移到数百个物体及杂乱桌面、货架、抽屉等多样真实场景，自动适配底座位置、相机视角、臂轨迹与抓取策略；局部RL专家可复用到数千个完整场景布局。<br><b>💡 启发</b> WBC+局部RL+蒸馏范式可迁移至仓储物流和家庭移动操作；点云主动视觉全身策略适合非结构化场景部署。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.28480",
-     "title": "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model",
-     "authors": [
-      "Qiayuan Liao",
-      "Yiyang Shao",
-      "Junfeng Long",
-      "Kevin Zakka",
-      "Roberto Horowitz",
-      "Pieter Abbeel",
-      "Koushil Sreenath"
-     ],
-     "url": "https://arxiv.org/abs/2610.28480",
-     "abstract": "Tracking large human-motion datasets has become the dominant route to general, expressive humanoid whole-body control, but scaling across many motions is expensive. Current pipelines use model-free reinforcement learning, either merging per-motion specialists through lossy distillation, or brute-forcing a single policy with cluster-scale compute. SuperMimic amortizes learning across all motions with one differentiable world model of their shared dynamics, fit from logged transitions of a standard rigid-body simulator. The world model and the tracking policy train together in one loop, and backpropagation-through-time over short imagined rollouts gives the policy analytic gradients. Fast imagined rollouts and analytic gradients make policy learning efficient. In 3 hours on a single GPU, SuperMimic surpasses the return of a state-of-the-art motion tracker baseline trained for 7 days on 128 GPUs. It reduces GPU-hours by more than $1000\\times$ and fails on only 25 of 129,514 benchmark motions, versus 179 failures for the baseline. After 9.8 hours on two GPUs, SuperMimic achieves zero failures. From 1 to 264 hours of motion, the world model's prediction error stays stable, and GPU-hours to a target return grow slowly. Our policy transfers to a physical Unitree G1 across diverse and acrobatic motions. SuperMimic removes compute as the bottleneck to scaling humanoid whole-body control, making it practical to measure motion-tracking scaling laws.",
-     "published": "2026-10-20",
-     "comment": "Accepted at CoRL 2026 (Oral). Project website: https://supermimic.github.io",
-     "score": 14.5,
-     "routes": [
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "learn": 2,
-      "data": 2
-     },
-     "top_pis": [
-      "abbeel"
-     ],
-     "orgs": [],
-     "venue": "CoRL",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 用从标准刚体仿真器日志拟合的单一可微世界模型摊销所有动作的共享动力学，并让世界模型与跟踪策略在同一循环中联合训练，通过短时想象rollout的BPTT为策略提供解析梯度。<br><b>✨ 亮点</b> 单GPU 3小时超过基线128GPU 7天训练的回报，GPU小时降超1000倍；129514个基准动作仅失败25个而基线失败179个；两GPU 9.8小时达到零失败，并迁移到Unitree G1。<br><b>💡 启发</b> 可微世界模型与策略联合训练用于大规模机器人全身控制；短时想象rollout加解析梯度降低算力并支撑动作跟踪缩放规律研究。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.29161",
-     "title": "SimPT: An Automated Simulation Framework for Intervention-Based VLA Post-Training",
-     "authors": [
-      "Caicheng Wang",
-      "Zipeng Ye",
-      "Zhexuan Zhou",
-      "Zilong Huang",
-      "Xi Zhang",
-      "Yuchen Xie"
-     ],
-     "url": "https://arxiv.org/abs/2610.29161",
-     "abstract": "Human-in-the-loop (HIL) post-training improves vision-language-action (VLA) policies through expert corrections, but costly human supervision and repeated real-robot evaluation limit algorithm exploration and development. We introduce SimPT (Simulation-based Post-Training), a simulation framework that automates intervention-based VLA post-training by integrating policy rollouts, corrective data collection, policy training, and standalone evaluation. To automatically determine intervention timing and recovery strategies, we develop an Agent-Compiled Progress Graph that tracks task progress using privileged simulator state and retains stable snapshots during policy execution. After a rollout fails, a CuRobo-based expert attempts recovery from these snapshots, starting at more advanced task stages and falling back to earlier ones as needed to generate corrective trajectories. We implement and compare four post-training methods, RECAP, HG-DAgger, DPO+SFT, and FlowPRO, across seven RoboTwin manipulation tasks. Relative to a fixed-interval snapshot baseline, the Progress Graph reduces recovery attempts by 75.0% and increases recovery success from 93.4% to 98.9%. Using SimPT, we develop RECAP-CF-LPF, a refinement of RECAP that combines cross-fitting and low-pass filtering of value predictions. This refinement increases the overall success rate from 76.50% to 79.36% in held-out simulation trials. In real-robot HIL post-training, it increases the success rate from 72% to 96% across 25 scenarios of an Ethernet cable-insertion task. These results demonstrate the utility of SimPT for exploring and developing VLA post-training algorithms.",
-     "published": "2026-10-21",
-     "comment": "11 pages, 6 figures",
-     "score": 13.4,
-     "routes": [
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "learn": 3,
-      "data": 1
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出SimPT仿真后训练框架，用Agent-Compiled Progress Graph基于特权模拟状态跟踪任务进度并保留稳定快照，失败后由CuRobo专家从快照恢复或回退生成纠正轨迹，自动化VLA干预式后训练全流程。<br><b>✨ 亮点</b> 相对固定间隔快照基线，恢复尝试减少75.0%、恢复成功率由93.4%升至98.9%；RECAP-CF-LPF将仿真总体成功率由76.50%升至79.36%，真机线缆插入25场景成功率由72%升至96%。<br><b>💡 启发</b> 特权状态进度图用于自动干预与纠错数据采集；跨拟合与低通滤波稳定价值预测以提升后训练和真机迁移效果。",
      "summary_source": "deepseek"
     }
    ]
