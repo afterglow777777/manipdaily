@@ -1,6 +1,207 @@
 {
- "generated_at": "2026-12-07 16:48",
+ "generated_at": "2026-12-08 19:10",
  "days": [
+  {
+   "date": "2026-12-08",
+   "papers": [
+    {
+     "id": "arxiv:2612.10615",
+     "title": "Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation",
+     "authors": [
+      "Yihang Li",
+      "Tianyu Sun",
+      "Zhicheng Song",
+      "Sicheng Xuan",
+      "Shuo Jiang",
+      "Bin He"
+     ],
+     "url": "https://arxiv.org/abs/2612.10615",
+     "abstract": "Dexterous manipulation requires tactile feedback to perceive and regulate physical contact. However, tactile sim-to-real reinforcement learning (RL) faces a clear trade-off: binary contact signals transfer easily yet discard directional force capability and slip boundaries, whereas high-fidelity force simulations preserve richer physics yet are costly to compute and sensitive to modeling and calibration errors. To bridge this gap, we introduce a physics-based tactile representation that shifts tactile modeling from exact instantaneous contact forces to object-centric task-relevant wrench feasibility. Specifically, we construct Coulomb friction cones from contact geometry and friction parameters, and map them into an object-centric 6D Grasp Wrench Space (GWS) under normalized force budgets to characterize the feasible wrench set of the current contact configuration. We quantify the maximum feasible wrench magnitude along the task direction via linear programming to guide policy learning. By exploiting the scale invariance of frictional constraints, this representation reduces reliance on precise force calibration and is hypothesized to improve sim-to-real robustness. In strictly paired preliminary evaluations at a matched early budget, policies learned with this representation outperform the SimToolReal baseline across all metrics, boosting full 10-waypoint completion by 71.4% relatively (+10.42 pp) and reducing object drops by 8.33 pp.",
+     "published": "2026-12-07",
+     "comment": "",
+     "score": 19.8,
+     "routes": [
+      "learn",
+      "data",
+      "affordance",
+      "tactile"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 1,
+      "learn": 3,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出以物体为中心的任务相关力旋量可行性触觉表征，由接触几何与摩擦参数构造库仑摩擦锥，在归一化力预算下映射为6D抓取力旋量空间可行集，并用线性规划量化任务方向最大可行力旋量以指导策略学习。<br><b>✨ 亮点</b> 匹配早期预算的严格配对初步评估中全面优于SimToolReal，完整10路点完成率相对提升71.4%（+10.42个百分点），物体掉落减少8.33个百分点。<br><b>💡 启发</b> 摩擦锥与GWS可行域表征可迁移至触觉sim-to-real和抓取接触构型评估；以任务方向最大可行力旋量作为策略学习引导信号。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.10550",
+     "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
+     "authors": [
+      "Alvin Zhu",
+      "Mengda Xu",
+      "Yifan Hou",
+      "Shenli Yuan",
+      "Ken Goldberg",
+      "Pieter Abbeel",
+      "Linxi \"Jim\" Fan",
+      "Yuke Zhu"
+     ],
+     "url": "https://arxiv.org/abs/2612.10550",
+     "abstract": "Human-in-the-loop DAgger improves a robot policy by training on human corrections of its failures. Correcting a dexterous hand requires feedback of the policy's intended action and of the hand's contact with the object. A takeover replaces the policy's command with the human's and conveys nothing about the policy's intention. The command can then jump and disturb a grasped object, and the human can introduce large motion strategy changes. We present Dex-DAgger, a remote compliant DAgger system for long-horizon, contact-rich dexterous hand tasks such as tool use and in-hand rotation. Dex-DAgger leverages compliance control to render policy-intention and environment-contact feedback through an active glove. The human can thus correct the hand while the policy keeps running, and return toward it before hand-back. The 16-degree-of-freedom glove is kinematically matched to joints of the target robot hand and synchronized to the running policy. With one round of 20 corrective episodes per task, Dex-DAgger raises the average end-to-end success of a post-trained GR00T 2 world-action model on six real-robot tasks from 0.29 to 0.69. The same number of additional demonstrations reaches 0.30, and takeover DAgger on the same synchronized glove reaches 0.48. These results show that remote compliant correction and kinematically matched hardware together enable learning for highly dexterous manipulation. Videos are available at: https://research.nvidia.com/labs/gear/dex-dagger/",
+     "published": "2026-12-07",
+     "comment": "Project page: https://research.nvidia.com/labs/gear/dex-dagger/",
+     "score": 18.5,
+     "routes": [
+      "affordance",
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "learn": 1,
+      "data": 1
+     },
+     "top_pis": [
+      "abbeel",
+      "goldberg",
+      "yuke zhu"
+     ],
+     "orgs": [
+      "nvidia"
+     ],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出Dex-DAgger远程柔顺DAgger系统，用16自由度主动手套经柔顺控制向人反馈策略意图与环境接触，使人能在策略持续运行时纠正灵巧手并在交接前回归策略；手套与目标机器人手关节运动学匹配并与运行策略同步。<br><b>✨ 亮点</b> 每个任务仅一轮20次纠正回合，就将后训练GR00T 2世界行动模型在六个真实机器人任务上的平均端到端成功率从0.29提升到0.69；同数量额外示范为0.30，同同步手套上的接管式DAgger为0.48。<br><b>💡 启发</b> 非接管式柔顺人机纠正可迁移到长时程接触丰富操作和远程遥操作；运动学匹配的主动反馈手套为传递策略意图与接触反馈提供硬件范式。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.11498",
+     "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+     "authors": [
+      "Kuangji Zuo",
+      "Jiaqi Bai",
+      "Zhuoyuan Yu",
+      "Wenqi Liang",
+      "Chuhao Zhou",
+      "Bofan Lyu",
+      "Hengyu Dai",
+      "Junpeng Zhang",
+      "Tong Li",
+      "Yiyan He",
+      "Zhiqin Zhang",
+      "Fengrui Huang",
+      "Wenrui Hu",
+      "Daoyuan Zhu",
+      "Yuhang Zhang",
+      "Yuman Gao",
+      "Jindou Jia",
+      "Jiahua Dong",
+      "Jianfei Yang"
+     ],
+     "url": "https://arxiv.org/abs/2612.11498",
+     "abstract": "Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled assets rather than real deployment spaces, lack visual and geometric fidelity, focus on rigid and articulated objects, and rarely support cross-embodiment or cross-scene evaluation. To address these challenges, we propose Humanoid World, a comprehensive sim-to-real benchmark for whole-body loco-manipulation and dexterous manipulation. Specifically, we reconstruct 50 scenes from real-world homes, hotels, restaurants, and offices with LiDAR and 3D Gaussian Splatting, and a coding agent builds 1K physically validated assets spanning rigid, articulated, deformable, granular, and liquid interactions. A coding agent also generates demonstrations in these scenes, physically verifying each stage and reusing validated skills across tasks and embodiments. The benchmark provides 100 tasks for multiple humanoids, including 40 foundational interaction, 20 dexterous manipulation, and 40 long-horizon compositional tasks, and supports within-scene, cross-scene, and sim-to-real evaluation. On Humanoid World, representative imitation-learning policies, vision-language-action models, and world action models struggle with long-horizon execution and dexterous manipulation and achieve limited success in unseen scenes. On the real Unitree G1, policies trained in simulation transfer zero-shot to foundational interaction tasks, whereas long-horizon compositional tasks require few-shot fine-tuning on real demonstrations for deployment.",
+     "published": "2026-12-07",
+     "comment": "Project page: https://humanoidworld.github.io/",
+     "score": 18.0,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 5
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 构建从仿真到真实的人形全身移动操作与灵巧操作基准，基于LiDAR和3D高斯泼溅重建50个真实家居、酒店、餐厅和办公场景，并用编码智能体生成1K个经物理验证的多材质资产及可跨任务跨具身复用的示范，提供100个任务和场景内、跨场景、仿真到真实评测。<br><b>✨ 亮点</b> 基准含50个真实重建场景、1K个物理验证资产和100个任务（40基础交互、20灵巧操作、40长程组合）；在真实Unitree G1上，仿真训练策略对基础交互任务实现零样本迁移，长程组合任务需少量真实示范微调。<br><b>💡 启发</b> 真实场景高保真重建与物理验证资产生成；跨场景跨具身评测；长程灵巧操作需少量真实示范微调。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.10136",
+     "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
+     "authors": [
+      "Jaesung Lee",
+      "Sungwoo Park",
+      "Donghyun Hwang"
+     ],
+     "url": "https://arxiv.org/abs/2612.10136",
+     "abstract": "Acquiring high-quality demonstration data for dexterous robotic hand manipulation remains challenging because conventional methods either lose critical force information during collection or require complex, error-prone retargeting processes. In this paper, we propose DexFIT (Dexterous Force-Informed Transfer), a system designed to transfer human contact forces to a robotic hand in real-time through a kinematically isomorphic wearable glove equipped with integrated fingertip tactile sensors. The glove's 16-degree-of-freedom (DoF) joint structure is mechanically identical to the target robot hand, thereby eliminating the need for retargeting entirely. During data collection, a Force Generation (FG) module converts tactile readings from the operator's fingertips into supplementary joint angle commands, enabling the robot hand to generate contact forces proportional to the human's applied pressure. For autonomous deployment, an Adaptive Force Control (AFC) module monitors task progress and dynamically adjusts the grasp force of contacting fingers, detected via the robot's onboard tactile sensors. We trained a vision-free Diffusion Policy on the collected proprioceptive data -- including joint positions, kinesthetic sensors, and tactile signals -- and evaluated the system on a light bulb-screwing task. Experimental results show that DexFIT achieves a 100% task completion rate in its optimal configuration, with a 36.8% reduction in task completion time and 16.7% reduction in energy consumption compared to position-only isomorphic control with AFC. In contrast, teleoperation without physical contact and position-only isomorphic control without AFC both failed to complete the task reliably. Our project page is at https://jaylee00.github.io/Dex-FIT/",
+     "published": "2026-12-07",
+     "comment": "8 pages, 7 figures. Accepted to IEEE/RSJ IROS 2026. Project page: https://jaylee00.github.io/Dex-FIT/",
+     "score": 17.9,
+     "routes": [
+      "learn",
+      "data",
+      "tactile"
+     ],
+     "route_hits": {
+      "tactile": 1,
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "IROS",
+     "quant": true,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出DexFIT，用与目标机械手运动学同构的16自由度指尖触觉手套实时传递人体接触力，采集中由力生成模块将指尖触觉转为补充关节角命令、部署时由自适应力控模块动态调节接触手指抓力，免除重定向并训练无视觉扩散策略。<br><b>✨ 亮点</b> 在拧灯泡任务最佳配置下达到100%完成率，较仅位置同构控制加AFC完成时间缩短36.8%、能耗降低16.7%，而无物理接触遥操作和无AFC位置同构控制均无法可靠完成。<br><b>💡 启发</b> 触觉示教与自适应力控结合用于精密装配和柔顺操作；运动学同构免重定向与无视觉触觉策略可迁移至力信息关键、视觉受限的机器人操作场景。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.11084",
+     "title": "The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
+     "authors": [
+      "Aditya Bhatt",
+      "Ansh Prakash",
+      "João Carvalho",
+      "Puze Liu",
+      "Jan Peters"
+     ],
+     "url": "https://arxiv.org/abs/2612.11084",
+     "abstract": "Skateboarding combines dynamic whole-body control with manipulation of an underactuated object. We present, to our knowledge, the first humanoid system to execute skateboard tricks, with a diverse skill library comprising mounting, pushing, dismounting, manuals, ollies, shove-its, kickflips, and walk-the-dog. Crucially, these skills are \\textit{blind}: they rely on the robot's onboard proprioception alone, without any access to board pose, vision, tracking markers, tactile sensors, or force/torque feedback. To make narrow reference-imitation policies usable from diverse initial states, we introduce a \\textit{funneling} curriculum that teaches each policy to seek trick-specific footholds through contact before execution. Simulation experiments quantify foothold acquisition and skill execution for four skills, while we deploy the complete eight-skill repertoire on the real robot. State-estimation analysis and controlled interventions provide evidence that contact-driven interactive perception enables blind manipulation of the moving board.",
+     "published": "2026-12-07",
+     "comment": "Manuscript accepted at the CoRL 2026 workshop on Contact-Rich Loco-Manipulation. Project webpage: https://aditya.bhatts.org/TheBlindSkateboarder",
+     "score": 17.5,
+     "routes": [
+      "data",
+      "affordance",
+      "tactile",
+      "learn"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 1,
+      "learn": 1,
+      "data": 2
+     },
+     "top_pis": [
+      "jan peters"
+     ],
+     "orgs": [],
+     "venue": "CoRL",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出首个仅依赖本体感知的人形滑板技巧系统，用漏斗式课程让窄参考模仿策略先通过接触搜索技巧特定脚位再执行，实现无视觉、标记、触觉及力/力矩反馈的盲滑板操作。<br><b>✨ 亮点</b> 真机部署覆盖8项滑板技能，仿真量化4项技能的脚位获取与执行，并通过状态估计分析和受控干预验证接触驱动交互感知可盲操作运动滑板。<br><b>💡 启发</b> 接触即感知的无视觉灵巧操作；欠驱动动态物体的全身控制；窄模仿策略经接触式课程适配多初始状态。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "papers": [
