@@ -1,6 +1,201 @@
 {
- "generated_at": "2026-12-08 19:10",
+ "generated_at": "2026-12-09 19:52",
  "days": [
+  {
+   "date": "2026-12-09",
+   "papers": [
+    {
+     "id": "arxiv:2612.13532",
+     "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+     "authors": [
+      "Moyang Liu",
+      "Chen Gao",
+      "Yuhang Zheng",
+      "Yujie Zang",
+      "Qingda Hu",
+      "Yupeng Zheng",
+      "Yizhou Hong",
+      "Zhiwei Yang",
+      "Shuicheng Yan",
+      "Si Liu",
+      "Wenchao Ding"
+     ],
+     "url": "https://arxiv.org/abs/2612.13532",
+     "abstract": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction levels. Specifically, touch is integrated across three timescales. A slow visuo-tactile world action model jointly predicts future visual observations, tactile signals, and actions. A fast module corrects current actions with live touch. An intermediate module aggregates live touch and the resulting corrections into an Interaction State that modulates the ongoing denoising of the next chunk. In real-world experiments, TouchCompass achieves an average task score of 73.75, outperforming the strongest baseline by 23 points, and additional pretraining on TouchAtlas further raises it to 79.75. Experiments show robustness to contact perturbations, as well as generalization to unseen objects and initial positions. Project Page (Data, Code & Models): https://bl9cksheep.github.io/touch-in-the-loop/",
+     "published": "2026-12-08",
+     "comment": "25 pages, 17 figures. Project page: https://bl9cksheep.github.io/touch-in-the-loop/",
+     "score": 12.0,
+     "routes": [
+      "affordance",
+      "tactile",
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 1,
+      "learn": 1,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 构建TouchAtlas大规模视觉-触觉-语言-动作数据集，并提出TouchCompass分层视触觉世界动作模型，在执行与预测层闭合触觉反馈，以慢速模型联合预测视觉/触觉/动作、快速模块用实时触觉校正动作、中速模块聚合交互状态调制下一动作块去噪。<br><b>✨ 亮点</b> 真实实验平均任务得分73.75，超最强基线23分；经TouchAtlas额外预训练升至79.75，并展现接触扰动鲁棒性及对未见物体和初始位置的泛化。<br><b>💡 启发</b> 触觉闭环世界模型可迁移至接触丰富装配与灵巧操作；覆盖成功/恢复/部分成功/失败的多模态数据可支撑策略恢复与鲁棒性评测。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.12304",
+     "title": "Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models",
+     "authors": [
+      "Xinying Yi",
+      "Jingjing Jiang",
+      "Chao Ma"
+     ],
+     "url": "https://arxiv.org/abs/2612.12304",
+     "abstract": "Test-time compute scaling offers a promising path for improving foundation models beyond training-time data and parameters. For Vision-Language-Action (VLA) models, however, applying this paradigm through online reinforcement learning remains challenging due to two coupled limitations. Candidate chunks are often biased toward the pretrained policy's high-likelihood regions, while sparse outcome-level feedback lacks process grounding, making reward signals weakly discriminative and exploration insufficiently guided. To address these challenges, we propose EXPLORE, a simulator-based test-time reinforcement learning framework that coordinates exploitation and exploration for action-chunk generation and drives policy optimization with physics-grounded process rewards. Through this joint design, EXPLORE broadens the effective action space while preserving the pretrained prior and derives faithful process rewards from dense physical interaction feedback to guide online policy improvement. Experiments on SimplerEnv-WidowX, DexMG, and RoboCasa validate the effectiveness of EXPLORE, with consistent improvements across autoregressive and diffusion-based VLA backbones.",
+     "published": "2026-12-08",
+     "comment": "Accepted at NeurIPS 2026",
+     "score": 13.5,
+     "routes": [
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 4
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "NeurIPS",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出基于模拟器的测试时强化学习框架EXPLORE，通过协调动作块生成中的利用与探索并利用物理交互反馈构造过程奖励，实现VLA策略的在线优化。<br><b>✨ 亮点</b> 在SimplerEnv-WidowX、DexMG、RoboCasa三个基准及自回归/扩散两类VLA骨干上均取得一致提升。<br><b>💡 启发</b> 机器人测试时在线自适应与策略修正；基于仿真物理反馈的稠密过程奖励设计与预训练先验保持下的探索增强。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.13611",
+     "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+     "authors": [
+      "Zijing Hu",
+      "Fengda Zhang",
+      "Kesen Zhao",
+      "Jiachun Pan",
+      "Mingze Zhou",
+      "Weijia Wu",
+      "Kun Kuang"
+     ],
+     "url": "https://arxiv.org/abs/2612.13611",
+     "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
+     "published": "2026-12-08",
+     "comment": "Submitted to CVPR 2027, 18 pages, 12 figures, 8 tables",
+     "score": 12.5,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "CVPR",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出VAGA，利用机器人身体部位运动模式变化附近的视觉观察作为任务进展证据，检测视觉信号变化定位动作事件边界，再用边界帧视觉证据引导VLM将动作事件聚合成子任务标注。<br><b>✨ 亮点</b> 在人工标注VAGA-Bench和下游机器人学习任务上提升子任务时间标注质量，并对高层策略、VLA模型和世界模型均形成有效监督。<br><b>💡 启发</b> 机器人视频自动子任务标注；以本体部位运动变化作为事件边界证据，可迁移到长程操作数据低成本监督与高层规划训练。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.12589",
+     "title": "RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real",
+     "authors": [
+      "Zengxiang Huang",
+      "Zhexiong Wang",
+      "Zhengyi Fang",
+      "Yuchen Bian",
+      "Hanbing Zhang",
+      "Qimai Yan",
+      "Guangxin Yang",
+      "Shengze Xu",
+      "Jianjie Chen",
+      "Haoyang Luo",
+      "Mingzhe Liu",
+      "Haifeng Zhang",
+      "Qiaozhi Wang"
+     ],
+     "url": "https://arxiv.org/abs/2612.12589",
+     "abstract": "Collecting real-world interaction data is expensive, limiting the scalability of robotic manipulation policies; synthesizing data at scale in simulation for zero-shot real-world transfer is a key path to overcoming this bottleneck. However, real robots and simulators suffer from simultaneous kinematic, sensing, and control mismatches, and existing work lacks an end-to-end Real-to-Sim-to-Real (R2S2R) pipeline connecting calibration with domain randomization (DR). To address this gap, we present RoboRAS (Robot Reality-Alignment System), a unified cross-embodiment R2S2R calibration and posterior-driven DR system requiring no external metrology -- relying solely on onboard sensors and low-cost calibration boards. In calibration, RoboRAS performs robust MAP estimation on a product manifold with second-moment covariance calibration to eliminate posterior collapse. In transfer, we introduce Sim-Admissible Equivalent Projection (SAEP) to optimally map the high-dimensional calibrated posterior onto simulator-tunable parameters, yielding a tuning-free joint DR distribution and theoretical bounds linking calibration error to real-world transfer success. Across dual-arm, wheeled-arm, and humanoid platforms, RoboRAS cuts reprojection error by up to 84% over open-source tools, reduces closed-loop 3D tracking error by nearly an order of magnitude, and restores 90% confidence coverage from <2% to 93.3% overall. The resulting DR achieves 88% zero-shot manipulation success, outperforming hand-tuned DR and other baselines.",
+     "published": "2026-12-08",
+     "comment": "",
+     "score": 13.4,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 1,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出RoboRAS统一跨本体Real-to-Sim-to-Real校准与后验驱动域随机化系统，无需外部计量，仅用板载传感器和低成本标定板；校准采用乘积流形鲁棒MAP与二阶矩协方差校准避免后验坍缩，迁移用SAEP将高维校准后验映射到仿真可调参数，生成免调联合DR分布并给出校准误差到真实迁移成功的理论界。<br><b>✨ 亮点</b> 在双臂、轮臂和人形平台上，重投影误差最多降低84%，闭环3D跟踪误差降低近一个数量级，90%置信覆盖从<2%提升至93.3%，零样本操作成功率达88%，优于手调DR等基线。<br><b>💡 启发</b> 低成本在线标定与后验驱动域随机化可迁移到跨本体、无外部计量的机器人部署；校准误差与迁移成功率理论界可用于主动校准和仿真参数选择。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.13404",
+     "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
+     "authors": [
+      "Guoyang Xia",
+      "Kun Peng",
+      "Zeyu Liao",
+      "Chenbo Lü",
+      "Haofu Yu",
+      "Shuwen Zhang",
+      "Yueyan Li",
+      "Haibo Wang",
+      "Dapeng Li",
+      "Zundi Ke",
+      "Mengke Cui",
+      "Guanlin Li",
+      "Hongjin Ji",
+      "Luoyang Sun",
+      "Fengfa Li",
+      "Lei Ren",
+      "Xiaojie Wang",
+      "Caixia Yuan",
+      "Fangxiang Feng"
+     ],
+     "url": "https://arxiv.org/abs/2612.13404",
+     "abstract": "Reliable real-world benchmarking of vision-language-action (VLA) policies requires not only standardized task scenes, but also reproducible physical transitions and validated process assessment. We present PrototypeBench (PBench), a manipulation benchmarking platform integrating modular 3D-printed task fixtures, an automated tray-based scene-switching mechanism verified at 100% reliability over 180 consecutive exchanges, and rule-grounded process assessment of execution videos. PBench-VLA spans nine tasks across four scene families, scoring weighted partial credit, procedural rule compliance, and multi-stage prerequisites. Evaluating five VLA policies over 135 real-world trials reveals pronounced task-dependent variation, with normalized credit ranging from 19.91% to 64.44%, alongside recurring violations of non-target constraints and subtask boundaries. Across 675 multi-seed trials in corresponding MuJoCo scenes, simulation scores correlate positively with physical performance at r = 0.81 and preserve coarse capability tiers, yet exhibit fine-grained rank inversions, underscoring the necessity of physical testing. PBench-VLM evaluates whether vision-language models (VLMs) can reliably judge robot execution across supplied clips, endpoint prerequisites, and unsegmented videos. On fixed-evidence benchmarks, one-shot Qwen3.8-27B achieves 72.68% joint action-attribute accuracy and 77.34% prerequisite accuracy, whereas full-video retrieval across 215 episodes yields only 25.09% localization recall and 17.31% joint recall at temporal IoU 0.5, with zero dangerous-event recovery. Together, these findings underscore current gaps in policy compliance and automated video judging, and offer a practical, reproducible testbed for advancing real-world robot evaluation.",
+     "published": "2026-12-08",
+     "comment": "Project page: https://pbench-team.github.io/PrototypeBench/",
+     "score": 13.4,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出PBench实机操作基准，集成模块化3D打印任务夹具、180次连续交换100%可靠的托盘自动换景和基于规则的过程评估，并在九任务四场景族上评测五个VLA策略。<br><b>✨ 亮点</b> 135次实机试验归一化得分仅19.91%至64.44%，675次仿真试验与实机得分正相关r=0.81但细粒度排名反转；VLM固定证据联合动作属性准确率72.68%，全视频检索定位召回仅25.09%且危险事件零恢复。<br><b>💡 启发</b> 自动化换景与过程规则评分可迁移至标准化实机评测；仿真筛优后仍需实机验证，视频判读需提升时序定位与危险事件识别。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "papers": [
@@ -5727,211 +5922,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 提出ALMA空中移动作业框架，用动作条件预测未来测量表征来训练上下文飞行策略，使其从近期测量与动作自适应，并用LLM分析控制难点、进化生成手臂运动结构以扩展训练经验。<br><b>✨ 亮点</b> 仿真位置RMSE较最强基线最高降低24.7%；同一策略零样本迁移至空中机械臂，周期性手臂运动下悬停位置RMSE较真实世界基线降低79.6%。<br><b>💡 启发</b> LLM辅助主动任务生成扩展自适应经验；动作条件未来表征预测可迁移至扰动下飞行控制与空中接触作业。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-24",
-   "papers": [
-    {
-     "id": "arxiv:2610.30136",
-     "title": "Agentic World Action Models",
-     "authors": [
-      "Zhuoyang Liu",
-      "Dantong Niu",
-      "Botong Zhang",
-      "Boning Shao",
-      "Jing Wang",
-      "Ruijie Zheng",
-      "Yuvan Sharma",
-      "Runyu Lu",
-      "Jiaming Liu",
-      "Renrui Zhang",
-      "Roei Herzig",
-      "Yutong Bai",
-      "Ken Goldberg",
-      "Danfei Xu",
-      "Yuke Zhu",
-      "Guanzhi Wang",
-      "Linxi \"Jim\" Fan",
-      "Trevor Darrell"
-     ],
-     "url": "https://arxiv.org/abs/2610.30136",
-     "abstract": "Recent world action models provide visual foresight and future prediction for robot manipulation, but lack explicit mechanisms for compositional skill reuse. Agentic robotics combines code-based planning and reasoning with reusable skills, but often lacks predictive grounding in physical dynamics. We introduce AW-0, an agentic world action model framework that integrates code-based planning with joint video and action prediction. We jointly model code, future video, and robot actions as three coupled generative streams within a unified mixture-of-transformers architecture. Within this architecture a code expert generates parameterized skill routines and control logic while video and action experts generate future visual states and low-level motor commands. Code serves two complementary roles: it structures multi-step prediction and control within the world model and represents skills as reusable programs for subsequent agentic execution. We further introduce an automated curation pipeline that labels robot and human video trajectories with aligned programs and consolidates recurring routines into reusable skill libraries. Evaluations on RoboTwin 2.0 and physical bimanual manipulation tasks show improved task performance over VLA and WAM baselines, alongside gains in language following, semantic reasoning and robustness, demonstrating that agentic code enables connection between planning, prediction and execution within WAMs.",
-     "published": "2026-10-21",
-     "comment": "Project page: https://agentic-wam.github.io/",
-     "score": 13.0,
-     "routes": [
-      "learn"
-     ],
-     "route_hits": {
-      "learn": 2
-     },
-     "top_pis": [
-      "goldberg",
-      "danfei xu",
-      "yuke zhu"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": false,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出AW-0框架，将代码规划与视频/动作联合预测统一到混合Transformer中，把代码、未来视频、机器人动作作为三条耦合生成流联合建模，由代码专家生成参数化技能例程与控制逻辑，视频和动作专家生成未来视觉状态与底层动作。代码同时用于结构化多步预测控制，并将技能表示为可复用程序。<br><b>✨ 亮点</b> 在RoboTwin 2.0和物理双臂操作任务上优于VLA与WAM基线，并在语言跟随、语义推理和鲁棒性上取得提升（摘要未给具体数值）。<br><b>💡 启发</b> 代码化可复用技能程序连接规划、预测与执行；自动标注机器人/人类视频轨迹并沉淀技能库，可迁移到多任务操作和人视频学习。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.29997",
-     "title": "DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations",
-     "authors": [
-      "Mingze Sun",
-      "Ziang Cao",
-      "Yuan Fei",
-      "Qiankuan Tao",
-      "Zihan Wang",
-      "Tianqi Liu",
-      "Junhao Chen",
-      "Haiwen Diao",
-      "Fangzhou Hong",
-      "Zhaoxi Chen",
-      "Ziwei Liu"
-     ],
-     "url": "https://arxiv.org/abs/2610.29997",
-     "abstract": "Despite recent progress in dexterous reference tracking, existing models focus primarily on single-hand manipulation and a limited range of interactions, leaving the bimanual dexterous behaviors common in real life unaddressed. The scarcity of contact-rich bimanual manipulation data and the increased complexity of coordinating contacts make developing a generalist bimanual tracker particularly challenging. Therefore, we present 1) DONIC, the first generalist bimanual tracker jointly trained across operation categories and human-motion sources, together with 2) BiHOI, a multi-view dataset of 1,575 sequences spanning 229 objects and emphasizing sustained bimanual interaction, where reconstructed interactions are retargeted into robot references. DONIC combines proximal policy optimization with behavioral cloning in a feedback loop that recycles verified successful executions into training demonstrations. An object-centered per-hand reward maintains object-motion feedback while supervising each hand according to its reference contact role. Clip-Centered Advantages remove reference-dependent advantage offsets while preserving within-trajectory differences. Together, these designs enable one single policy to learn coordinated manipulation across heterogeneous references. Without finetuning, a single checkpoint achieves 86.79% success on unseen trajectories of training objects and 57.32% on held-out objects, surpassing the state-of-the-art bimanual tracking baselines by 77.36 and 45.73 percentage points.",
-     "published": "2026-10-21",
-     "comment": "",
-     "score": 11.6,
-     "routes": [
-      "data",
-      "affordance",
-      "learn"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "learn": 1,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出首个跨操作类别与人体运动源联合训练的通用双手灵巧跟踪器DONIC，并构建含1575条序列、229个物体且重定向为机器人参考的BiHOI多视角数据集；方法将PPO与行为克隆闭环结合，回收验证成功执行作为示范，并用物体中心每手奖励和Clip-Centered Advantages实现异构参考下按接触角色监督单手并保持双手协调。<br><b>✨ 亮点</b> 单个检查点无需微调在训练物体未见轨迹达86.79%成功率、留出物体达57.32%，分别超现有双手跟踪基线77.36和45.73个百分点。<br><b>💡 启发</b> 人演示重定向到机器人双手控制；成功执行闭环回收与接触角色分解奖励；多源异构参考的通用跟踪策略。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.31661",
-     "title": "OpenTac: An Open Ecosystem for Customizable, Scalable, and Transferable 3D Tactile Sensing",
-     "authors": [
-      "Ariel Slepyan",
-      "Geeta Chandra Raju Bethala",
-      "Jiafeng Gu",
-      "Anagha Rajendra Dangle",
-      "Yinzhe Zhou",
-      "Hongyuan Fu",
-      "Jade Sim",
-      "Tuhin Basu",
-      "Xinyi Yin",
-      "Md Faizal Karim",
-      "Gregory Hager",
-      "Homanga Bharadhwaj",
-      "Anand Bhattad",
-      "Krishna Murthy Jatavallabhula",
-      "Nitish V. Thakor"
-     ],
-     "url": "https://arxiv.org/abs/2610.31661",
-     "abstract": "We present OpenTac, a novel sensor and a full-stack ecosystem for tactile skins that are highly customizable, scalable, and readily deployed in downstream robot control and learning applications. Our core contribution is twofold. First, we develop a scalable resistive tactile skin with a structured deformable overlay that converts tangential loading into spatially varying pressure. Differential responses across neighboring \"taxels\" support decoding of local shear vectors, and the common-mode response encodes normal force. Second, we provide a highly customizable sensor design tool that is able to automatically generate fabrication files for these tactile skins from 2D outlines and developable 3D surfaces, including from abstract descriptions such as text (e.g., \"design a sensor for a size 9 shoe insole\"). We develop an ecosystem around the OpenTac sensor, including the CAD design tool, a sensor simulator, cross-sensor transfer, and fast/adaptive data acquisition. We demonstrate the broad applicability of the OpenTac-CAD sensor design tool by designing and fabricating more than 30 sensors across a variety of robot embodiments. We characterize the three-dimensional tactile fields produced by OpenTac with a commercial, high-precision force/torque sensor. We demonstrate the broad applicability of 3D tactile sensing across contact-rich feedback control and manipulation policy learning on four real-world robot embodiments. Additionally, adaptive acquisition enables kilohertz-rate partial readouts, exceeding full-array raster scanning on the same sensor by 19.2X at 16 sampled taxels per update for a 1024-taxel skin. We provide all hardware, software, and result videos are at opentac.github.io",
-     "published": "2026-10-22",
-     "comment": "14 pages, 14 figures. Project website, open-source hardware and software, and demonstration videos: https://opentac.github.io",
-     "score": 12.0,
-     "routes": [
-      "learn",
-      "affordance",
-      "tactile"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "tactile": 1,
-      "learn": 3
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> OpenTac提出电阻式触觉皮肤与结构化可变形覆盖层，将切向载荷转为空间变化压力，利用相邻taxel差分响应解码局部剪切、共模响应编码法向力，并配套可从2D轮廓、可展开3D表面及文本描述自动生成制造文件的设计工具与仿真、跨传感器迁移、自适应采集生态。<br><b>✨ 亮点</b> 已设计制造30多种传感器并覆盖多种机器人形态，在四个真实机器人上验证接触丰富反馈控制与操作策略学习；1024-taxel皮肤每次采样16个taxel时实现千赫兹级部分读出，比同传感器全阵列光栅扫描快19.2倍。<br><b>💡 启发</b> 可迁移至定制鞋垫与可穿戴、机器人全身触觉皮肤、接触丰富操作；结构化覆盖层加差分/共模解码实现三维力感知，文本到制造与跨传感器迁移可降低触觉部署成本。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.31166",
-     "title": "Memory before Goal: Role of Pre-History Memory for Humanoid Loco-Manipulation",
-     "authors": [
-      "Chenyuan Chen",
-      "Ran Ding",
-      "Lechen Zhang",
-      "Zewen He",
-      "Yoshihiko Nakamura"
-     ],
-     "url": "https://arxiv.org/abs/2610.31166",
-     "abstract": "Humanoid loco-manipulation in dynamic scenes is non-Markovian: cues vanish as objects change or are hidden, or leave the view as the robot turns and walks, yet whole-body vision-language-action (VLA) policies see only the present. We present WholeBodyMem, an object-guided perceptual memory that keeps the pre-history of object events seen before the robot acts on its goal. SAM3 tracks the task objects, and their events causally select key frames within an adaptive budget, which the action expert reads by cross-attention together with object tokens encoding appearance, geometry and time. We also contribute HuMeGo, a humanoid memory benchmark with six simulated and six real-world Unitree G1 tasks. Keeping the right frames rather than more frames, WholeBodyMem surpasses memoryless and uniform-memory baselines, raising its base policy's success from 29.1% to 72.6% in simulation and from 36.7% to 88.3% on the real robot, while also improving the standard SIMPLE tasks (70.2% to 86.9%).",
-     "published": "2026-10-22",
-     "comment": "8 pages, 4 figures, 5 tables. Submitted to IEEE Robotics and Automation Letters (RA-L). Project page: https://memory-before-goal.github.io",
-     "score": 14.9,
-     "routes": [
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "learn": 2,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "RA-L",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出WholeBodyMem，用SAM3跟踪任务物体并按物体事件因果筛选自适应预算内的关键帧，将编码外观、几何和时间的目标token经交叉注意力注入全身VLA动作专家，使策略保留目标物体的预历史记忆而非只看当前帧。<br><b>✨ 亮点</b> 在HuMeGo的6个仿真和6个真实Unitree G1任务上，将基础策略成功率从仿真29.1%提升到72.6%、真实36.7%提升到88.3%，并把SIMPLE任务从70.2%提升到86.9%。<br><b>💡 启发</b> 事件驱动关键帧选择与自适应记忆预算可迁移到遮挡、转身和动态场景的机器人VLA；目标中心预历史记忆值得用于非马尔可夫loco-manipulation建模。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.30105",
-     "title": "Asymmetric On-Policy Distillation Learns In-Context Exploration",
-     "authors": [
-      "Sriyash Poddar",
-      "Yanda Bao",
-      "Jacob Krantz",
-      "Matthew Chang",
-      "Xavier Puig",
-      "Roozbeh Mottaghi",
-      "Natasha Jaques",
-      "Abhishek Gupta"
-     ],
-     "url": "https://arxiv.org/abs/2610.30105",
-     "abstract": "Sequential decision-making under partial observability is difficult because agents must explore to infer hidden, task-relevant information before acting effectively. Learning such information-gathering behaviors tabula rasa via online reinforcement learning is sample-inefficient, whereas offline imitation averages expert actions across hidden states and fails to learn exploration. In this work, we propose ASTEROID, a simple and effective student--teacher supervised learning framework that can learn test-time exploration. Although a privileged expert never needs to explore, we demonstrate that a history-conditioned student can learn to do so when trained with on-policy contexts: the student first collects on-policy context under partial observability, and the privileged expert provides action labels conditioned on that context. By distilling expert actions directly conditioned on the student's on-policy history, the student learns to systematically resolve partial observability, i.e., search while uncertain and exploit once the hidden state is revealed. This enables efficient test-time exploration (similar to Bayesian posterior sampling) without incurring the impractical training-data costs of reinforcement learning. Across a diverse range of eleven different environments, including discrete exploration benchmarks, robotic manipulation, navigation, and Procgen environments, ASTEROID achieves ~2x higher returns under fixed exploration budgets, uses ~100x fewer interactions than RL baselines, and outperforms frontier models at exploration. Finally, our method transfers policies trained in simulation to vision-denied real-world robot manipulation, exhibiting efficient exploration and increasing success by +40% over standard distillation. Overall, it provides a simple yet surprisingly effective framework to learn efficient test-time exploration.",
-     "published": "2026-10-21",
-     "comment": "",
-     "score": 12.8,
-     "routes": [
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "learn": 2,
-      "data": 2
-     },
-     "top_pis": [
-      "abhishek gupta"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出ASTEROID学生-教师监督框架，让学生先在部分可观测环境中收集在线策略上下文，再由特权专家基于该上下文提供动作标签并直接蒸馏，从而学会测试时探索，即不确定时搜索、隐藏状态揭示后利用。<br><b>✨ 亮点</b> 在11类环境中固定探索预算下回报约2倍，交互量比RL基线少约100倍，探索优于前沿模型；迁移到视觉受限真实机器人操作，成功率较标准蒸馏提升40%。<br><b>💡 启发</b> 在线历史条件化的特权专家蒸馏；部分可观测机器人操作、导航及仿真到现实的测试时主动探索迁移。",
      "summary_source": "deepseek"
     }
    ]
