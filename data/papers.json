@@ -1,6 +1,191 @@
 {
- "generated_at": "2026-12-09 19:52",
+ "generated_at": "2026-12-10 22:45",
  "days": [
+  {
+   "date": "2026-12-10",
+   "papers": [
+    {
+     "id": "arxiv:2612.14378",
+     "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+     "authors": [
+      "Jingliang Li",
+      "Daoyuan Zhu",
+      "Jindou Jia",
+      "Jiahua Dong",
+      "Tuo An",
+      "Yuxuan Hu",
+      "Yuman Gao",
+      "Jianfei Yang"
+     ],
+     "url": "https://arxiv.org/abs/2612.14378",
+     "abstract": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training. Coding agents built on large language models follow new instructions without robot data, yet they struggle to produce the contact-rich finger motion that dexterous manipulation requires. We present Dataset as Policy (DaP), in which a coding agent adapts and composes contact motions from human demonstrations into programs for new tasks. We segment a public 300-hour teleoperation dataset of two 22-DoF tactile hands at changes in hand-object contact into contact snippets, short segments in which a hand grasps, manipulates, or releases an object. Snippets with compatible hand states are linked into a graph, so that motions from different demonstrations can be composed. Given a new instruction, the agent plans a path on this graph, fits each snippet to the object with stereo vision and fingertip touch, and writes the motions that no snippet covers. On a real robot, DaP unscrews the caps of three unseen bottles, picks and places under flashing colored light, and completes an eight-stage task absent from the dataset, without policy training or new demonstrations. Over these tasks, it succeeds in 80% of trials, against 18% for a coding agent without contact snippets and 0% for a VLA model fine-tuned on the same dataset. DaP also turns verified runs into demonstrations that teach a VLA model a new task, which the model then performs faster than DaP.",
+     "published": "2026-12-09",
+     "comment": "10 pages, 6 figures. Project page: https://jingliangli.com/DaP/",
+     "score": 20.4,
+     "routes": [
+      "learn",
+      "data",
+      "affordance",
+      "tactile"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 1,
+      "learn": 3,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> DaP把300小时双臂22自由度触觉手遥操作数据按手物接触变化切成可组合接触片段，并按兼容手状态连成图；编码智能体据新指令在图上规划路径，用立体视觉和指尖触觉把片段适配到目标物体并补写缺失动作，生成新任务程序。<br><b>✨ 亮点</b> 真实机器人上完成未见三瓶拧盖、闪光下拾放及数据集外八阶段任务，成功率80%，无接触片段编码智能体为18%，同数据微调VLA为0%；验证运行还能转为示范教VLA新任务且执行快于DaP。<br><b>💡 启发</b> 接触片段图作为可组合灵巧操作先验；编码智能体结合视觉触觉适配实现零样本操作；验证轨迹反哺VLA形成数据闭环。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.15479",
+     "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+     "authors": [
+      "Pang-Chi Lo",
+      "Kashu Yamazaki",
+      "Yash Jangir",
+      "Brian Yang",
+      "Yidi Zhang",
+      "Katerina Fragkiadaki"
+     ],
+     "url": "https://arxiv.org/abs/2612.15479",
+     "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena$\\infty$ 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
+     "published": "2026-12-09",
+     "comment": "Project page: https://robotarena360.github.io/",
+     "score": 15.0,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 3
+     },
+     "top_pis": [
+      "katerina fragkiadaki"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 从单张真实操作环境图像，用生成式高斯重建、度量对齐和碰撞感知几何构建可交互3D数字孪生，并让编码智能体把自然语言任务编译为基于仿真器状态的确定性评测程序，分解物理里程碑并同时度量二元成功与连续进度。<br><b>✨ 亮点</b> 在20个DROID环境和6种SOTA策略上验证，发现仅看二元成功率会掩盖显著性能差异，且智能体生成评估器比VLM评分更贴近人类判断，并定位阴影、控制器动力学和推理延迟等仿真评估失配源。<br><b>💡 启发</b> 单图数字孪生与确定性程序化里程碑评分；用连续进度做低成本策略筛选并校准仿真失配。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.14139",
+     "title": "Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model",
+     "authors": [
+      "Xin Liu",
+      "Qichen Tan",
+      "Ziyi Liu",
+      "Pingfu Chao",
+      "Zhijun Li"
+     ],
+     "url": "https://arxiv.org/abs/2612.14139",
+     "abstract": "Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object poses differ from those encountered during training. Existing VLAs enhance spatial perception through multi-view fusion or explicit geometric representations, yet often cannot effectively model the relative geometry between visual observations and the robot's end-effector or integrate this geometry into action generation. To address this limitation, we propose Gaia-VLA, a hierarchical VLA framework with Visual-Action Spatial Guidance. Gaia-VLA transforms spatial geometric embeddings corresponding to external-view image regions into the end-effector coordinate frame, with global task semantics extracted by a vision-language model (VLM). With a task-guided geometry-aware attention mechanism, the model jointly fuses global task semantics, explicit visual-action geometric representations, and local observations for low-level action generation. This builds an explicit spatial bridge between high-level task understanding and local action execution. We evaluate Gaia-VLA on robosuite, ManiSkill, LIBERO-Spatial, and a real robotic platform. Across three simulation benchmarks, Gaia-VLA achieves the highest average success rates among the compared baselines under all three out-of-distribution settings. Under jointly unseen object and camera poses, Gaia-VLA achieves an average success rate of 59.3%, outperforming the representative geometry-aware VLA baseline and a large-scale VLA model by 7.3% and 14.3%, respectively.",
+     "published": "2026-12-09",
+     "comment": "",
+     "score": 14.4,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出Gaia-VLA分层VLA框架，将外部视角图像区域的空间几何嵌入变换到末端执行器坐标系，并用任务引导的几何感知注意力融合全局任务语义、显式视觉—动作几何表示和局部观测来生成底层动作，构建高层任务理解到局部动作执行的显式空间桥接。<br><b>✨ 亮点</b> 在三个仿真基准的三种分布外设置下均取得最高平均成功率；物体与相机位姿联合未见时平均成功率59.3%，分别超过代表性几何感知VLA基线和大规模VLA模型7.3%和14.3%。<br><b>💡 启发</b> 末端坐标系对齐的视觉—动作几何表征；任务引导几何感知注意力融合；跨视角与位姿变化的机器人操作及仿真到真实迁移。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.14616",
+     "title": "Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping",
+     "authors": [
+      "Swapnil Mane",
+      "Malak Mansour",
+      "Ashok Kumar",
+      "Aditya Narendra",
+      "Fares Abu-Dakka",
+      "Cesare Stefanini",
+      "Abdeldjallil Naceri",
+      "Abdalla Swikir"
+     ],
+     "url": "https://arxiv.org/abs/2612.14616",
+     "abstract": "A dexterous grasp generated around an isolated object may be unreachable or collision-prone when executed by a mounted manipulator. Unified Grasp Planning (UGP) builds on DexGraspNet's hand-object energies to refine final hand and manipulator configurations under robot and scene constraints. We separately evaluate five-gate acceptance, simulated lifting, and conditional hardware transfer. Across 23 reconstructed household objects, UGP achieves 626/1,150 simulated lifts (54.43%) versus 494/1,150 (42.96%) for DexGraspNet, an increase of 11.48 percentage points. In a five-object comparison, UGP achieves 165/250 lifts versus 143/250. Hardware testing of simulation-successful grasps yields 21/25 successes for UGP and 18/25 for DexGraspNet. These pipeline-level results do not isolate the effect of refinement from execution control, and endpoint feasibility does not guarantee successful lifting.",
+     "published": "2026-12-09",
+     "comment": "",
+     "score": 13.6,
+     "routes": [
+      "grasp",
+      "data"
+     ],
+     "route_hits": {
+      "grasp": 2,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> UGP基于DexGraspNet的手-物能量，在机器人与场景约束下细化最终手和机械臂配置，将灵巧抓取生成与执行可达性、碰撞可行性统一规划。<br><b>✨ 亮点</b> 在23个重建家居物体上模拟提升成功626/1150（54.43%），高于DexGraspNet的494/1150（42.96%），提升11.48个百分点；仿真成功抓取硬件测试为21/25对18/25。<br><b>💡 启发</b> 安装式机械臂的末端可行性与场景约束联合优化；从孤立物体抓取转向仿真到硬件可迁移的整链路抓取规划。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.14021",
+     "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+     "authors": [
+      "Xinyu Zhang",
+      "Tobias Jülg",
+      "Naman Shah",
+      "Max Argus",
+      "Jason Lee",
+      "Winson Han",
+      "Sumeet Batra",
+      "Rohun Tripathi",
+      "Jiafei Duan",
+      "Dieter Fox"
+     ],
+     "url": "https://arxiv.org/abs/2612.14021",
+     "abstract": "Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenarios, have weak geometric consistency, and lack flexibility across robotics applications. We present RobotDLSS, a one-step diffusion renderer inspired by DLSS for video games. Given simulated images and a few reference real images of target scenes and objects, RobotDLSS synthesizes photorealistic, pixel-aligned video frames grounded in the references. RobotDLSS outperforms existing image-editing, video-generation, and neural-rendering methods on image quality for static and moving cameras over diverse robots, while running at 14.5 FPS on a single H100. We demonstrate two robotics applications: (i) RobotDLSS generates realistic training data. We train diffusion policy, $π_{0.5}$ and MolmoBot entirely on simulated data. They generalize to real-robot manipulation tasks and improve significantly over ray-tracing with texture-swap augmentation. (ii) RobotDLSS enables accurate evaluation of real robot policies in simulation, outperforming hand-tuned visual matching in SIMPLER. Code and models: https://allenai.github.io/RobotDLSS",
+     "published": "2026-12-08",
+     "comment": "",
+     "score": 13.0,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [
+      "dieter fox"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出RobotDLSS，一种受DLSS启发的一步扩散渲染器，利用仿真图像和少量目标场景/物体的真实参考图，合成真实感且像素对齐的视频帧，以桥接机器人视觉sim-to-real差距。<br><b>✨ 亮点</b> 在静态与移动相机、多种机器人上图像质量优于现有图像编辑、视频生成和神经渲染方法，单张H100达14.5 FPS；仅用其生成仿真数据训练扩散策略、π0.5和MolmoBot即可泛化到真实操作任务，并显著优于光线追踪加纹理替换增强，同时提升SIMPLER中真实策略仿真评估精度。<br><b>💡 启发</b> 少样本参考图条件的一步扩散像素对齐视频渲染；生成式真实感数据扩增训练策略并替代手工视觉匹配做仿真评测。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "papers": [
@@ -5845,83 +6030,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 提出MAST-VLA双条件框架，在LLM主干中用技能查询令牌与路由偏置驱动技能条件化LoRA-MoE专家特化，并把预测的affordance热图转为动作头的patch级轨迹-可供性空间先验。<br><b>✨ 亮点</b> 在CALVIN ABC→D长程多技能跨场景泛化设置上达到SOTA，五子任务评估序列平均长度4.65，并用真实机器人多技能序列实验验证部署性。<br><b>💡 启发</b> 技能条件化LoRA-MoE路由可迁移到多技能具身策略与跨任务专家分配；轨迹-可供性先验可用于接触丰富操作和跨场景泛化。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "papers": [
-    {
-     "id": "arxiv:2610.30438",
-     "title": "Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives",
-     "authors": [
-      "Jingyi Xiang",
-      "Yixuan Wang",
-      "Wenzhen Yuan"
-     ],
-     "url": "https://arxiv.org/abs/2610.30438",
-     "abstract": "Tactile sensing provides robots with direct access to physical interactions at the contact interface, making it a critical modality for robust and dexterous manipulation. Over the past several decades, tactile-based manipulation research has evolved from mechanics-driven approaches, which explicitly interpret tactile signals through contact mechanics and task-specific reasoning, to data-driven approaches that learn tactile representations and manipulation policies directly from data. This paper reviews the development of tactile-based manipulation from these two complementary perspectives. We first introduce the fundamentals of tactile sensing, and then review, from a mechanics-driven perspective, how those signals form manipulation-relevant state representations and subsequently influence the robot action. We then examine the recent advances in data-driven tactile manipulation, covering imitation learning, reinforcement learning, vision-language-action models, and predictive models. Finally, we discuss open challenges and future opportunities toward scalable, generalizable, and robust tactile-enabled robotic systems.",
-     "published": "2026-10-21",
-     "comment": "30 pages. Author accepted manuscript. Posted with permission from the Annual Review of Control, Robotics, and Autonomous Systems, Volume 10; copyright 2027 the author(s), https://www.annualreviews.org. Published version: https://doi.org/10.1146/annurev-control-032125-030330",
-     "score": 17.0,
-     "routes": [
-      "learn",
-      "tactile",
-      "data"
-     ],
-     "route_hits": {
-      "tactile": 1,
-      "learn": 4,
-      "data": 1
-     },
-     "top_pis": [
-      "wenzhen yuan"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": false,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 系统梳理触觉操作从接触力学显式解释触觉信号并形成操作相关状态表征，到从数据直接学习触觉表征与操作策略的两类互补范式。<br><b>✨ 亮点</b> 建立力学驱动与数据驱动统一的综述主线，并系统覆盖模仿学习、强化学习、视觉—语言—动作模型和预测模型四类数据驱动方法。<br><b>💡 启发</b> 接触力学先验与数据驱动策略融合；面向可扩展、可泛化、鲁棒触觉操作系统的跨任务迁移。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.30810",
-     "title": "Adaptive Aerial Loco-Manipulation Policy Learning via LLM-Assisted Proactive Task Generation",
-     "authors": [
-      "Jingyu Ru",
-      "Xiangyuan Xie",
-      "Lixuan Jin",
-      "Jian An",
-      "Xingming Zhang",
-      "Binghao Li",
-      "Siyu Wang",
-      "Xiang Zhou",
-      "Lei Yuan",
-      "Hongli Xu",
-      "Yang Yu"
-     ],
-     "url": "https://arxiv.org/abs/2610.30810",
-     "abstract": "Loco-manipulation extends the workspace of conventional manipulation by combining mobility with physical interaction, while aerial loco-manipulation further expands this capability into three-dimensional space, enabling robots to reach environments inaccessible to ground-based systems. Moving to an aerial platform, however, gives rise to a demanding control problem, since the vehicle must track trajectories accurately in three dimensions while the motion of the arm and its interaction with the environment continuously shift the center of mass, alter the inertia, and impose force and moment disturbances on the body. Conventional controllers address these effects through explicit models and estimation, whereas learning-based controllers infer dynamics from experience, yet control rewards provide no direct target for the response information retained from history, and fixed task sampling can leave persistent tracking difficulties insufficiently explored. We present ALMA, an aerial loco-manipulation framework for adaptive flight control under external arm commands. ALMA employs a contextual flight policy that adapts from recent measurements and actions, using action-conditioned prediction of future measurement representations to train its context to retain response information relevant to flight control. To expand the experience available for this adaptation, an evolutionary process uses a large language model (LLM) to analyze observed control difficulties and propose new structures of arm motion for subsequent training. In simulation, ALMA reduces position root-mean-square error (RMSE) by up to 24.7% relative to the strongest baseline, while the same policy transfers zero-shot to the aerial manipulator and reduces hover position RMSE by 79.6% during periodic arm motion relative to the real-world baseline.",
-     "published": "2026-10-22",
-     "comment": "",
-     "score": 13.6,
-     "routes": [
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "learn": 3,
-      "data": 1
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出ALMA空中移动作业框架，用动作条件预测未来测量表征来训练上下文飞行策略，使其从近期测量与动作自适应，并用LLM分析控制难点、进化生成手臂运动结构以扩展训练经验。<br><b>✨ 亮点</b> 仿真位置RMSE较最强基线最高降低24.7%；同一策略零样本迁移至空中机械臂，周期性手臂运动下悬停位置RMSE较真实世界基线降低79.6%。<br><b>💡 启发</b> LLM辅助主动任务生成扩展自适应经验；动作条件未来表征预测可迁移至扰动下飞行控制与空中接触作业。",
      "summary_source": "deepseek"
     }
    ]
