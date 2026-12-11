@@ -1,6 +1,199 @@
 {
- "generated_at": "2026-12-10 22:45",
+ "generated_at": "2026-12-11 23:36",
  "days": [
+  {
+   "date": "2026-12-11",
+   "papers": [
+    {
+     "id": "arxiv:2612.15683",
+     "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+     "authors": [
+      "Daniel Zou",
+      "Shalin Jain",
+      "Xianghui Xie",
+      "Ziqiang Huang",
+      "Hang Qiu",
+      "Umar Iqbal",
+      "Jiefeng Li",
+      "Jingrui Yu",
+      "Aleksandr Efitorov",
+      "Xinghao Zhu",
+      "Huihua Zhao",
+      "Jan Kautz",
+      "Yan Chang",
+      "Soha Pouya",
+      "Stan Birchfield",
+      "Hesam Rabeti",
+      "Bowen Wen"
+     ],
+     "url": "https://arxiv.org/abs/2612.15683",
+     "abstract": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/",
+     "published": "2026-12-09",
+     "comment": "",
+     "score": 13.5,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [
+      "nvidia"
+     ],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出FORM-HOI大规模无标记4D HOI数据集及自动标注流水线，融合多视角视觉基础模型预测得到全身运动与物体米制6-DoF轨迹，并以自动检查加轻量人工审核标记失败段而不修改姿态。<br><b>✨ 亮点</b> 覆盖43.6小时多视角立体视频、50名受试者和96个日常物体，对标记动捕达到厘米级精度，重定向到人形机器人仿真后为每个物体生成成功策略轨迹并提升跨域重建、运动预测泛化及人形策略学习可靠性。<br><b>💡 启发</b> 多视角视觉基础模型融合可迁移到机器人示范采集与仿真策略学习；自动检查加轻量审核且不改姿态的标注质控机制可用于大规模4D数据生产。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.16633",
+     "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+     "authors": [
+      "Sergey Arkhangelskiy",
+      "Dmitry Matov",
+      "Vladimir Yakunin",
+      "Alexander Sobol"
+     ],
+     "url": "https://arxiv.org/abs/2612.16633",
+     "abstract": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confound policy skill with lucky task or session draws. We address this from first principles with a closed-loop real-robot benchmarking framework, deployed as PhAIL (https://phail.ai). By running multi-policy batches on shared tabletop setups, an $L_2$-regularized additive log-odds model separates policy capability from task complexity and session variation, producing calibrated completion rates and 95% confidence intervals across sparse, unequal runs -- even when policies specialize across skills. Using those uncertainty estimates, an active scheduler selects which task and policy subset to run next by maximizing expected information gained per minute of lab time, automatically pairing new models and unseen tasks with fast calibrated reference policies (anchors). Validated on a 10,000-run simulation bank and deployed across 3,800 physical trials on 289 DROID tasks, PhAIL places eight robot policies, four zero-shot large language models, and human teleoperation (95.6%) on one completion scale. Video- and world-action models (61-68%) outperform standard vision-language-action policies (37-52%) across every skill family, and zero-shot OpenAI GPT-6.2 Astra leads autonomous models at 81.1%, yet every autonomous paradigm stays at or below 37% on multi-step tasks. Meanwhile, public simulator leaderboards correlate weakly with physical rankings (Kendall $τ= 0.42$-$0.50$), underscoring why continuous real-robot evaluation is essential.",
+     "published": "2026-12-10",
+     "comment": "17 pages, 4 figures, 8 tables. Live leaderboard, trial videos, and 3D trajectory replays: https://phail.ai",
+     "score": 13.9,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 1,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [
+      "openai"
+     ],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出闭环真实机器人基准框架PhAIL，在共享桌面装置上运行多策略批次，用L2正则化加性对数几率模型分离策略能力、任务复杂度和会话变异，并用不确定性驱动的主动调度器按单位实验时间期望信息增益选择下一任务与策略子集。<br><b>✨ 亮点</b> 在10000次仿真和289个DROID任务3800次物理试验中，将8个机器人策略、4个零样本大模型和人类遥操作（95.6%）置于同一完成率尺度；视频/世界动作模型61-68%优于标准VLA的37-52%，零样本GPT-6.2 Astra以81.1%领先自主模型，但所有自主范式在多步任务上不超过37%，公开仿真榜单与物理排名仅Kendall τ=0.42-0.50。<br><b>💡 启发</b> 主动实验调度与校准置信区间可用于高成本真机评测；真实机器人持续评测可作为仿真榜单的校准层，并迁移到多模型A/B测试和实验资源分配。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.17163",
+     "title": "TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events",
+     "authors": [
+      "Zijian Wu",
+      "Mazeyu Ji",
+      "Yuelei Li",
+      "Xinglei Yu",
+      "Qiming Qiu",
+      "Zhongyuan Bao",
+      "Shengzhe Gan",
+      "Haowen Gong",
+      "Xun Cao",
+      "Hao Zhu",
+      "Fangneng Zhan"
+     ],
+     "url": "https://arxiv.org/abs/2612.17163",
+     "abstract": "Robotic reward models replace task-specific hand-crafted rewards by estimating manipulation progress from observations, providing dense feedback for reinforcement learning, trajectory ranking, demonstration filtering, and failure detection. However, existing vision-language reward models typically train on coarse temporal or terminal labels that leave intermediate physical interactions unsupervised, causing RGB-only estimators to conflate elapsed arm motion with genuine goal progress and miss low-motion contact milestones. We present TouchMeter, an event-aware reward model that grounds instruction-conditioned task progress in physical interaction events. We curate 3.84M manipulation records with structured video descriptions, 1.50M event-indexed records, and 5.3M multimodal pretraining windows, extracting interaction keyframes from optical tactile changes when available and normalized gripper transitions otherwise. Through modality-subset pretraining over visual, tactile, and gripper-state streams, our Tactile Bridge Encoder (TBE) captures fine contact physics with touch while preserving an interaction-grounded visual branch for RGB-only inference. Built on a 4B multimodal backbone, TouchMeter fuses frozen TBE tokens with visual history to jointly predict task progress, interaction keyframes, and next-event countdowns. Frozen TBE leads all five tactile perception metrics and UniVTAC policy transfer; under RGB-only inference, TouchMeter attains 0.95 OOD VOC-last and 0.74 OOD Kendall's $τ_a$ on RBM-EVAL and 90.77% Top-1 accuracy on language-video matching, while optical tactile cues yield 3.0-3.8x stronger low-motion grasp gains and consistent offline and online policy improvements on LIBERO and UniVTAC. We will release our models, code, and datasets to support future contact-aware robotic reward modeling.",
+     "published": "2026-12-10",
+     "comment": "Project Page: https://zijian-wu.github.io/TouchMeter/",
+     "score": 11.8,
+     "routes": [
+      "learn",
+      "grasp",
+      "tactile",
+      "data"
+     ],
+     "route_hits": {
+      "grasp": 1,
+      "tactile": 1,
+      "learn": 2,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出事件感知奖励模型TouchMeter，以光学触觉变化或归一化夹爪转换提取交互关键帧，经视觉、触觉、夹爪状态模态子集预训练Tactile Bridge Encoder，融合冻结触觉token与视觉历史联合预测任务进度、交互关键帧和下一事件倒计时，并保留RGB-only推理分支。<br><b>✨ 亮点</b> RGB-only推理在RBM-EVAL达0.95 OOD VOC-last、0.74 OOD Kendall's τ_a，语言-视频匹配Top-1为90.77%；光学触觉使低运动抓取增益提升3.0-3.8倍，并在LIBERO和UniVTAC取得一致的离线/在线策略改进。<br><b>💡 启发</b> 以接触事件作为密集奖励锚点，可迁移到装配、抓取、擦拭等低运动接触任务；触觉预训练桥接RGB-only部署与跨本体策略迁移。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.16675",
+     "title": "SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time",
+     "authors": [
+      "Junsheng Ding",
+      "Yaoshi Luo",
+      "Yanbing Liu",
+      "Weihang Li",
+      "Benjamin Busam",
+      "Michael Beetz"
+     ],
+     "url": "https://arxiv.org/abs/2612.16675",
+     "abstract": "In contact-rich assembly, the quality of a learned policy is bounded by the demonstrations it is trained on, yet the SpaceMouse, the common interface for collecting them, provides no operator-side force feedback, so the demonstrations fail to capture the force-regulated behavior on which task success depends. We address this with SHEAR, a compressive force rendering mechanism that extends the SpaceMouse with an open-source $50 1-DOF haptic knob while retaining its low cost and portability: the contact force is projected onto the commanded motion direction and rendered as resistance on the knob that also sets the progression, closing a kinesthetic loop. We validate SHEAR on tight-clearance, high-friction peg-in-hole insertion by fine-tuning a simulation-trained policy on 30 SHEAR demonstrations gathered in 10 minutes. The fine-tuned policy reaches 25% higher success rates at consistently lower contact forces than with SpaceMouse demonstrations, persisting across unseen sizes, cross-section contact regimes, and fine-tuning objectives. To characterize stalling as the dominant insertion failure, we propose the Stall Contact Ratio (SCR), which shows that the force-regulated behavior transfers from SHEAR demonstrations to the policy, reducing stalling by 89% in demonstrations and 40% in the policy. Project page: https://jdi-5701.github.io/SHEAR",
+     "published": "2026-12-10",
+     "comment": "Accepted to IEEE Robotics and Automation Letters (RA-L). Project page: https://jdi-5701.github.io/SHEAR",
+     "score": 10.9,
+     "routes": [
+      "affordance",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "RA-L",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出SHEAR，用约50美元的开源单自由度触觉旋钮扩展SpaceMouse，将接触力投影到指令运动方向并以阻力反馈、同时设定推进进度，形成演示时的动觉闭环以采集力调节演示。<br><b>✨ 亮点</b> 在紧公差高摩擦轴孔插入中，用10分钟采集的30条SHEAR演示微调仿真策略，成功率相对提升25%且接触力持续更低，失速在演示中降低89%、策略中降低40%，并跨未见尺寸、截面接触状态和微调目标保持。<br><b>💡 启发</b> 低成本单自由度力反馈遥操作演示采集；接触密集装配中的力调节策略迁移与失速诊断。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.16879",
+     "title": "What to Follow in In-Context Imitation Learning",
+     "authors": [
+      "Xianjie Dai",
+      "Li Mi",
+      "Ahmad Mouri Zadeh Khaki",
+      "Kyunghwan Choi",
+      "Mohamed Elhoseiny",
+      "Heye Huang",
+      "Jian Ding"
+     ],
+     "url": "https://arxiv.org/abs/2612.16879",
+     "abstract": "In-context imitation learning (ICIL) allows a robot policy to perform tasks in a new scene following demonstrations. A demonstration, however, shows many cues that the task may depend on, such as the object the robot handles and its position. When these cues diverge, a policy must decide what to follow: for example, whether to act on the demonstrated object or at the demonstrated position. In common simulation benchmarks, object and position cues are mostly aligned between demonstrations and new scenes, so a success does not show which one the policy followed. To tell the two cues apart, we introduce OPTIC, a benchmark with two tests: in Object-follow, only the object matches the demonstration; in Spatial-follow, only the position does. With OPTIC, we evaluate six ICIL manipulation policies, both end-to-end and optimization-based, on placement, pouring, and insertion tasks, each at three generalization levels. Experimental results show that, when trained on pairs that share both cues, the policies we test tend to follow the position: in the Spatial-follow test they keep 93.7% of their success when both cues match, but in the Object-follow test only 1.7%. This preference comes from the training pairs: when they share only the object, the policies stop following the position, and the 1.7% rises to 34.2%. One model can follow either cue when a signal tells it what to follow. Analysis on OPTIC diagnoses diverse behaviors of different ICIL policies with controlled experimental settings, providing evidence and insights for building the next generation of ICIL policies and benchmarks.",
+     "published": "2026-12-10",
+     "comment": "Project page: https://xianjiedai.github.io/what-to-follow-page",
+     "score": 12.4,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出OPTIC基准，用Object-follow和Spatial-follow两组受控测试分别只匹配物体或位置，从而解耦并识别ICIL策略实际跟随的线索，并评估六种操作策略。<br><b>✨ 亮点</b> 训练对同时共享物体和位置线索时，Spatial-follow保留93.7%成功率而Object-follow仅1.7%；仅共享物体训练后Object-follow升至34.2%，显式信号还能让同一模型跟随任一线索。<br><b>💡 启发</b> 解耦混淆线索的基准设计；用训练配对与显式信号控制策略的线索选择。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "papers": [
@@ -5907,129 +6100,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> DEX-PHD将灵巧机器人手、逐指连续关节级映射控制与多模态记录集成到无缆便携手持设备中，同步采集本体感觉、指尖接触和腕部相机视频，实现跨环境灵巧操作数据采集。<br><b>✨ 亮点</b> 在接触丰富的多指协调任务上验证，采集示范可在实体人形机器人上开环回放，并保留手指运动的主要时间模式和任务相关接触。<br><b>💡 启发</b> 便携多模态灵巧操作数据采集平台；接触与视频融合的示范数据用于人形机器人开环回放验证及后续策略学习。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-26",
-   "papers": [
-    {
-     "id": "arxiv:2610.31779",
-     "title": "FLORA: An Open Model Suite for Scaling Robotics Data Engines",
-     "authors": [
-      "Sicong Leng",
-      "Yunze Man",
-      "Zhiqi Li",
-      "Jing Wang",
-      "Yuhe Zhang",
-      "Ryan Punamiya",
-      "Siddharth Patki",
-      "Kaiyuan Zheng",
-      "Zi-ang Cao",
-      "Zhiding Yu",
-      "Sifei Liu",
-      "Danfei Xu",
-      "Ben Levin",
-      "Jan Kautz",
-      "Yuke Zhu",
-      "Johan Bjorck",
-      "Linxi \"Jim\" Fan"
-     ],
-     "url": "https://arxiv.org/abs/2610.31779",
-     "abstract": "The life-cycle of robotics foundation models crucially depends on data labels. Outcome reward labels are needed for monitoring real-world deployments. Process reward labels are needed during RL post-training. Timestamped captions are needed for filtering and balancing pretraining data. We present Flora, an industrial-quality data engine used for training GR00T models, that simultaneously covers these capabilities. Flora achieves SOTA scores on the captioning benchmark WGO-Bench and reward benchmarks RoboReward and Robometer. On internal benchmarks it is competitive with GPT-6 Astra while beating other frontier models. The model is substantially cheaper than API-based alternatives, roughly 125 times cheaper than GPT-6 Astra. Florais battle tested at scale, labeling 200,000 hours of data per day across 512 GB300s. By open-sourcing our data engine, we enable researchers to scale custom robotics datasets and explore emerging applications such as physical auto-research and human-to-robot transfer.",
-     "published": "2026-10-22",
-     "comment": "",
-     "score": 13.0,
-     "routes": [
-      "data",
-      "learn"
-     ],
-     "route_hits": {
-      "learn": 1,
-      "data": 2
-     },
-     "top_pis": [
-      "danfei xu",
-      "yuke zhu"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> Flora是面向GR00T训练的工业级机器人数据引擎，以统一模型同时生成结果奖励、过程奖励和时间戳描述标签，覆盖部署监控、强化学习后训练及预训练数据筛选平衡。<br><b>✨ 亮点</b> 在WGO-Bench描述基准和RoboReward/Robometer奖励基准达SOTA，内部基准可比GPT-6 Astra且优于其他前沿模型，成本约低125倍，日标注20万小时、用512块GB300s。<br><b>💡 启发</b> 开源数据引擎可迁移至自定义机器人数据集扩展、部署监控与RL后训练；物理自动研究、人到机器人迁移等新应用。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.30991",
-     "title": "UniFlowWAM: A Unified World-Action Model with Visual Semantics and 4D Geometry",
-     "authors": [
-      "Jialin Tian",
-      "Zhuofan Li",
-      "Xinkai Wang",
-      "Bokai Lin",
-      "Chenyi Wang",
-      "Xinyu Zhan",
-      "Cewu Lu",
-      "Lixin Yang"
-     ],
-     "url": "https://arxiv.org/abs/2610.30991",
-     "abstract": "Robot demonstrations record what the robot saw and what it did. They do not specify how the 3D world changed in between. Scene-level 3D flow describes it by tracking 3D scene points, providing the world representation with 4D geometry. Prior work has used flow to improve robot policies. Flow served as an intermediate prediction that a separate model converts into actions, as a prior injected at inference time, or as an extra output learned together with the action. In all of these designs, flow stays outside the policy, as a separate module or as an extra prediction head. We introduce UniFlowWAM, a Unified World-Action Model that makes 3D scene flow a third modality on par with vision and action. Its world representation therefore covers both visual semantics, through future visual features, and 4D geometry, through 3D flow, and flow receives its own supervision. UniFlowWAM is a diffusion transformer with one expert per modality, and the three experts exchange information through joint attention. We train UniFlowWAM under a ten-objective role grid, where each objective assigns every modality exactly one of three roles, namely target, condition, or absent. The same model thus serves as a policy, as forward and inverse dynamics, and as a predictor of future visual features or 3D flow. We evaluate UniFlowWAM on RoboCasa-GR1, LIBERO, and LIBERO-Plus in simulation, and on four real-world bimanual manipulation tasks. On RoboCasa-GR1, UniFlowWAM raises the success rate of its base model without flow from 52.1% to 56.4%. It preserves in-distribution success on LIBERO at 98.1% and reaches 87.7% zero-shot on LIBERO-Plus. On the real robot, it achieves 87.0% average success, compared with 68.5% for the strongest baseline.",
-     "published": "2026-10-22",
-     "comment": "14 pages, 5 figures, 4 tables. Project page: https://kksham111.github.io/UniFlowWAM_ProjectPage/",
-     "score": 10.4,
-     "routes": [
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "learn": 1,
-      "data": 1
-     },
-     "top_pis": [
-      "cewu lu"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 将3D场景流设为与视觉、动作并列的第三模态，用每模态一个专家的扩散Transformer经联合注意力交互，并以十目标角色网格训练，使同一模型统一承担策略、正逆向动力学及未来视觉特征或3D流预测。<br><b>✨ 亮点</b> RoboCasa-GR1成功率由52.1%升至56.4%，LIBERO保持98.1%，LIBERO-Plus零样本达87.7%，真实双臂平均成功率87.0%高于最强基线68.5%。<br><b>💡 启发</b> 将3D场景流作为一等模态联合建模视觉语义与4D几何；用角色网格训练统一策略、正逆向动力学和多模态预测。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.32312",
-     "title": "MAST-VLA: Skill-Conditioned Adaptation with Trajectory-Affordance Priors for Multi-Skill Robot Manipulation",
-     "authors": [
-      "Jiachi Yang",
-      "Zhiyi Xu",
-      "Hongquan Zhang",
-      "Xin Tan",
-      "Zhizhong Zhang",
-      "Jingyu Gong",
-      "Yuan Xie"
-     ],
-     "url": "https://arxiv.org/abs/2610.32312",
-     "abstract": "Generalist robot manipulation requires a single vision-language-action (VLA) policy to execute diverse skills across scenes and instructions. However, current multi-skill VLA policies often leave two aspects of an instruction insufficiently modeled: which primitive skill to execute and where/how to contact and move objects. We propose MAST-VLA (Multi-skill Adaptation with Skill-conditioned experts and Trajectory-affordance priors), a dual-conditioning framework for robot manipulation. MAST-VLA introduces skill-conditioned LoRA Mixture-of-Experts (LoRA-MoE) adapters in the LLM backbone, where skill-query tokens and routing biases guide low-rank expert specialization, and converts a predicted affordance heatmap into a patch-level trajectory-affordance spatial prior for the action head. On the CALVIN ABC$\\rightarrow$D long-horizon multi-skill cross-scene generalization setting, MAST-VLA achieves state-of-the-art performance, reaching an Avg. Len of 4.65 over five-subtask evaluation sequences. Real-robot multi-skill sequence experiments further validate its deployability under real perception and control noise.",
-     "published": "2026-10-23",
-     "comment": "Accepted to CoRL 2026",
-     "score": 13.5,
-     "routes": [
-      "learn",
-      "affordance"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "learn": 3
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "CoRL",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出MAST-VLA双条件框架，在LLM主干中用技能查询令牌与路由偏置驱动技能条件化LoRA-MoE专家特化，并把预测的affordance热图转为动作头的patch级轨迹-可供性空间先验。<br><b>✨ 亮点</b> 在CALVIN ABC→D长程多技能跨场景泛化设置上达到SOTA，五子任务评估序列平均长度4.65，并用真实机器人多技能序列实验验证部署性。<br><b>💡 启发</b> 技能条件化LoRA-MoE路由可迁移到多技能具身策略与跨任务专家分配；轨迹-可供性先验可用于接触丰富操作和跨场景泛化。",
      "summary_source": "deepseek"
     }
    ]
