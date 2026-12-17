@@ -1,6 +1,203 @@
 {
- "generated_at": "2026-12-16 19:55",
+ "generated_at": "2026-12-17 14:25",
  "days": [
+  {
+   "date": "2026-12-17",
+   "papers": [
+    {
+     "id": "arxiv:2612.25782",
+     "title": "Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++",
+     "authors": [
+      "Yixuan Zhou",
+      "Tianyu Huang",
+      "Hesheng Wang"
+     ],
+     "url": "https://arxiv.org/abs/2612.25782",
+     "abstract": "How reliably can robots retrieve objects from cluttered shelves, drawers, and deep bins without collisions? We audit six manipulation paradigms on 52 FetchBench tasks in 74 runs, including 64 open-source runs on NVIDIA GeForce RTX 4090 GPUs and 10 local runs (five pairs) with computer-use agents powered by two cloud model families. We measure strictly collision-free retrieval (StrictCF) using exact triangle-mesh checks with FCL. With partial point clouds and no ground-truth grasps, the best open-source modular pipeline, GraspGen + VAMP RRT-Connect, solves 21.2% of tasks (11/52). Given oracle grasps, OMPL RRT-Connect leads on exact meshes at 63.5% (33/52). On partial point clouds, Neural MP (30.8%), OMPL (28.8%), and VAMP (26.9%) differ by at most two tasks. With OMPL held fixed, VN-EdgeGraspNet leads 6-DoF grasp generation on exact meshes (48.1%) and ties EdgeGraspNet on partial point clouds (17.3%). Under occlusion, three GraspNet-1Billion detectors score 7.7% to 13.5%. Three zero-shot vision-language-action models score 0.0%, while Fast-RUA-4B and Fast-RUA-9B each reach 15.4% (8/52) with VAMP. Computer-use agents relying on Cartesian GUI clicks alone achieve 0.0% to 3.8% and solve none of 22 shelf tasks. Adding depth-based pregrasp poses, lateral alignment, and VAMP planning raises gpt-6.3-astra's StrictCF score from 3.8% to 25.0% (13/52, including 6/22 shelf tasks) via Codex CLI. With streaming Freefall, the same model scores 42.3% under the original protocol but only 13.5% under StrictCF, a gap of 28.8 percentage points. DeepSeek-V4.1-Flash reaches 9.6% StrictCF with maximum reasoning and no time cap, versus 0.0% with low reasoning and a 300 s cap. These results suggest combining closed-loop control with semantic and geometric planning and local contact skills. We release FetchBench++, our drop-free 35 N MuJoCo evaluation stack, and a signed public leaderboard.",
+     "published": "2026-12-16",
+     "comment": "19 pages, 5 figures, 10 tables. Interactive leaderboard at https://irmvlab.github.io/fetchbench-leaderboard/ and protocol SDK at https://github.com/IRMVLab/fetchbench-protocol",
+     "score": 15.9,
+     "routes": [
+      "grasp",
+      "learn"
+     ],
+     "route_hits": {
+      "grasp": 3,
+      "learn": 2
+     },
+     "top_pis": [],
+     "orgs": [
+      "nvidia"
+     ],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 构建FetchBench++六范式SOTA审计，以FCL精确三角网格检查定义严格无碰撞检索StrictCF，在52个任务74次运行中系统比较开源模块化管线、oracle抓取、VLA与计算机使用代理等范式；发布无掉落35 N MuJoCo评测栈和签名公开榜单，指出需融合闭环绕控、语义几何规划与局部接触技能。<br><b>✨ 亮点</b> 部分点云且无真值抓取下最佳开源管线GraspGen+VAMP RRT-Connect仅21.2%（11/52），oracle抓取下OMPL RRT-Connect达63.5%（33/52）；零样本VLA为0.0%，Fast-RUA-4B/9B配VAMP达15.4%（8/52），纯GUI点击代理仅0.0%至3.8%且22个货架任务全败；加入深度预抓取位姿、侧向对齐与VAMP规划使gpt-6.3-astra的StrictCF从3.8%升至25.0%（13/52，含6/22货架任务），流式Freefall原协议42.3%而StrictCF仅13.5%，差28.8个百分点。<br><b>💡 启发</b> 精确网格严格无碰撞评测与可签名复现榜单；闭环绕控、语义几何规划与局部接触技能的组合迁移。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.25745",
+     "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+     "authors": [
+      "Feng Jiang",
+      "YuAn Wang",
+      "Yuntian Wang",
+      "Yue Zhang",
+      "Shawn Xie",
+      "Yu Sun",
+      "Yifan Xie",
+      "Qian Li",
+      "Ruijun Zhang",
+      "Siyuan Ma",
+      "Xueyu Song",
+      "Yunpeng Mei",
+      "Yuanqi Yao",
+      "Jasper Lu",
+      "Zhenhao Shen",
+      "Haocheng Wang",
+      "Jinzhong Gu",
+      "Jiaqi Liang",
+      "Ruihai Wu"
+     ],
+     "url": "https://arxiv.org/abs/2612.25745",
+     "abstract": "Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost and limited scene coverage, whereas open Internet videos offer rich objects, scenes, and skills yet consist largely of uncontrolled third-person footage, challenging action supervision extraction and cross-viewpoint, cross-embodiment transfer. We present Web-VLA to systematically investigate whether third-person-rich in-the-wild Internet videos provide effective, complementary supervision for VLA action pretraining. We build an automated curation pipeline integrating coarse-to-fine manipulation clip extraction, 3D hand motion estimation, quality filtering, and distribution resampling to distill 85K hours of pretraining data with explicit action supervision from 1.5M hours of raw videos. Within a unified state-action space, Web-VLA follows a three-stage training paradigm: action pretraining on the 85K-hour Internet corpus, heterogeneous mid-training on open-source egocentric human, real-robot, and simulation trajectories to bridge toward physical robot control, and downstream adaptation via agent-guided recursive self-improvement (RSI) that optimizes multi-source fine-tuning mixtures from task feedback. Ablations show that even atop large-scale egocentric human and robot data, third-person-dominated Internet pretraining yields substantial complementary gains across domain gaps. Web-VLA achieves a 76.22% mean success rate on RoboTwin 2.0 C2R---ranking first among evaluated VLA methods---and consistently outperforms $π_{0.5}$ in real-world out-of-distribution evaluations across tabletop arm and dexterous hand platforms. Project page: https://fffstrong.github.io/Web-VLA/.",
+     "published": "2026-12-16",
+     "comment": "22 pages, 11 figures, 12 tables. Project page: https://fffstrong.github.io/Web-VLA/",
+     "score": 14.8,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 构建自动化筛选管线，从150万小时野外互联网视频中提炼8.5万小时带显式动作监督的预训练语料（粗到细操作片段提取、3D手部运动估计、质量过滤与分布重采样），并在统一状态-动作空间下采用“互联网动作预训练—异构中期训练—agent引导递归自改进”三阶段范式，系统验证第三人称互联网视频对VLA动作预训练的有效互补监督。<br><b>✨ 亮点</b> RoboTwin 2.0 C2R平均成功率76.22%位列所评估VLA方法第一，真实世界分布外评测在桌面机械臂与灵巧手平台持续优于π0.5。<br><b>💡 启发</b> 野外第三人称视频作为低成本、跨场景的VLA动作预训练监督源；跨视角跨具身迁移与递归自改进优化多源微调配比。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.26246",
+     "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
+     "authors": [
+      "Tuan Anh Tran",
+      "Phan Trong Dai",
+      "Quoc Bao Pham",
+      "Viet-Thanh Nguyen",
+      "Mai Thanh Nhat Truong",
+      "Hieu Cao",
+      "Omair Shahzad Bhatti",
+      "Alexander Fabisch",
+      "Erwin Wu",
+      "Melya Boukheddimi",
+      "An Thai Le",
+      "Vien Anh Ngo",
+      "Duy Minh Ho Nguyen",
+      "Jan Peters",
+      "Daniel Sonntag"
+     ],
+     "url": "https://arxiv.org/abs/2612.26246",
+     "abstract": "Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck. Generative human-object interaction (HOI) models synthesize diverse rearrangement motions in 3D scenes, and foundation trackers such as SONIC imitate unseen human motions on real humanoids. Together, they would turn any HOI generator into a zero-shot skill planner. Yet chaining them fails: generated motions contain penetrations and floating objects, and the tracker drifts in pace and position, so the robot closes its hands next to the box and bumps into furniture. Rather than retraining the generator for each robot, we keep it frozen and make the execution robust. Our method, HOI2ROI, builds on SONIC with two simple components. Online latent steering shifts SONIC's tokens along a calibrated basis to keep pace with the plan and avoid obstacles, without any training. Instead of engineering rewards, flaw-aware augmentation fine-tunes SONIC on references corrupted the way generators fail, so it recovers the intended interaction rather than copying the flaws; a gate uses this fine-tuned SONIC for interaction and the original one for walking. To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. Trained only on OMOMO pick-and-place, HOI2ROI raises the pickup success rate from 0% to 88.7% in single rooms and 87.1% in multi-room houses, generalizes to unseen generators and rooms, and reaches 88.3% on a real Unitree G1. To our knowledge, this is the first work to pose, solve, and benchmark the direct execution of off-the-shelf generated HOI, on a real humanoid in real indoor scenes.",
+     "published": "2026-12-16",
+     "comment": "",
+     "score": 13.4,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 1,
+      "data": 2
+     },
+     "top_pis": [
+      "jan peters"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出HOI2ROI，冻结现成HOI生成器，在SONIC上加入无需训练的在线潜变量引导以保持节奏和避障，并用缺陷感知增强微调及门控切换实现生成HOI到真实人形机器人全身操作的可靠执行，同时构建HOI2ROI-Bench基准。<br><b>✨ 亮点</b> 仅用OMOMO pick-and-place训练，单房间抓取成功率从0%升至88.7%，多房间房屋达87.1%，泛化到未见生成器和房间，真实Unitree G1达88.3%，并首次提出、解决和基准化现成生成HOI在真实人形机器人真实室内场景的直接执行。<br><b>💡 启发</b> 生成HOI到机器人执行的免重训鲁棒迁移与真实室内基准构建；缺陷感知增强和在线潜变量引导可迁移到其他基础跟踪器及人形全身操作。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.25982",
+     "title": "DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation",
+     "authors": [
+      "Xiangyu Chen",
+      "Chuhao Zhou",
+      "Jiaxiao Shi",
+      "Yuxuan Hu",
+      "Yue Yang",
+      "Jianfei Yang"
+     ],
+     "url": "https://arxiv.org/abs/2612.25982",
+     "abstract": "Diverse hardware, sensing modalities, and learning algorithms offer complementary capabilities for dexterous manipulation, but fragmented implementations hinder their systematic investigation and integration. We present DextraVerse, a unified and versatile research platform that addresses this fragmentation through shared control and data interfaces connecting teleoperation, multimodal sensing, imitation learning (IL), reinforcement learning (RL), and execution in simulation and on real robots. These interfaces support two complementary capabilities: identifying common patterns across learning paradigms and combining platform components into new manipulation workflows. Tactile representation benchmarks across IL and RL reveal that compact force-based inputs can improve task performance, while deformation maps offer substantial benefits in selected evaluations but remain challenging to exploit consistently. To demonstrate component integration, we use simulation-trained RL hand skills to assist real-world demonstration collection for downstream IL, enabling a single operator to collect approximately 75 demonstrations per hour. Tactile-informed rewards provide another example of component integration, using contact information to guide finger participation and grasp configuration. To support further extension of these workflows, DextraVerse provides Repository Retrieval Maps for AI-assisted development. A seven-agent study reports average reductions of 51.3% in repository-inspection calls and 25.2% in token usage with these maps across the full sample. Together, these studies demonstrate DextraVerse's utility as a reusable experimental foundation for investigating sensing and learning choices and integrating complementary components for multifingered dexterous manipulation.",
+     "published": "2026-12-16",
+     "comment": "",
+     "score": 21.6,
+     "routes": [
+      "data",
+      "learn",
+      "tactile"
+     ],
+     "route_hits": {
+      "tactile": 1,
+      "learn": 3,
+      "data": 4
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出DextraVerse统一可复用平台，以共享控制与数据接口连接遥操作、多模态触觉感知、模仿学习、强化学习及仿真/真机执行，支持跨范式共性识别和组件组合成新操作工作流。<br><b>✨ 亮点</b> 仿真训练RL手技能辅助真机演示采集使单操作员每小时收集约75条演示；触觉基准中紧凑力输入可提升任务性能，七智能体研究用Repository Retrieval Maps平均减少51.3%仓库检查调用和25.2% token用量。<br><b>💡 启发</b> 共享接口解耦硬件、感知与学习算法并组合组件可迁移至多模态机器人学习平台；仿真RL辅助真机采集、触觉奖励及仓库检索地图可迁移至数据高效灵巧操作与机器人软件研发。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.26546",
+     "title": "FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives",
+     "authors": [
+      "Bozhou Chen",
+      "Xingyun Wang",
+      "Rui Yang",
+      "Xingyang Gong",
+      "Yixin Zhu",
+      "Wenxin Li"
+     ],
+     "url": "https://arxiv.org/abs/2612.26546",
+     "abstract": "Humanoid badminton couples whole-body balance, precise racket--shuttle contact, and control of the outgoing shuttle. We present FreeStrike, a reinforcement learning system that trains whole-body policies to satisfy these objectives jointly. Its balance reward admits a range of striking postures, and its approach reward scores the closest racket--shuttle encounter within a descending flight window. The outgoing-shot reward is conditional on contact with the intended racket face and a valid body state at the time of reward. In earlier court-return simulations, a clear policy hit the shuttle without a fall or excessive-tilt termination on 99.84% of attempts, and separately trained clear, drop, and lift policies reached their target regions on 64.65-82.23% of attempts. Across 27 hardware sessions, 54 of 84 identified feeds (64.3%) met the outgoing speed and direction criteria, with a median outgoing speed of 12.48 m/s among the qualifying shots. (https://github.com/ailab-pku/BadmintonLab-Motion/tree/main)",
+     "published": "2026-12-16",
+     "comment": "",
+     "score": 10.4,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 1,
+      "data": 1
+     },
+     "top_pis": [
+      "yixin zhu"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出FreeStrike强化学习系统，通过允许多种击球姿态的平衡奖励、考察下降窗口内最近球拍—羽毛球交会的接近奖励，以及以指定拍面和有效身体状态为条件的出球奖励，联合训练满足平衡、精准接触与出球控制的全身策略。<br><b>✨ 亮点</b> 仿真中clear策略99.84%尝试无摔倒或过度倾斜终止，clear/drop/lift分别有64.65%-82.23%到达目标区域；27次硬件测试中54/84（64.3%）识别来球满足出球速度与方向标准，合格击球中位出球速度12.48 m/s。<br><b>💡 启发</b> 兼容多任务目标的奖励设计可迁移至仿人机器人持械动态操作；接触条件化出球奖励与硬件闭环验证应成为后续研究重点。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "papers": [
