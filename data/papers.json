@@ -1,6 +1,208 @@
 {
- "generated_at": "2026-12-17 14:25",
+ "generated_at": "2026-12-18 13:46",
  "days": [
+  {
+   "date": "2026-12-18",
+   "papers": [
+    {
+     "id": "arxiv:2612.27404",
+     "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+     "authors": [
+      "Jin Hyeon Kim",
+      "Seonghu Jeon",
+      "Hyunkoo Lee",
+      "Tongmin Kim",
+      "Junsu Kim",
+      "MinSeo Kim",
+      "Jiwon Kang",
+      "Junhyeok Choi",
+      "Suhwan Choi",
+      "Jaeyoon Jung",
+      "Woojin Cheong",
+      "Jaeeun Lee",
+      "Kyochul Jang",
+      "Jisang Han",
+      "Hyeongmin Lee",
+      "Yuke Zhu",
+      "Danfei Xu",
+      "Jiajun Wu",
+      "Marc Pollefeys",
+      "Sunghwan Hong",
+      "Youngjae Yu",
+      "Seungryong Kim",
+      "Yunsung Lee"
+     ],
+     "url": "https://arxiv.org/abs/2612.27404",
+     "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.",
+     "published": "2026-12-16",
+     "comment": "34 pages, 21 figures. Project page: https://worv-ai.github.io/COOK-E/",
+     "score": 18.0,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [
+      "jiajun wu",
+      "danfei xu",
+      "yuke zhu"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出COOK-E人机协作基准，包含5项长时程厨房任务（涵盖串行与并行协作、精细操作、时间依赖约束和共享资源约束），并构建融合视觉语言模型与自研状态引擎的自适应人类伙伴，联合评测操作、规划、通信与推理延迟。<br><b>✨ 亮点</b> 对GPT-6 Astra、Gemini 4 Argon、Claude Opus 5.5、Claude Fable 5.2及VLA模型的评测显示，在仿真与真实环境中人机团队平均表现均劣于人类独立完成，且失败并非单一能力瓶颈，而是操作不精确、规划不足与高推理延迟叠加所致；指标覆盖回合完成率、团队效率、人类负担、人类延迟时间、机器人贡献与机器人响应。<br><b>💡 启发</b> 把推理延迟纳入协作基准指标；以自适应人类伙伴替代脚本化伙伴；设计共享资源与时间约束下的长时程协作任务；可迁移至家庭服务、商用后厨、工业协作装配等人机共域场景。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.29411",
+     "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+     "authors": [
+      "Tian Gao",
+      "Zhengxu Yan",
+      "Anubha Mahajan",
+      "Rohan Tan Bhowmik",
+      "Joey Hejna",
+      "Dorsa Sadigh",
+      "Chelsea Finn"
+     ],
+     "url": "https://arxiv.org/abs/2612.29411",
+     "abstract": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations.",
+     "published": "2026-12-17",
+     "comment": "",
+     "score": 13.8,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 1
+     },
+     "top_pis": [
+      "chelsea finn",
+      "dorsa sadigh"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出FOCUS信息论框架，以辅助观测与动作在给定策略观测下的条件互信息量化演示可观测性，据此排序过滤低可观测演示并训练模仿学习策略。<br><b>✨ 亮点</b> 在六个操作任务上仅保留60%演示，闭环策略成功率平均提升20.5个百分点，且评分与人工可观测性判断基本一致。<br><b>💡 启发</b> 机器人演示数据筛选与质量评估；用辅助观测检验策略观测充分性；可迁移到多模态数据清洗和传感器配置优化。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.29337",
+     "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+     "authors": [
+      "Erwin Coumans",
+      "Eric Heiden",
+      "Stan Birchfield"
+     ],
+     "url": "https://arxiv.org/abs/2612.29337",
+     "abstract": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality. The robot can preview policies and select camera views to recover the pose of an occluded part. Under simulated occlusion, active viewing reduced median translation error from 21.9 to 1.08 mm. From one snapshot of an AgileX Piper cell with NIST Task Board 1, we ran 4,096 parallel rollouts of a gear-lifting policy. In a half-speed open-loop replay, the arm reproduced a regrasp predicted in an earlier preview. A prototype bridge connects the Piper simulation to RoboSimStudio. By replacing PyTorch PPO with custom CUDA PPO, we capture the CUDA physics engine, CUDA environment and PPO updates in a single CUDA graph. On one RTX 5090, training throughput increased by at least an order of magnitude on three tasks. The speedup over MuJoCo Warp + PyTorch PPO was 15.0x for Unitree Go2 locomotion. Against Isaac Lab + PyTorch PPO, speedups were 20.3x for NVIDIA Dex lifting with matched network widths and 10.2x for Wuji Hand 2 cube reorientation. In MMP, simulations can morph along a continuum of cost and fidelity during training and inference. A physics curriculum can vary the level of detail, tune solver iteration counts, switch solvers or combine analytical and neural models. In single-seed trials, our curricula cut training-loop time by 35.4% on MicroDuck and 11.1% on Wuji Hand 2 compared with using the final physics throughout. We also compare direct state prediction with iterative learned optimization using NeDO.",
+     "published": "2026-12-17",
+     "comment": "24 pages, 14 figures",
+     "score": 11.1,
+     "routes": [
+      "data"
+     ],
+     "route_hits": {
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [
+      "nvidia"
+     ],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出Metamorphysics（MMP）GPU物理引擎，融合Bullet 4与Tiny Differentiable Simulator的铰接动力学，支持解析/神经求解器与在线校准数字孪生，通过观测-预测运动对比定位仿真现实差距，并让机器人在训练和推理中沿成本-保真度连续谱调整物理模型。<br><b>✨ 亮点</b> 遮挡下主动视角选择将中位平移误差从21.9 mm降至1.08 mm；定制CUDA PPO在RTX 5090上三任务训练吞吐至少提升一个数量级，Unitree Go2相对MuJoCo Warp+PyTorch PPO达15.0倍，NVIDIA Dex相对Isaac Lab+PyTorch PPO达20.3倍，Wuji Hand 2达10.2倍；物理课程将MicroDuck和Wuji Hand 2训练循环时间分别减少35.4%和11.1%。<br><b>💡 启发</b> 在线数字孪生与Sim2Real差距诊断；主动视觉与遮挡姿态恢复；单快照并行rollout与策略预览；CUDA图一体化训练加速；成本-保真度可调物理课程；解析与神经求解器混合建模。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.28126",
+     "title": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
+     "authors": [
+      "Daehwa Kim",
+      "Yolanda X. Zhu",
+      "Shuangyu Xie",
+      "Uksang Yoo",
+      "Justin Kerr",
+      "Kaiyuan Chen",
+      "Ken Goldberg"
+     ],
+     "url": "https://arxiv.org/abs/2612.28126",
+     "abstract": "Almost all manipulation tasks involve occluded contact dynamics: it is inherently difficult to visually observe detailed surface contacts as they are created and changed. Consider grasping, assembly, or pushing -- even a planar task like \"Push T\" hides the contact between object and surface. In some cases, occluded contact generates perceptible vibroacoustic sound through friction and provides useful contact information. In this paper, we explore how a low-cost \"acoustic camera\" can perceive occluded contact dynamics to enhance robot manipulation. We use microphone array beamforming to localize sound over time onto the 2D image plane of an RGB camera, producing a spatially aligned representation we call Acoustic Video. We present two approaches, AV-Attention and AV-History, for training manipulation policies with Acoustic Video using an encoder-only Action Chunking Transformer. Across five contact-rich manipulation tasks, experiments suggest that acoustic video can improve task success rate by 21.0% and progress by 16.1% on average compared to a vision-only baseline and a conventional mono-channel audio approach. Video figures are available at https://daehwakim.com/av-robot.",
+     "published": "2026-12-17",
+     "comment": "",
+     "score": 11.6,
+     "routes": [
+      "affordance",
+      "grasp",
+      "learn"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "grasp": 1,
+      "learn": 1
+     },
+     "top_pis": [
+      "goldberg"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 用低成本麦克风阵列波束成形将摩擦声随时间定位到RGB相机二维图像平面，生成空间对齐的Acoustic Video表征，并提出AV-Attention与AV-History两种方法，基于仅编码器Action Chunking Transformer训练操作策略以感知遮挡接触动力学。<br><b>✨ 亮点</b> 在五个接触密集型操作任务上，相比纯视觉基线和传统单通道音频方法，平均成功率提升21.0%、任务进度提升16.1%。<br><b>💡 启发</b> 声学-视觉空间对齐感知不可见接触，可迁移到抓取、装配、推动等接触密集场景；低成本麦克风阵列作为触觉替代传感用于摩擦/接触力推断；声学视频与动作分块策略结合的多模态训练范式。",
+     "summary_source": "deepseek"
+    },
+    {
+     "id": "arxiv:2612.28344",
+     "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+     "authors": [
+      "Wenhui Huang",
+      "Tianyu Li",
+      "Yuman Gao",
+      "Daoyuan Zhu",
+      "Jianfei Yang"
+     ],
+     "url": "https://arxiv.org/abs/2612.28344",
+     "abstract": "Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-improvement (RSI). Yet it remains unclear how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating multiple fingers for stable manipulation requires physical knowledge of each dexterous hand, which varies across embodiments, and inference of contact states that vision alone cannot reliably reveal. To bridge this gap, we present GrimoDex, a physically grounded RUA framework for cross-embodiment dexterous manipulation that follows the code-as-policy (CaP) paradigm. Our key idea is to guide exploration across embodiments with physical knowledge while leveraging tactile feedback to refine policies. GrimoDex combines this knowledge with object-agnostic gestures and robot-agnostic primitives to discover object-centric grasps and accumulate reusable skills across tasks. At test time, the resulting policies run as standalone programs without demonstrations or language model calls. Across all 26 contact-rich bimanual tasks and 12 arm--hand configurations in Bench2Dex, GrimoDex achieves the state-of-the-art success rate of 80.3%, outperforming all the existing vision-language-action models, world action models, and RUA on the leaderboard. Our primary aim, however, is to understand what determines this performance. By tracing policy revisions across trials and conducting targeted ablations, we derive four insights into what enables and limits RUA in dexterous manipulation. At this early stage of RUA research, we hope our findings guide efforts to scale dexterous manipulation for agentic robots with fewer human demonstrations and that our programs can in turn generate demonstrations for cross-embodiment policy learning.",
+     "published": "2026-12-17",
+     "comment": "",
+     "score": 16.8,
+     "routes": [
+      "learn",
+      "affordance",
+      "grasp",
+      "tactile",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "grasp": 1,
+      "tactile": 1,
+      "learn": 3,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> 提出GrimoDex跨具身灵巧操作机器人使用智能体框架，采用代码即策略范式，以物理知识引导跨具身探索并用触觉反馈修正策略，结合物体无关手势与机器人无关基元发现以物体为中心的抓取并积累可复用技能，测试时策略作为独立程序运行且无需演示或语言模型调用。<br><b>✨ 亮点</b> 在Bench2Dex全部26个接触丰富双臂任务和12种臂-手配置上达到80.3%成功率，刷新排行榜最优，优于现有视觉-语言-动作模型、世界动作模型和机器人使用智能体。<br><b>💡 启发</b> 物理知识加触觉反馈引导代码策略探索可迁移至跨具身灵巧操作与少演示技能学习；独立策略程序可反向生成演示用于跨具身策略学习。",
+     "summary_source": "deepseek"
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "papers": [
@@ -5844,83 +6046,6 @@
      "solid": false,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 提出EPO能量式策略编排器，为每个目标条件低层策略学习关于低层目标的复合能量，运行时细化各策略目标并执行能量最低的策略-目标对，以在跟踪规划目标时选择更可行、更准确的目标策略组合；能量按策略独立建模，新策略只需学习自身能量模型，无需重训已有策略或集中调度器。<br><b>✨ 亮点</b> 在仿真中改善精度-鲁棒性权衡，并在真实人形移动操作任务上部署同一冻结策略与能量模型，实现仿真到现实迁移。<br><b>💡 启发</b> 策略特定能量模型支持模块化在线编排；目标细化与能量选择可迁移到接触、平衡或扰动快速变化的动态机器人任务。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-02",
-   "papers": [
-    {
-     "id": "arxiv:2610.40828",
-     "title": "From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline Proxies for Dexterous Manipulation",
-     "authors": [
-      "Ammar N. Abbas",
-      "Aayush Jain",
-      "Prashanth Viswanath",
-      "Nivesh Gadipudi",
-      "Giulia Vilone",
-      "Jim Gibbons"
-     ],
-     "url": "https://arxiv.org/abs/2610.40828",
-     "abstract": "Imitation learning policies are intended to make robotic manipulation robust to variations in object pose, appearance, and environment that challenge pre-programmed motion. However, real-world performance remains difficult to predict, as conventional optimization signals such as validation loss show no consistent relationship with robot success. To identify the design choices that govern real-world performance, 281 imitation-learning policies spanning seven policy families were evaluated in approximately 1,700 real-robot trials of RJ45 connector grasping and insertion using a five-fingered robotic hand. Controlled ablations showed that observation and action representations dominated conventional optimizer and sampling choices. For point-cloud policies, region-of-interest cropping, representation in the robot-base frame, and normalization within the point encoder each improved success by 70-100 percentage points. For the vision-language-action policy, absolute rather than relative action prediction improved insertion success by up to 70 percentage points. Skill decomposition, multi-view perception, and recovery demonstrations were associated with the strongest-performing systems, although their effects were not independently isolated. Of 67 offline metrics evaluated, only five measures of predicted-motion smoothness and directness reliably correlated with insertion success (r = -0.70 to -0.80), and only within a single policy family. These results identify representation choices as key determinants of real-world imitation-learning performance and show that offline metrics can shortlist policies, but cannot replace real-robot evaluation.",
-     "published": "2026-10-29",
-     "comment": "Accepted at CoRL 2026 Workshop",
-     "score": 18.5,
-     "routes": [
-      "learn",
-      "data",
-      "grasp"
-     ],
-     "route_hits": {
-      "grasp": 1,
-      "learn": 3,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "CoRL",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 在五指机器人RJ45抓取插入任务上以281个策略、约1700次真机试验开展受控消融，发现观察与动作表征而非优化器或采样选择主导真实世界性能，并系统检验67个离线代理指标。<br><b>✨ 亮点</b> 点云策略的ROI裁剪、机器人基座坐标系表示和点编码器内归一化各提升成功率70至100个百分点，VLA绝对动作预测使插入成功率最多提升70个百分点；67个离线指标中仅5个运动平滑性与直接性指标与插入成功相关（r=-0.70至-0.80）且仅限单一策略族。<br><b>💡 启发</b> 优先做坐标系、ROI裁剪、归一化和动作空间等表征工程；离线指标只用于初筛策略而不能替代真机评估，长时程灵巧操作可关注技能分解、多视角感知与恢复演示。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2610.41377",
-     "title": "MolmoSpaces-CommonSense: Evaluating Commonsense in Robotic Manipulation Policies",
-     "authors": [
-      "Arjun Guru",
-      "Max Argus",
-      "Jae Sung Park",
-      "Jiafei Duan",
-      "Ali Farhadi",
-      "Ranjay Krishna"
-     ],
-     "url": "https://arxiv.org/abs/2610.41377",
-     "abstract": "Real-world robotic manipulation requires reasoning about cluttered scenes, partially observable or hidden objects, and semantically appropriate actions, in addition to low-level execution within those scenes. However, existing simulation benchmarks primarily test the latter and remain dominated by comparatively clean environments with limited clutter and narrowly scoped task structure, leaving many forms of commonsense reasoning untested. We address this by introducing a taxonomy of reasoning processes for robotic manipulation grounded in developmental cognitive science. We operationalize this taxonomy through a new benchmark of robot tasks, MolmoSpaces-CommonSense, that requires reasoning about occlusion, containment, support relations, semantically correct grasp points, spatial affordances, and hidden objects. These evaluations require policies not only to recognize relevant scene structure but also to execute correct actions in them. We evaluate several zero-shot generalist manipulation policies. Across model types and architectures, we observe consistent failures in commonsense reasoning: success rates in cluttered scenes drop by over 50% as distractors increase, policies act on incorrect objects in cluttered settings 30% of the time, and affordance-sensitive grasping remains unreliable even with highly specific language prompts, with correct object part selection happening only about 50% of the time. Further, VLM-based success estimation struggles to reliably evaluate rollouts in these settings, suggesting that the challenge extends beyond control to the broader perception-reasoning-action stack. Our results suggest that existing benchmarks may substantially overestimate zero-shot real-world readiness. Code and policy leaderboard link at https://github.com/allenai/molmospaces.",
-     "published": "2026-10-30",
-     "comment": "Project page: https://github.com/allenai/molmospaces",
-     "score": 14.4,
-     "routes": [
-      "data",
-      "affordance",
-      "grasp",
-      "learn"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "grasp": 1,
-      "learn": 1,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出基于发展认知科学的机器人操作推理分类法，并操作化为MolmoSpaces-CommonSense基准，覆盖遮挡、包含、支撑、语义抓取点、空间可供性与隐藏物体，评测零样本通用操作策略。<br><b>✨ 亮点</b> 杂乱场景中干扰物增加使成功率下降超50%，30%时间作用错误物体，具体语言提示下正确物体部件选择仅约50%，且VLM成功估计不可靠。<br><b>💡 启发</b> 将遮挡、容器、支撑与可供性推理纳入训练评测；需联合感知-推理-行动全栈并专门校准rollout成功估计。",
      "summary_source": "deepseek"
     }
    ]
