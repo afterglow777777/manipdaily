@@ -1,6 +1,208 @@
 {
- "generated_at": "2026-12-21 14:04",
+ "generated_at": "2026-12-22 14:56",
  "days": [
+  {
+   "date": "2026-12-22",
+   "papers": [
+    {
+     "id": "arxiv:2612.33800",
+     "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+     "authors": [
+      "Xiaowen Qiu",
+      "Qinhong Zhou",
+      "Diyi Hu",
+      "Keyue Jiang",
+      "Zeyuan Yang",
+      "Yuncong Yang",
+      "Jiaben Chen",
+      "Hongxin Zhang",
+      "Chunru Lin",
+      "Aneesh Sathe",
+      "Yian Wang",
+      "Sunli Chen",
+      "David Held",
+      "Jiajun Wu",
+      "Thomas L. Griffiths",
+      "Yejin Choi",
+      "Wojciech Matusik",
+      "Joshua B. Tenenbaum",
+      "Hanqing Zeng",
+      "Chuang Gan"
+     ],
+     "url": "https://arxiv.org/abs/2612.33800",
+     "abstract": "In the digital world, general-purpose coding agents devise, execute, and refine their own solutions over multiple turns. To bring that same flexibility to robot control, we introduce PRIME, a framework for multi-turn reinforcement learning (RL) in programmable physical worlds where both tasks and actions are programs. At each turn, the agent writes and executes Python to decide what to measure from raw RGB-D observations, how to compute a trajectory, and when to act. A separate coding agent builds 512 procedural environments that generate task instances and verify success, scaling the range of training objectives without prescribing solutions. Using only binary success rewards in simulation, we train an open-weight 27B vision-language model without demonstrations, supervised fine-tuning, or external learned perception models. With the same prompt and Python interface, PRIME achieves 1.8-5.6x the base model's zero-shot success rate across four held-out manipulation benchmarks (reaching 56.5% on LIBERO and 46.4% on RoboLab-120). Scaling from 32 to 512 training environments at a fixed number of RL updates raises success by 25.8 percentage points on LIBERO and doubles it on RoboCasa. Compared with the base model, PRIME completes LIBERO tasks in fewer turns on average, yet is more likely to check the scene before retrying a failed grasp. Across 25 matched trials spanning five tasks on a real xArm7, PRIME achieves 92% success, compared with 28% for the base model. Project page: https://umass-embodied-agi.github.io/PRIME/",
+     "published": "2026-12-21",
+     "comment": "",
+     "score": 17.4,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [
+      "jiajun wu",
+      "david held"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> To bring that same flexibility to robot control, we introduce PRIME, a framework for multi-turn reinforcement learning (RL) in programmable physical worlds where both tasks and actions are programs.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.33271",
+     "title": "MatVLA: Material Knowledge to Action in Vision-Language-Action Models",
+     "authors": [
+      "Minjoo Kim",
+      "Chaewon Park",
+      "Seongbeen Lee",
+      "Subin Kim",
+      "Gina Yoon",
+      "Soohyun Park",
+      "Joo Yong Sim",
+      "Kibeom Hong"
+     ],
+     "url": "https://arxiv.org/abs/2612.33271",
+     "abstract": "When people pick up an object, the material they see shapes where the hand goes and how firmly it closes, without conscious thought. Vision-language-action (VLA) models inherit knowledge of materials from their vision-language model (VLM), yet every object is gripped with the same default force. The knowledge stays in words about whole objects, whereas a grasp needs it for each part and as a force. We present MatVLA, which delivers material knowledge to action without retraining the policy. We build a dataset of 2,742 objects with 5,772 automatically labeled parts and train adapters and heads on the VLM inside the VLA to predict the material and fragility of every part and the mass of the object. The predictions give each part a window of safe grip forces. This force map guides the flow-matching sampler toward the part with the widest window and keeps the grip force within it, while a short lift measures the load from joint torques alone and updates the window. On our benchmark of 160 RoboCasa scenes with fragile, slippery, narrow-window, and look-alike objects, MatVLA raises the damage-free success of a frozen $π_{0.5}$ from 18.1% to 61.9%, against 32.5% for the strongest of eight baselines, and ranks first on all four sets.",
+     "published": "2026-12-20",
+     "comment": "11 pages, 4 figures, 3 tables",
+     "score": 12.4,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present MatVLA, which delivers material knowledge to action without retraining the policy. On our benchmark of 160 RoboCasa scenes with fragile, slippery, narrow-window, and look-alike objects, MatVLA raises the damage-free success of a frozen $π_{0.5}$ from 18.1% to 61.9%, against 32.5% for the strongest of eight baselines, and ranks first on all four sets.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.33920",
+     "title": "Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation",
+     "authors": [
+      "Jiahang Li",
+      "Zhirui Zhang",
+      "Kairan Ding",
+      "Fan Fei",
+      "Yunkai Tang",
+      "Jiaming Liu",
+      "Xiao He",
+      "Ziyu Chen",
+      "Gaohao Zhou",
+      "Jieji Ren",
+      "Yandong Guo",
+      "Shanghang Zhang",
+      "Boxin Shi"
+     ],
+     "url": "https://arxiv.org/abs/2612.33920",
+     "abstract": "Imitation learning enables robots to acquire complex manipulation skills from expert demonstrations, but offline-trained policies struggle to generalize beyond their training distribution, where small errors compound into severe distribution shift. Dataset Aggregation (DAgger) mitigates this by collecting human corrections during deployment, yet conventional DAgger operates entirely in the real world with a one-to-one ratio between expert effort and training trajectories makes comprehensive out-of-distribution (OOD) coverage impractical. Digital Twin (DT) techniques can scale data generation, but when applied to DAgger data without modification, they ignore the spatial and temporal failure patterns that DAgger rollouts reveal, leaving policies vulnerable precisely where and when they fail most. We propose Twin-DAgger, which treats each real-world intervention as simultaneously a spatial probe identifying failure-prone workspace regions and a temporal prior marking critical deviation moments. Twin-DAgger exploits these signals through two targeted augmentation mechanisms: difficulty-based stratified sampling concentrates synthetic data generation on high-failure-rate regions, and intervention-focused trajectory warping perturbs trajectories at each intervention onset to simulate a distribution of near-failure states while preserving the expert's corrective recovery. On real-world manipulation tasks, Twin-DAgger matches conventional DAgger performance using only 15% human interventions and outperforms failure-agnostic DT baselines by 20% success rate under equal data budgets, demonstrating that generating data where and when the policy fails, rather than generating more data uniformly, is the critical driver of sample-efficient robustness.",
+     "published": "2026-12-21",
+     "comment": "Accepted to ECCV 2026",
+     "score": 12.1,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "ECCV",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We propose Twin-DAgger, which treats each real-world intervention as simultaneously a spatial probe identifying failure-prone workspace regions and a temporal prior marking critical deviation moments. On real-world manipulation tasks, Twin-DAgger matches conventional DAgger performance using only 15% human interventions and outperforms failure-agnostic DT baselines by 20% success rate under equal data budgets, demonstrating that generating data where and when the policy fails, rather than generating more data uniformly, is the critical driver of sample-efficient robustness.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.34004",
+     "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+     "authors": [
+      "Heqing Yang",
+      "Yang Yi",
+      "Zitong Bai",
+      "Xuanyu Yin",
+      "Fengjiao Chen",
+      "Zhe Tang",
+      "Qi Lv",
+      "Minzhe Niu",
+      "Ziwen Wang",
+      "Xuezhi Cao",
+      "Linjiang Huang",
+      "Si Liu"
+     ],
+     "url": "https://arxiv.org/abs/2612.34004",
+     "abstract": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived from real human activities to help embodied intelligence transfer from the laboratory to the real-world works. In the few-shot track, we fine-tune models on 10 human demonstrations for each of 95 tasks. The zero-shot track provides no demonstrations. In the ICL track, the model observes one human or robot demonstration at test time without updating its parameters. Beyond success rate, EmbodiGrade measures safety score, execution quality, latency, and Inertia-Weighted Displacement Error (IWDE), an open-loop metric that matches closed-loop model rankings with a Pearson correlation of above 0.90 on both simulation and real-robot datasets. Evaluating 21 models in controlled generalization settings, EmbodiGrade-Lab identifies new object positions and actions as the most challenging dimensions, whereas background, camera, and embodiment perturbations are handled comparatively well. EmbodiGrade-Real shows that real-world tasks remain demanding for VLM agents in terms of completion, safety and efficiency. Further, we verify the validity of human-data scaling, whose gains come from visual supervision together with data curation to enlarge the data pool from lower-quality data.",
+     "published": "2026-12-21",
+     "comment": "41 pages, including supplementary material",
+     "score": 12.0,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 1,
+      "data": 4
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.32619",
+     "title": "SlotWorld: A Fast Object-Centric World Model for Robot Learning",
+     "authors": [
+      "Liangguang Zhou",
+      "Charles Cheng Ji",
+      "Tianxing Zhou",
+      "Lerrel Pinto",
+      "Nicklas Hansen",
+      "Irmak Guzey"
+     ],
+     "url": "https://arxiv.org/abs/2612.32619",
+     "abstract": "World models let robots plan and learn policies without costly trials on real hardware. Existing world models typically learn dynamics on top of a frozen visual representation that was never trained to be predictable, and are either too slow for policy learning or inaccurate over long horizons. We present SlotWorld, a world model that represents every frame with a few object slots and learns them jointly with their action-conditioned dynamics, predicting hundreds of steps from a single frame. This small object-centric state makes its rollouts up to two orders of magnitude faster than prior world models, fast enough to run as a real-time interactive simulator on a consumer GPU. SlotWorld predicts long rollouts of real bimanual manipulation and dynamics more accurately than prior world models, and makes reinforcement learning in imagination practical. An air-hockey policy trained inside SlotWorld in 29s beats one trained for over 15 hours inside a state-of-the-art video world model. SlotWorld also supports planning and behavior cloning, and renders 3-D scenes better than a recent 3-D world model.",
+     "published": "2026-12-19",
+     "comment": "Project page, code, and videos: https://slotworld.github.io/",
+     "score": 12.0,
+     "routes": [
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 4
+     },
+     "top_pis": [
+      "lerrel pinto"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present SlotWorld, a world model that represents every frame with a few object slots and learns them jointly with their action-conditioned dynamics, predicting hundreds of steps from a single frame. An air-hockey policy trained inside SlotWorld in 29s beats one trained for over 15 hours inside a state-of-the-art video world model.",
+     "summary_source": "heuristic"
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "papers": [
@@ -5569,190 +5771,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 提出面向变体自动化（VA）的agentic机器人基准设计准则，并实例化为VABAR，基于开源工具和Newton物理引擎构建含标准化任务变化、难度层级、成功指标及人工参考解的仿真评测基准。<br><b>✨ 亮点</b> 覆盖工业、医疗、基础设施3类应用的6个操作任务类，提供33个可泛化技能库，并给出Graph-as-Policy与Isaac Lab Arena两组基线评估。<br><b>💡 启发</b> 可迁移至工业/医疗/基础设施的变体操作评测；以标准化变化、技能库和程序化参考解评估LLM/VLM编码智能体，并关注基准饱和与计算效率。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-06",
-   "papers": [
-    {
-     "id": "arxiv:2611.07881",
-     "title": "TactileLab: Sim-to-Real Dexterous Robot Manipulation with Efficient Shear-Sensitive Tactile Simulation",
-     "authors": [
-      "Yijiong Lin",
-      "Wenhao He",
-      "Toby Jack",
-      "Max Yang",
-      "Haoran Li",
-      "Nathan F. Lepora"
-     ],
-     "url": "https://arxiv.org/abs/2611.07881",
-     "abstract": "Robotic simulators that represent shear within tactile sensing are becoming increasingly important for contact-rich manipulation. However, simulating contact shear with high-fidelity deformable or soft-body simulation is computationally demanding, limiting scalability to large-scale reinforcement learning. Here we introduce \\textit{TactileLab}, a scalable multimodal tactile simulation framework built on IsaacLab, with a particular focus on a new optical-flow-based tactile representation termed \\textit{simulated tactile flow}. Instead of relying on soft-body physics to model shear deformation, TactileLab uses rigid-body simulation to efficiently estimate dense tangential motion at the contact interface, producing tactile flow fields that encode shear-relevant contact dynamics. This flow field complements geometric features from a contact depth field. We further introduce a novel policy architecture for jointly processing long-horizon proprioceptive signals and rich tactile observations. Across multiple contact-rich tasks, policies trained using simulated tactile flow learn efficiently at scale and exhibit emergent contact-aware behaviours. To facilitate sim-to-real policy deployment, we then propose a novel real-to-sim tactile translation method that maps real tactile image streams to simulated tactile flow and depth fields, together with a new tactile data collection method, and validate it across diverse tactile sensor designs. Using this pipeline, we demonstrate real-world deployment on tasks encompassing dual-arm and dexterous in-hand manipulation. Overall, TactileLab provides an end-to-end sim-to-real framework for scalable tactile policy learning, enabling diverse shear-sensitive manipulation across heterogeneous tactile robotic systems.",
-     "published": "2026-11-05",
-     "comment": "",
-     "score": 22.0,
-     "routes": [
-      "learn",
-      "data",
-      "affordance",
-      "tactile"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "tactile": 1,
-      "learn": 3,
-      "data": 3
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出基于IsaacLab的可扩展多模态触觉仿真框架TactileLab，用刚体仿真估计接触界面稠密切向运动生成模拟触觉流而非依赖软体物理，并与接触深度场互补，配套联合处理长时本体信号与触觉观测的策略架构及真实触觉图像到仿真触觉流/深度场的真实到仿真翻译。<br><b>✨ 亮点</b> 在多个富接触任务上实现策略大规模高效学习并涌现接触感知行为，经跨多种触觉传感器设计验证后完成真实世界双臂与灵巧手内操作部署。<br><b>💡 启发</b> 触觉流作为剪切敏感表征可替代高成本软体仿真并支撑大规模强化学习；真实到仿真触觉翻译可打通异构触觉传感器与双臂/灵巧手操作的sim-to-real迁移。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2611.08209",
-     "title": "RoboARCade: Benchmarking Agentic Robot Control",
-     "authors": [
-      "Satvik Sharma",
-      "Hengyuan Hu",
-      "Mihika Kamat",
-      "Dorsa Sadigh",
-      "Jeannette Bohg"
-     ],
-     "url": "https://arxiv.org/abs/2611.08209",
-     "abstract": "Improvements in multi-modal capabilities have enabled agents to act directly as robot policies, a setting we refer to as agentic robot control (ARC). We introduce RoboARCade, a benchmark of long-horizon manipulation tasks across three embodiments designed to test in-context adaptation, memory, and reasoning for precise control. The tasks build on existing open-source benchmarks, which we make harder by widening the range of initial conditions. RoboARCade is easy to use and extend: all tasks run on a single simulation backend, MuJoCo, each task is a self-contained data pack, and agents connect through interchangeable interfaces, so new tasks, agents, and interfaces can be added independently. The benchmark separates leading agents: GPT-6 Astra achieves 49.8% compared with 43.6% for Claude Fable 5.1, leaving substantial room for improvement. Comparing two interfaces, we find that a richer visual interface adds only 1.5 to 6.8 points at 1.7 to 2.3 times the cost. Failures stem mostly from choosing a poor manipulation strategy or executing a good one imprecisely, rarely from misunderstanding the scene, and agents incorrectly claim success on 24% to 39% of attempted subtasks. Agents can also improve without human input: one successful demonstration in context raises Astra's score from 53.5% to 73.0% on a five-task subset, and a prompt the agent writes and revises itself reaches 72.0%. Code, videos and full traces are available at roboarcade.org.",
-     "published": "2026-11-05",
-     "comment": "",
-     "score": 16.4,
-     "routes": [
-      "data",
-      "learn"
-     ],
-     "route_hits": {
-      "learn": 1,
-      "data": 2
-     },
-     "top_pis": [
-      "dorsa sadigh",
-      "jeannette bohg"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出RoboARCade机器人智能体控制基准，以MuJoCo单一后端和自包含数据包承载三种具身的长时程操作任务，并通过扩大初始条件范围提升难度，独立测试上下文适应、记忆与精确控制推理。<br><b>✨ 亮点</b> GPT-6 Astra达49.8%，高于Claude Fable 5.1的43.6%；丰富视觉接口仅提升1.5到6.8分却带来1.7到2.3倍成本，单次上下文示范使Astra在五任务子集从53.5%升至73.0%。<br><b>💡 启发</b> 长时程策略选择与精确执行是主要瓶颈；上下文示范和自写提示可驱动机器人智能体自改进，单后端可扩展基准适合迁移到系统化评测。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2611.07417",
-     "title": "MessyNav: Zero-Shot Navigation via Manipulation in Messy Environments",
-     "authors": [
-      "Kenneth Llontop",
-      "Cherie Ho",
-      "Dylan Zhou",
-      "Anuva Banwasi",
-      "Priya Sundaresan",
-      "Carlota Parés-Morlans",
-      "Jeannette Bohg"
-     ],
-     "url": "https://arxiv.org/abs/2611.07417",
-     "abstract": "Real-world environments are messy, with paths often blocked by everyday objects like chairs and toys, requiring robots to perform interactive navigation by manipulating obstacles to clear a path. Existing methods rely on extensive simulation-based learning or per-scene instructions specifying which objects to avoid or manipulate. They struggle to generalize across novel objects, diverse environments, and varied contexts such as a cart of fragile glassware that should be avoided while an empty one can be pushed. We formalize this problem as open-world interactive navigation and present MessyNav, a zero-shot framework based on vision-language models (VLMs). At its core, MessyNav performs explicit VLM-based affordance reasoning before task planning to decide whether to swipe, pick up, or avoid an object and produce a high-level plan. Evaluated on a mobile manipulator across real-world indoor and outdoor environments, MessyNav improves success rate by 27 percentage points (pp) over the strongest baseline in real-robot trials and achieves statistically significant gains in a larger-scale offline evaluation, without task-specific training.",
-     "published": "2026-11-05",
-     "comment": "CoRL 2026",
-     "score": 13.5,
-     "routes": [
-      "affordance",
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "learn": 1,
-      "data": 1
-     },
-     "top_pis": [
-      "jeannette bohg"
-     ],
-     "orgs": [],
-     "venue": "CoRL",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> MessyNav提出基于视觉语言模型的零样本开放世界交互导航框架，在任务规划前显式进行可供性推理，判断障碍物应推开、拾取还是避开，并生成高层清障计划。<br><b>✨ 亮点</b> 真实移动操作机器人室内外试验中成功率较最强基线提升27个百分点，大规模离线评估也取得统计显著提升且无需任务特定训练。<br><b>💡 启发</b> 杂乱家庭与仓储环境的移动操作清障；将VLM前置可供性推理迁移至开放世界机器人决策。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2611.07229",
-     "title": "Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation",
-     "authors": [
-      "Weiduo Yuan",
-      "Ze Yuan",
-      "Sihan Liu",
-      "Jionghao Wang",
-      "Liang Heng",
-      "Zhenyu Zhao",
-      "Yue Wang"
-     ],
-     "url": "https://arxiv.org/abs/2611.07229",
-     "abstract": "The Universal Manipulation Interface (UMI) enables scalable demonstration collection independently of a specific robot. However, its moving, close-range gripper cameras entangle camera and object motion without a stable external view, leaving the metric geometry needed for precise manipulation implicit in RGB. We introduce Spatial-UMI-Dream, a 5B spatial World Action Model (WAM) pretrained on 605 hours of RGB-D UMI data through two-stage training -- world-only adaptation followed by joint world-action learning -- to jointly predict future RGB, fisheye-aligned metric depth, and actions. Stereo-derived depth makes scene scale and spatial relationships explicit within a unified dual-gripper RGB-D representation. Furthermore, evaluating UMI policies requires testing whether UMI's robot-independent demonstration collection translates into policy generalization across robot embodiments, alongside robustness to environmental changes. We introduce RoboTwin-UMI, a twenty-task simulation benchmark built on RoboTwin with UMI wrist-mounted fisheye observations, enabling controlled, repeatable evaluation of UMI policies under environment and embodiment changes separately and jointly without additional fine-tuning. On RoboTwin-UMI, Spatial-UMI-Dream achieves 79.10% in-domain success and 72.15% under combined embodiment and environment shifts, exceeding the strongest evaluated baseline in each setting by 4.65 and 10.30 percentage points, respectively. It also exhibits the smallest success-rate drop under embodiment transfer among the evaluated policies. In a matched pretraining ablation, RGB-only pretraining leads to a 5.75-percentage-point decrease in in-domain success compared with RGB-D pretraining. Across six real-world tasks, Spatial-UMI-Dream achieves 85.0% average success, exceeding the strongest baseline by 24.2 percentage points. Project page: https://weiduoyuan.com/spatial-umi-dream/",
-     "published": "2026-11-04",
-     "comment": "Project page: https://weiduoyuan.com/spatial-umi-dream/",
-     "score": 12.4,
-     "routes": [
-      "data",
-      "grasp",
-      "learn"
-     ],
-     "route_hits": {
-      "grasp": 1,
-      "learn": 1,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出5B空间世界动作模型Spatial-UMI-Dream，在605小时RGB-D UMI数据上先做世界模型适配、再做世界-动作联合学习，联合预测未来RGB、鱼眼对齐度量深度和动作，并用立体深度显式建模尺度与空间关系；同时构建RoboTwin-UMI以分测环境和本体变化下的UMI策略泛化。<br><b>✨ 亮点</b> RoboTwin-UMI域内成功率79.10%、本体与环境联合迁移72.15%，分别超最强基线4.65和10.30个百分点；真实六任务平均成功率85.0%，超最强基线24.2个百分点；RGB-only预训练较RGB-D域内成功率低5.75个百分点。<br><b>💡 启发</b> 度量深度显式化可用于移动近距相机与腕戴操作；世界-动作联合预训练加跨本体/环境解耦基准可迁移到机器人泛化评测。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2611.08458",
-     "title": "Latent RL Priors for Data-Efficient Dexterous Manipulation",
-     "authors": [
-      "Yixiao Wang",
-      "Peiyi Chen",
-      "Mustafa Mukadam",
-      "Shreekant Gayaka",
-      "Masayoshi Tomizuka",
-      "Son Tran"
-     ],
-     "url": "https://arxiv.org/abs/2611.08458",
-     "abstract": "Learning dexterous manipulation from limited visual demonstrations is challenging because policies must acquire both perceptual grounding and precise control, while reinforcement learning (RL) in simulation can acquire rich control behaviors from large-scale interaction with privileged information. We introduce \\textbf{Latent RL Prior}, a two-stage framework that reuses this control knowledge for data-efficient visual policy learning. During privileged pretraining, we distill large-scale RL rollouts into a flow-matching action decoder conditioned on proprioception and latent task context. During visual adaptation, we freeze the decoder and learn a visual interface that maps images to its latent context using action supervision alone, without privileged labels or latent targets. The same decoder can further be shared across arms by learning coordinated visual contexts for bimanual manipulation. Across three simulated tasks, our method outperforms full-parameter fine-tuning of $π_{0.5}$ and GR00T N1.7 in the low-data regime; on door lifting and bimanual assembly, it surpasses full-data baselines using $10\\times$ and $5\\times$ fewer demonstrations, respectively. Further analysis shows that direct visual-to-latent conditioning improves adaptation performance and training stability over routing visual predictions through the pretrained state encoder. Robustness to unseen mass variation and greater linear accessibility of contact-force information in decoder representations further provide evidence of retained RL-acquired control knowledge. Project website: https://yixiaowang7.github.io/latent-rl-prior-page/.",
-     "published": "2026-11-05",
-     "comment": "",
-     "score": 10.8,
-     "routes": [
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "learn": 3,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": false,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出Latent RL Prior两阶段框架，先把大规模特权RL轨迹蒸馏为以本体感知和潜在任务上下文为条件的流匹配动作解码器，视觉适应时冻结解码器，仅用动作监督学习图像到潜在上下文的视觉接口，并可共享解码器实现双臂协调。<br><b>✨ 亮点</b> 低数据下优于π0.5与GR00T N1.7全参数微调；在开门和双臂装配任务中，分别用少10倍和5倍演示超过全数据基线。<br><b>💡 启发</b> 复用仿真RL控制先验做低数据视觉策略；冻结动作解码器、仅学视觉到潜在上下文接口以降低特权标签依赖；双臂共享解码器与协调潜在上下文。",
      "summary_source": "deepseek"
     }
    ]
