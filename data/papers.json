@@ -1,6 +1,213 @@
 {
- "generated_at": "2026-12-22 14:56",
+ "generated_at": "2026-12-23 14:25",
  "days": [
+  {
+   "date": "2026-12-23",
+   "papers": [
+    {
+     "id": "arxiv:2612.36281",
+     "title": "4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation",
+     "authors": [
+      "Haoming Li",
+      "Yezhou Yang",
+      "Taha Shaheen",
+      "Xuechao Zhang",
+      "Tingyu Zhang",
+      "Heni Ben Amor",
+      "Yu Zhang",
+      "Xu Xie"
+     ],
+     "url": "https://arxiv.org/abs/2612.36281",
+     "abstract": "Tactile sensing is critical for contact-rich manipulation, yet tactile sensors remain costly, fragile, and absent from most robot datasets. We present 4DTac, which lets robot policies perceive and predict contact without tactile hardware by treating touch as 3D geometry. 4DTac introduces three components. (i) A geometry-driven procedure that synthesizes pseudo-tactile signals from object geometry and pose. (ii) A lightweight 3D-aware renderer that infers these signals from camera-derived scene geometry and robot kinematics alone, enabling sensor-free deployment. (iii) A dedicated tactile expert that integrates the rendered signals into a world action model as a 4D tactile modality, jointly predicting tactile dynamics, video, 3D pointmaps, and actions. Without a tactile sensor, adding 4DTac raises the world action model flex-$π$ on the touch-centric UniVTAC benchmark from 78.8% to 82.8%, above the sensor-reading TacDyn-WAM, and a Code-as-Policies pipeline from 64.0% to 97.4%; flex-$π$ + 4DTac reaches 98.7% and 92.3% on LIBERO and LIBERO-Plus. On real tactile data, rendered images keep the open-loop errors of the visuo-tactile policy VTAM far closer to those with its GelSight input than with no contact. Fine-tuned only in a digital twin, flex-$π$ + 4DTac raises zero-shot success over flex-$π$ on a real UR5 arm without tactile sensors from 63.3% to 73.3%.",
+     "published": "2026-12-22",
+     "comment": "25 pages, 11 figures, 18 tables. Project page: https://haoming99.github.io/4DTac",
+     "score": 17.4,
+     "routes": [
+      "tactile",
+      "data",
+      "affordance",
+      "learn"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 2,
+      "learn": 1,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present 4DTac, which lets robot policies perceive and predict contact without tactile hardware by treating touch as 3D geometry.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.36388",
+     "title": "Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation",
+     "authors": [
+      "Zhangcong She",
+      "Teng Long",
+      "Jie Wang",
+      "Mufeng Xu",
+      "Zhiqiang Li",
+      "Pengcheng Zhou"
+     ],
+     "url": "https://arxiv.org/abs/2612.36388",
+     "abstract": "Dexterous tool grasping is purpose-dependent, as the same tool requires different grasps for different tasks and a geometrically valid grasp may still block functional use or become unstable under disturbance. However, reinforcement learning policies for dexterous hands lack functional-use supervision and often fail to learn task-appropriate grasps. Humans instead rely on a demonstrator's grasp to learn new tool use. Inspired by this, we introduce Grasp2Use, which couples a human-guided grasp scorer with reinforcement learning to acquire task-specific functional grasps. The scorer network is trained offline to reward contacts aligned with the human reference via a geometric distance term and penalize mismatched contacts via a learned residual; once trained, it is frozen and used as a plug-in reward module for RL. The frozen scorer transfers zero-shot across MANO, Sharpa, and Wuji hands on 33 OakInk categories. On six articulated tools, it raises the five-cycle actuation success rate under disturbances from 41.9% to 72.5% over the unscored baseline. Different human references also directly steer the learned grasp, with a single Sharpa policy reaching 91.4% switching accuracy under identical initial object poses. Overall, Grasp2Use turns human contact priors into scalable, transferable rewards, offering a practical route toward general dexterous tool manipulation.",
+     "published": "2026-12-22",
+     "comment": "19 pages, 5 figures",
+     "score": 15.4,
+     "routes": [
+      "learn",
+      "grasp",
+      "data"
+     ],
+     "route_hits": {
+      "grasp": 1,
+      "learn": 2,
+      "data": 1
+     },
+     "top_pis": [
+      "qiang li"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> Inspired by this, we introduce Grasp2Use, which couples a human-guided grasp scorer with reinforcement learning to acquire task-specific functional grasps.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.36765",
+     "title": "CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time",
+     "authors": [
+      "Yan Yang",
+      "Tongyu Wei",
+      "Siyuan Zhang",
+      "Xuetao Xing",
+      "Huaxia Xia"
+     ],
+     "url": "https://arxiv.org/abs/2612.36765",
+     "abstract": "Tactile signals provide essential information for precise robotic manipulation. However, differences in sensing modalities and measurable force components make it challenging to construct reusable tactile representations. We propose CAFT (Contact-Anchored Force over Time), a unified tactile representation and encoding framework that learns from heterogeneous sensor data through a shared encoder. CAFT provides a common input interface for calibrated three-axis force estimates from visuotactile sensors and scalar normal-force measurements from piezoresistive arrays. By jointly encoding tactile values and their three-dimensional sensing-site positions over the observed history, CAFT produces tactile tokens that capture the spatial distribution and temporal evolution of contact forces for downstream policy learning. We integrate CAFT into ACT-based and FTP-1 policies and evaluate its effectiveness on the UniVTAC simulation benchmark. On the evaluated simulation task suite, a CAFT-equipped FTP-1 policy achieves an average success rate of 95.33%, exceeding the FTP-1 baseline of 66.67% by 28.67 percentage points. Across three real-world O6 tasks, CAFT + FTP-1 improves the aggregate success rate over FTP-1 from 38.33% to 53.33%. Representation probing further indicates that joint training on calibrated force observations from different tactile sensors yields more informative tactile features. These results demonstrate the effectiveness of CAFT for manipulation and support shared tactile encoding as a reusable interface between heterogeneous sensing technologies and robot policies.",
+     "published": "2026-12-22",
+     "comment": "",
+     "score": 14.4,
+     "routes": [
+      "learn",
+      "data",
+      "tactile"
+     ],
+     "route_hits": {
+      "tactile": 1,
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We propose CAFT (Contact-Anchored Force over Time), a unified tactile representation and encoding framework that learns from heterogeneous sensor data through a shared encoder.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.37085",
+     "title": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
+     "authors": [
+      "Yuxuan Xiao",
+      "Changtong Chen",
+      "Yao Li",
+      "Shuai Shao",
+      "Weikai Shi",
+      "Zhimeng Zhao",
+      "Meng Wang",
+      "Ruoyu Pang",
+      "Jianmin Ji",
+      "Yanyong Zhang"
+     ],
+     "url": "https://arxiv.org/abs/2612.37085",
+     "abstract": "Recent work leverages effective reinforcement learning (RL) strategies to further improve pretrained Vision-Language-Action (VLA) models by steering action noise. However, applying such approaches to contact-rich manipulation faces three practical challenges. First, vision-only noise steering lacks explicit force/torque feedback to capture fine-grained contact dynamics that are important for action noise initialization. Second, directly steering action noise across high-dimensional action spaces and temporal horizons leads to inefficient exploration. Third, low-frequency action chunk generation limits timely responses to high-frequency contact variations during execution. To address these challenges, we propose ForceSteer, a force-aware real-world RL framework that enhances pretrained VLA models through force-guided action noise steering and adaptive compliance control. Specifically, to determine how to steer VLA actions under varying contact conditions, ForceSteer incorporates recent force/torque history alongside visual and proprioceptive observations into the noise initialization. Moreover, to improve exploration efficiency, we introduce an autoregressive noise generation mechanism that decomposes high-dimensional latent noise into consecutive low-dimensional blocks. During execution, to enable timely responses to contact variations, we develop a force-adaptive compliance control strategy that dynamically adjusts action execution using high-frequency force feedback. Additionally, we design force-aware rewards that penalize excessive interaction forces, force fluctuations, and abrupt motions to encourage safe and stable contact behavior. Extensive real-robot experiments on diverse contact-rich manipulation tasks demonstrate that ForceSteer outperforms competing methods in task success rates while reducing peak interaction forces in assembly tasks.",
+     "published": "2026-12-22",
+     "comment": "",
+     "score": 13.0,
+     "routes": [
+      "learn",
+      "affordance"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "learn": 4
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> First, vision-only noise steering lacks explicit force/torque feedback to capture fine-grained contact dynamics that are important for action noise initialization. To address these challenges, we propose ForceSteer, a force-aware real-world RL framework that enhances pretrained VLA models through force-guided action noise steering and adaptive compliance control. Moreover, to improve exploration efficiency, we introduce an autoregressive noise generation mechanism that decomposes high-dimensional latent noise into consecutive low-dimensional blocks.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.36361",
+     "title": "Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs",
+     "authors": [
+      " TRI Raiden Team",
+      "Anthony Liang",
+      "Isabella Huang",
+      "Shun Iwase",
+      "Muhammad Zubair Irshad",
+      "Arsh Tangri",
+      "Chen Xu",
+      "Ge Yan",
+      "Basile Van Hoorick",
+      "Swati Gupta",
+      "Haruki Nishimura",
+      "John Shepherd",
+      "Jonathan Yao",
+      "Patrick Tree Miller",
+      "Aijia Yang",
+      "Thomas Deng",
+      "Cameron Omid Smith",
+      "Derick Seale",
+      "Rodolfo Bravo",
+      "Emma Dixon",
+      "Thomas Nong",
+      "Nicolas Espinosa-Dice",
+      "Edwardo Martinez",
+      "Pavel Tokmakov",
+      "Vitor Campagnolo Guizilini",
+      "Masha Itkina",
+      "Krishna Murthy Jatavallabhula",
+      "Sergey Zakharov"
+     ],
+     "url": "https://arxiv.org/abs/2612.36361",
+     "abstract": "Progress in robot learning relies on collecting demonstrations and evaluating policies, and both demand substantial engineering effort before producing results. We present Raiden, an open-source toolkit for bimanual YAM arms that lowers this cost on both sides. For data collection, it handles camera calibration, multi-modal perception, and teleoperation. For evaluation, it provides policy serving, controlled initial conditions, scoring, and statistically rigorous comparisons. We also present its counterpart, Raiden-Sim, which runs the same pipeline unchanged on a digital twin of the station, so operators can collect demonstrations without robot hardware and policies can be evaluated automatically. We release the twins already tuned to their real stations, along with a benchmark of nine bimanual tasks, each with 200 teleoperated demonstrations. We evaluate two vision-language-action models (VLAs), two world-action models (WAMs), and an agentic vision-language model (VLM) system on all nine tasks, in and out of distribution, totaling 3,150 real rollouts, each repeated in simulation from the same initial condition. Without any simulation finetuning or co-training, the twins agree strongly with real evaluation, with a mean per-task Pearson r of 0.82 for in-distribution initial conditions and 0.86 out of distribution. Pooled over all tasks, the twins also rank the five policies in the same order as the real evaluation. This suggests that Raiden-Sim can identify the most promising policies before real-robot evaluation. Beyond evaluation, the twins let slow agentic systems produce training data for fast policies. Finetuning a VLA on the agent's successful rollouts in simulation raises its real-robot success rate from 13% to 30% while running 9x faster than the agent.",
+     "published": "2026-12-22",
+     "comment": "Project page: https://raiden.tri.global",
+     "score": 12.6,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present Raiden, an open-source toolkit for bimanual YAM arms that lowers this cost on both sides. We release the twins already tuned to their real stations, along with a benchmark of nine bimanual tasks, each with 200 teleoperated demonstrations.",
+     "summary_source": "heuristic"
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "papers": [
@@ -5717,60 +5924,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 提出MR0桌面操作视觉语言动作基础模型，融合1.47亿视觉语言样本与15060小时、12种本体的机器人轨迹，经离散动作token预训练、流匹配跨本体中训练和真实世界后训练对齐多模态表示与机器人行为。提出Rollback，将替换策略片段与人工纠正配对，为CFG-DAgger提供无需价值学习和优势标注的正负监督。<br><b>✨ 亮点</b> RoboTwin 2.0成功率达93.6%，RoboDojo VLA赛道排名第五；真实机器人三任务在匹配HG-DAgger后训练下平均成功率和进度分高于π0.5，Ethernet insertion用Rollback数据训练CFG-DAgger达70%成功率和0.90进度分。<br><b>💡 启发</b> 跨本体统一末端接口与异步动作块合并；Rollback式人机纠正正负监督与事件驱动任务恢复。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-07",
-   "papers": [
-    {
-     "id": "arxiv:2611.06881",
-     "title": "VABAR: A Variational Automation Benchmark for Agentic Robotics",
-     "authors": [
-      "Shuangyu Xie",
-      "Kaiyuan Chen",
-      "Uksang Yoo",
-      "Xinyue Zhu",
-      "Meadow Shen",
-      "Jaimyn Drake",
-      "Eugen Solowjow",
-      "Lionel Gulich",
-      "Alexander Millane",
-      "Rafael Cathomen",
-      "Tuur Stuyck",
-      "Sangeeta Subramanian",
-      "Yichao Pan",
-      "Bruce McGowan",
-      "Michael Benedict",
-      "Linxi Fan",
-      "Yuke Zhu",
-      "Spencer Huang",
-      "Ken Goldberg"
-     ],
-     "url": "https://arxiv.org/abs/2611.06881",
-     "abstract": "For robots to operate reliably in commercial and industrial applications, they must persistently perform specific tasks with known variations in object shape and pose. We call this Variational Automation (VA) to differentiate these settings from fixed automation. Inspired by recent papers on Agentic Robotics, where pretrained LLM and VLM coding agents combine interpretable robot programming with the open-world adaptability of model free policies, we propose a general set of agentic robotics benchmark design criteria that includes accessibility, repeatability, diversity, relevance to agentic robotics and practical applications, physical realizability, resistance to benchmark saturation, and computational efficiency. We instantiate these principles in six manipulation task classes spanning industrial, medical, and infrastructure applications: tool sorting, tool hanging, gear meshing, syringe packing, cable insertion, and cable routing. We introduce the Variational Automation Benchmark for Agentic Robotics (VABAR), an open, easily replicable, simulation-based manipulation benchmark to systematically evaluating agentic robotics systems. Built fully on open-source tools, VABAR features detailed implementations using the Newton physics engine, standardized task variations, difficulty tiers, success metrics, and a library of 33 generalizable skills with human-authored programmatic reference solutions. We provide initial baseline evaluations using an open agentic manipulation harness, Graph-as-Policy (GaP), and Isaac Lab Arena.",
-     "published": "2026-11-04",
-     "comment": "",
-     "score": 14.0,
-     "routes": [
-      "data",
-      "learn"
-     ],
-     "route_hits": {
-      "learn": 1,
-      "data": 2
-     },
-     "top_pis": [
-      "goldberg",
-      "yuke zhu"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出面向变体自动化（VA）的agentic机器人基准设计准则，并实例化为VABAR，基于开源工具和Newton物理引擎构建含标准化任务变化、难度层级、成功指标及人工参考解的仿真评测基准。<br><b>✨ 亮点</b> 覆盖工业、医疗、基础设施3类应用的6个操作任务类，提供33个可泛化技能库，并给出Graph-as-Policy与Isaac Lab Arena两组基线评估。<br><b>💡 启发</b> 可迁移至工业/医疗/基础设施的变体操作评测；以标准化变化、技能库和程序化参考解评估LLM/VLM编码智能体，并关注基准饱和与计算效率。",
      "summary_source": "deepseek"
     }
    ]
