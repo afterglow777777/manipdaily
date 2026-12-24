@@ -1,6 +1,197 @@
 {
- "generated_at": "2026-12-23 14:25",
+ "generated_at": "2026-12-24 14:34",
  "days": [
+  {
+   "date": "2026-12-24",
+   "papers": [
+    {
+     "id": "arxiv:2612.38303",
+     "title": "DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success",
+     "authors": [
+      "Langyong Shi",
+      "Pengfei Wang",
+      "Runru Zhang",
+      "Chengjin Pi",
+      "Yulong Zhao",
+      "Zhengxu Hou",
+      "Shuo Gao",
+      "Wenli Li",
+      "Lingfei Liao",
+      "Qiangang Zhu",
+      "Wei Cheng",
+      "Chaojie Dong",
+      "Xinyi Quan",
+      "Zixin Ye",
+      "Yongchao Huang",
+      "Chunle Gao",
+      "Yi He",
+      "Yuhang Li",
+      "Tongyu Wei",
+      "Zhiyu Sun",
+      "Huaxia Xia",
+      "Xiaoxiao Hu"
+     ],
+     "url": "https://arxiv.org/abs/2612.38303",
+     "abstract": "A robot can prevent an object from falling either by gripping it tightly from the start or by tightening its grip when tactile sensors detect slippage. Task success alone cannot distinguish between these strategies. We introduce DexGauge, a simulation benchmark for evaluating vision-tactile-language-action policies in dexterous manipulation. Seven tasks cover single-hand control, bimanual coordination, and manipulation of deformable objects. We provide 700 scripted demonstrations for two hand designs, LinkerHand L20 and O6. An independent evaluator tracks task progress and detects constraint violations through measurements of contact forces, object motion, and deformation. Across all 11 controllers on the O6 leaderboard, only cup stacking and ball grasping yielded successful trials, leaving success rates unable to distinguish controllers on the remaining five tasks. To examine how policies rely on touch, we conduct paired trials from identical initial states with tactile feedback intact or removed. In ten paired handover trials, an imitation policy never completed the transfer. With tactile feedback, the receiving hand secured the box in every trial. Without it, the two hands never supported the box together. In 20 paired slip recovery trials, removing tactile feedback increased the number of trials reaching every stage from 13 to 15. However, the number of trials with excessive initial grip force also rose from five to 20. The controller passed no trials after tactile feedback was removed, whereas a controller trained without touch passed four. These findings demonstrate how DexGauge reveals differences in manipulation strategies that task success alone cannot capture.",
+     "published": "2026-12-23",
+     "comment": "42 pages, 14 figures, 28 tables",
+     "score": 16.0,
+     "routes": [
+      "data",
+      "grasp",
+      "tactile",
+      "learn"
+     ],
+     "route_hits": {
+      "grasp": 1,
+      "tactile": 1,
+      "learn": 1,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We introduce DexGauge, a simulation benchmark for evaluating vision-tactile-language-action policies in dexterous manipulation.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.38887",
+     "title": "LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery",
+     "authors": [
+      "Jaehyeok Oh",
+      "Yongmyeong Kwon",
+      "Joonhee Ryoo",
+      "Minho Hwang"
+     ],
+     "url": "https://arxiv.org/abs/2612.38887",
+     "abstract": "Inserting a crimped terminal into a connector housing is challenging because the flexible cable deforms and the housing occludes the terminal. A blocked terminal can bend the cable under further pushing. Real-world recovery demonstrations are costly. We present LATCH, a sim-to-real visual-force imitation learning framework for insertion and recovery. We incorporate measured latching force profiles and sensor characteristics into the simulated force signals. Using privileged simulator states, a scripted teacher demonstrates nominal insertion and recovery from deliberately induced failures. We exclude failure-inducing commands from imitation targets but retain image and force histories to teach recovery. A single policy using camera images and the summed axial force at the gripper jaws is trained only on 3,424 simulated demonstrations. LATCH averaged 95.4% latching success across three in-distribution difficulty levels in simulation and succeeded in 19 of 20 real-world trials with varying cable bends and terminal roll errors. From predefined failure states, recovery demonstrations raised latching success from 4.4% to 89.8% in simulation and from 1/15 to 15/15 on the physical robot.",
+     "published": "2026-12-23",
+     "comment": "9 pages, 8 figures. Submitted to IEEE RA-L. Project page (coming soon): https://yongmyeong0225.github.io/latch/",
+     "score": 14.9,
+     "routes": [
+      "data",
+      "grasp",
+      "learn"
+     ],
+     "route_hits": {
+      "grasp": 1,
+      "learn": 1,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "RA-L",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present LATCH, a sim-to-real visual-force imitation learning framework for insertion and recovery.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.38184",
+     "title": "Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping",
+     "authors": [
+      "Xiaodong Li",
+      "Guohui Tian",
+      "Heng Liu",
+      "Yongcheng Cui",
+      "Xuyang Shao",
+      "Mengyang Zhang"
+     ],
+     "url": "https://arxiv.org/abs/2612.38184",
+     "abstract": "Instruction-guided 6-DoF grasping requires translating task-level intent into grasps that are geometrically feasible and functionally appropriate. A task instruction states what the user wants, but does not necessarily specify the functional interaction or object part that a grasp generator must realize. We study spatially grounded affordance conditioning, which resolves image-instruction evidence into a compact, action-resolvable condition before geometric realization. In a staged perception-to-grasping system, semantic correctness alone does not show that the condition is supported by task-relevant spatial evidence, transferring masks or dense visual features carries source-view coordinates into the 3D stage. Our framework derives affordance-part predictions from class-specific activation maps (CAMs) constrained by interaction-mask localization and consistency objectives, tying semantic selection to its supporting spatial evidence. Only the selected condition's coordinate-free identity is mapped to canonical affordance text and passed to the Affordance-Guided Pose Estimation Network (AGPENet). AGPENet re-grounds this condition on the target point cloud before conditional diffusion generates task-compatible 6-DoF grasps. Controlled experiments isolate spatial supervision, evidence-selector coupling, 3D re-grounding, and diffusion conditioning. Under the aligned 3DAP protocol, AGPENet improves mAcc from 59.26% to 68.66% over 3DAPNet and increases grasp coverage from 44.63% to 57.07%. Matched real-robot experiments on a UR3 across four manipulation tasks increase end-to-end success from 27.5% to 87.5%. These results support grounded condition formation and target-frame re-grounding as an effective semantic-to-geometric interface for instruction-guided grasping.",
+     "published": "2026-12-23",
+     "comment": "",
+     "score": 14.4,
+     "routes": [
+      "grasp",
+      "affordance",
+      "learn"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "grasp": 2,
+      "learn": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> Instruction-guided 6-DoF grasping requires translating task-level intent into grasps that are geometrically feasible and functionally appropriate.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.39492",
+     "title": "FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation",
+     "authors": [
+      "Jiaju Yin",
+      "Ke Zhang",
+      "Jie Tan",
+      "Lixin Xu",
+      "Renjing Xu"
+     ],
+     "url": "https://arxiv.org/abs/2612.39492",
+     "abstract": "Dexterous in-hand manipulation policies enable robots to reorient objects without setting them down, a skill needed in everyday tasks such as flipping a pencil to use its eraser. Many existing methods rely on model-free reinforcement learning, but training a policy this way can take hours even for a single object. We present FastWhirl, a pipeline for fast and stable policy learning that uses a differentiable hand-object world model to trace how finger commands affect object motion over several steps. Rapid changes in contact can cause gradients to explode, so we recompute finger positions and velocities relative to the object's surface and clip gradients at each predicted step. To improve generalization to unseen objects, we train the policy with two world models and give more weight to the lower predicted return. On a single NVIDIA RTX 5090, FastWhirl reaches a 90% goal success rate in simulation after 28.7 minutes of single-object training and 3.09 hours of multi-object training. Our universal policy transfers zero-shot from simulation to a physical robotic hand and reliably reorients objects of different shapes.",
+     "published": "2026-12-23",
+     "comment": "9 pages, 9 figures, 6 tables. Project page: https://fastwhirl.github.io/",
+     "score": 14.3,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [
+      "nvidia"
+     ],
+     "venue": "",
+     "quant": true,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present FastWhirl, a pipeline for fast and stable policy learning that uses a differentiable hand-object world model to trace how finger commands affect object motion over several steps.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.38039",
+     "title": "Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks",
+     "authors": [
+      "Jibao Yuan",
+      "Zixiang Zhao",
+      "Wensong Xu",
+      "Shaofei Chen"
+     ],
+     "url": "https://arxiv.org/abs/2612.38039",
+     "abstract": "6-DoF grasping in clutter requires both pose generation and quality estimation. Modern detectors achieve strong pose generation, yet inaccurate quality estimation remains the primary bottleneck to reliable execution. While post-hoc re-ranking alleviates this bottleneck, existing methods rely on detector-specific pose distributions, which limits generalization. We develop GENRE, an efficient, scalable multi-detector training and benchmarking framework. Within GENRE, we propose GE-HGN, a lightweight, plug-and-play generalist estimator that models gripper-surface geometry with an equivariant heterogeneous graph network. On GraspNet-1Billion, it beats 18 baselines and raises average precision (AP) by +13.7/+11.1 on RealSense/Kinect. On EconomicGrasp, it adds +11.3/+11.0 to 63.3/56.2. In zero-shot transfer, it gains +14.8/+10.7 on unseen detectors, +4.6/+4.4 on GraspClutter6D, and +14.3% in real-world success.",
+     "published": "2026-12-22",
+     "comment": "35 pages, 23 figures. Code: https://github.com/Minakanmi-Yuki/GenRe",
+     "score": 13.8,
+     "routes": [
+      "grasp",
+      "data"
+     ],
+     "route_hits": {
+      "grasp": 4,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We develop GENRE, an efficient, scalable multi-detector training and benchmarking framework. Within GENRE, we propose GE-HGN, a lightweight, plug-and-play generalist estimator that models gripper-surface geometry with an equivariant heterogeneous graph network.",
+     "summary_source": "heuristic"
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "papers": [
