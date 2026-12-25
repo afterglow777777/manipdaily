@@ -1,6 +1,192 @@
 {
- "generated_at": "2026-12-24 14:34",
+ "generated_at": "2026-12-25 14:47",
  "days": [
+  {
+   "date": "2026-12-25",
+   "papers": [
+    {
+     "id": "arxiv:2612.41132",
+     "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+     "authors": [
+      "Xing Liu",
+      "Jun Wan",
+      "Haochen Liu",
+      "Zhenyu Zou",
+      "Yunlong Dong"
+     ],
+     "url": "https://arxiv.org/abs/2612.41132",
+     "abstract": "Dexterous trajectories learned by reinforcement learning in simulation often fail on the real robot because of small contact and alignment errors. They are easy to see but hard to turn into corrections of a high-dimensional joint trajectory. We present COLD, which corrects such trajectories with a large language model and human feedback, without retraining the policy. In each iteration, the robot replays the current trajectory open loop, and the operator says in one or two sentences what went wrong. The model analyzes the recorded video, point clouds, and joint data, finds the cause, and outputs a checked change of the trajectory. We demonstrate COLD on a long-horizon, contact-rich assembly task with a 7-DoF arm and a 16-DoF hand: the robot grasps a table leg, aligns and inserts it, releases and repositions the hand, and screws the leg in. Success is difficult because a small error in one stage can make all later stages fail. Seven edits, with a total of 40 real runs, extended the trajectory from grasping and carrying to the full 52 s task. Within two of these edits, insertion improved from 0/5 to 3/3 runs. The robot first completed the whole task 2 h 24 min after the first trial, turning the leg by about 460 degrees and leaving it 3.6 degrees from vertical. These results demonstrate the broad potential of large language models for solving the sim-to-real problem of reinforcement learning in long-horizon dexterous manipulation.",
+     "published": "2026-12-24",
+     "comment": "",
+     "score": 17.0,
+     "routes": [
+      "data",
+      "learn",
+      "affordance",
+      "grasp"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "grasp": 1,
+      "learn": 2,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present COLD, which corrects such trajectories with a large language model and human feedback, without retraining the policy. We demonstrate COLD on a long-horizon, contact-rich assembly task with a 7-DoF arm and a 16-DoF hand: the robot grasps a table leg, aligns and inserts it, releases and repositions the hand, and screws the leg in. The robot first completed the whole task 2 h 24 min after the first trial, turning the leg by about 460 degrees and leaving it 3.6 degrees from vertical.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.41434",
+     "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+     "authors": [
+      "Sooyoung Kim",
+      "Nicolas Dickenmann",
+      "Sai Haneesh Allu",
+      "Daniel Wu",
+      "Jack Xu",
+      "Ankit Goyal"
+     ],
+     "url": "https://arxiv.org/abs/2612.41434",
+     "abstract": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code for perception, motion planning and grasping. During a task, it plans each second of motion for all 57 joints of the Proception 1 robot from camera images and joint measurements, and then observes the result. To study such agents under controlled conditions, we introduce RoboLab-Dex, which places a simulated Proception 1 in the 120 tasks of the RoboLab-120 benchmark. ProDigi solves 110 of these tasks (91.7%), and 113 (94.2%) with scoring corrections, compared with 89.2% for the best published result on RoboLab-120, which uses the original single-arm robot with a parallel-jaw gripper. Ablation studies show that preparation and a movable waist contribute most to this result, and that a newer model helps more than additional reasoning. On the physical robot, ProDigi succeeds zero-shot in 12 of 15 trials across five tasks, including sorting waste and stacking bowls.",
+     "published": "2026-12-24",
+     "comment": "18 pages, 11 figures, 5 tables. Technical report. First three authors contributed equally",
+     "score": 15.4,
+     "routes": [
+      "grasp",
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "grasp": 2,
+      "learn": 1,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present ProDigi, an agentic policy for bimanual dexterous manipulation. To study such agents under controlled conditions, we introduce RoboLab-Dex, which places a simulated Proception 1 in the 120 tasks of the RoboLab-120 benchmark.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.40558",
+     "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+     "authors": [
+      "Bo Yin",
+      "Jingyun Chang",
+      "Yifan Chen",
+      "Kaiyou Song"
+     ],
+     "url": "https://arxiv.org/abs/2612.40558",
+     "abstract": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging. Action-level supervision provides only indirect guidance on how tactile features should modify the policy's predictions. We introduce Surrogate-Guided Tactile Residual Learning (SuTaR), a post-training method that constructs explicit supervision for tactile residuals. SuTaR reuses a frozen pretrained tactile encoder and integrates its features through lightweight adapters that add contact-conditioned residuals to intermediate action-expert features. During training, a response surrogate predicts how candidate residual modifications change the policy's flow-velocity prediction and guides a search for modifications that reduce prediction error. The current policy verifies the selected candidates, and only residuals from candidates that reduce the error become supervision targets for the adapters. The surrogate is used only during training; deployment runs the adapted policy directly. Across six UniVTAC simulation tasks, SuTaR achieves mean success rates of 72.0% with GR00T and 69.0% with SmolVLA, improving over the corresponding baselines by 24.7 and 41.8 percentage points, respectively. Across three real-robot tasks, SuTaR achieves 62.7% mean success, compared with 49.3% for tactile residual adaptation trained without surrogate guidance and 26.7% for GR00T.",
+     "published": "2026-12-24",
+     "comment": "",
+     "score": 15.4,
+     "routes": [
+      "learn",
+      "affordance",
+      "tactile",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 1,
+      "learn": 2,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We introduce Surrogate-Guided Tactile Residual Learning (SuTaR), a post-training method that constructs explicit supervision for tactile residuals.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.40330",
+     "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+     "authors": [
+      "Chang Liu",
+      "Sibo Tian",
+      "Jiuzhou Lei",
+      "Xiao Liang",
+      "Minghui Zheng"
+     ],
+     "url": "https://arxiv.org/abs/2612.40330",
+     "abstract": "Robotic manipulation in industrial practice, such as disassembly of end-of-life (EoL) products, must handle product variation and perform precise, contact-rich operations. Vision-language-action (VLA) policies perform well in familiar scenes, but they generalize poorly to unseen products and configurations. While frontier models such as GPT-6.2 Astra can generalize and control robots directly, they are slow, costly, and inaccurate for high-precision tasks. Recent work uses frontier models to harness other post-trained policies or applies recursive self-improvement (RSI) to advance direct control, but mainly on daily-life tasks in simulation and with multimodal information, such as depth and force sensing. We introduce STARS*, a staged agentic system that brings this self-improvement directly to precise manipulation in an industrial task, motherboard disassembly on a real robot, without simulation. Practicing on one source board, STARS* uses GPT-6.2 Astra to progressively write and recursively revise a library of notes in words and routines in code. The library builds spatial understanding from only RGB views and the robot state, guided by measured pose errors, while the contact-rich code-based skill for each component kind is generated from one human demonstration. Claude Fable 5.2 audits the whole RSI process for information leakage before the library is frozen. A new Astra with the frozen library then brings the gripper to the start pose of the code-based skill within millimeter tolerances. STARS* reaches the start pose in 100% of approaches on the source board and in 64.6% on five unseen boards, while spending 50% fewer tokens per successful task than direct control by the same model.",
+     "published": "2026-12-24",
+     "comment": "",
+     "score": 15.4,
+     "routes": [
+      "learn",
+      "affordance",
+      "grasp",
+      "tactile",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "grasp": 1,
+      "tactile": 1,
+      "learn": 2,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We introduce STARS*, a staged agentic system that brings this self-improvement directly to precise manipulation in an industrial task, motherboard disassembly on a real robot, without simulation.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.40583",
+     "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
+     "authors": [
+      "Mingrui Yu",
+      "Yufei Jia",
+      "Hao-Fang Cheng",
+      "Changhao Wang",
+      "Yongpeng Jiang",
+      "Shuqi Zhao",
+      "Yixiao Wang",
+      "Masayoshi Tomizuka"
+     ],
+     "url": "https://arxiv.org/abs/2612.40583",
+     "abstract": "Physics-based retargeting turns human demonstrations into physically feasible robot interactions, enabling scalable data generation for dexterous manipulation. To address the high-dimensional, nonconvex optimization problem of contact-rich hand-object interactions, existing methods have introduced increasingly complex training mechanisms, such as dynamics curricula and various forms of contact supervision, that reshape or augment the problem. But are these mechanisms truly necessary, or even beneficial? To examine this question, this abstract revisits what makes retargeting difficult to solve. We identify two aspects that can largely be addressed before reinforcement learning (RL): preserving hand-object spatial relationships across embodiments and determining the actions needed to track the resulting motion under robot dynamics. Addressing both provides favorable starting points for RL in state and action spaces, respectively, yet existing methods tend to focus on the former. Guided by this insight, we develop from the ground up a streamlined retargeting framework, LeanRetarget, that builds on well-designed kinematic and actuator-aware action references, leaving RL to focus on contact interactions and feedback corrections without elaborate training mechanisms. We evaluate it on 50 diverse and challenging hand-object interaction sequences from the DexRetargetBench benchmark. Despite its simplicity, LeanRetarget achieves a 100% success rate, substantially outperforms existing methods in tracking accuracy and action quality, and is 10x faster than the RL baselines. Our findings suggest that improving the starting point for learning can make the underlying problem substantially easier to solve, offering a simpler and more effective alternative to adding complexity to the learning process itself.",
+     "published": "2026-12-24",
+     "comment": "Project page: https://lean-retarget.github.io/",
+     "score": 14.8,
+     "routes": [
+      "affordance",
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 2,
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> Guided by this insight, we develop from the ground up a streamlined retargeting framework, LeanRetarget, that builds on well-designed kinematic and actuator-aware action references, leaving RL to focus on contact interactions and feedback corrections without elaborate training mechanisms. Despite its simplicity, LeanRetarget achieves a 100% success rate, substantially outperforms existing methods in tracking accuracy and action quality, and is 10x faster than the RL baselines.",
+     "summary_source": "heuristic"
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "papers": [
@@ -5961,160 +6147,6 @@
      "solid": false,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 编码智能体通过在多样物体几何的物理仿真中迭代学习，自主生成并细化从交接、倾倒到推拨、鲁棒抓取与感知、薄物体操作及恢复的翻转策略，并将高层策略选择与反应控制整合为图式代码。<br><b>✨ 亮点</b> 任务成功率由24.7%提升至95.0%，且图式代码在物理机器人上实现多阶段物体翻转。<br><b>💡 启发</b> 仿真迭代自学习与图式代码策略调度；工业零件检测、装配和工具使用中的多样物体翻转。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-09",
-   "papers": [
-    {
-     "id": "arxiv:2611.09036",
-     "title": "ToolDex: An Ego-Exo Human Demonstration Dataset for Creative Physical Tool Use",
-     "authors": [
-      "Mohamed Elmoghany",
-      "Kehan Li",
-      "Ruoqu Chen",
-      "Tarun Chiruvolu",
-      "Shutong Zhang",
-      "Ryan Wang",
-      "Stephen Tian",
-      "Yaru Niu",
-      "Michelle Guo",
-      "Ding Zhao",
-      "Weiyu Liu",
-      "Mengdi Xu",
-      "Li Fei-Fei",
-      "Jiajun Wu"
-     ],
-     "url": "https://arxiv.org/abs/2611.09036",
-     "abstract": "Creative tool use is a fundamental human capability and an important step toward general-purpose embodied intelligence. It requires agents to reason about object affordances, physical constraints, and manipulation strategies, especially when standard tools are unavailable. However, progress in this area is limited by the lack of real-world datasets that capture human tool-use behavior with sufficient scale, fidelity, and diversity. Existing benchmarks are often simulation-based, focus on simplified interactions, or lack detailed observations and annotations. We introduce ToolDex, a large-scale egocentric-exocentric (ego-exo) human demonstration dataset for creative physical tool use. ToolDex captures scenarios in which humans select, adapt, and repurpose available objects as tools. Using synchronized egocentric cameras and eight exocentric cameras, the dataset provides high-fidelity multi-view observations and rich annotations for hands, tools, target objects, and their deformable interactions. Beyond data collection, we establish a benchmark suite characterizing three core capabilities: physical tool-use reasoning, sparse-view 3D and 4D reconstruction, and robot policy learning. ToolDex provides a foundation for studying human tool-use behavior and developing embodied agents that can adaptively use tools in complex real-world environments. Dataset visualizations and benchmarking results are available at https://tooluse-dataset.github.io/.",
-     "published": "2026-11-06",
-     "comment": "",
-     "score": 20.0,
-     "routes": [
-      "data",
-      "learn",
-      "affordance"
-     ],
-     "route_hits": {
-      "affordance": 1,
-      "learn": 2,
-      "data": 3
-     },
-     "top_pis": [
-      "li fei-fei",
-      "jiajun wu"
-     ],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 构建ToolDex大规模自我中心-外中心人类演示数据集，采集人类选择、改造和再利用现成物体作工具的创意物理工具使用行为，并提供1路自我中心与8路外中心同步多视角观测及手、工具、目标物和可变形交互标注。<br><b>✨ 亮点</b> 以1个自我中心加8个外中心相机提供高保真多视角数据，并建立覆盖物理工具使用推理、稀疏视角3D/4D重建和机器人策略学习的三类基准。<br><b>💡 启发</b> 真实复杂环境中的自适应工具选择与改造；多视角ego-exo演示用于3D/4D重建和机器人策略学习。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2611.08939",
-     "title": "RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation",
-     "authors": [
-      "Ke Zhang",
-      "Lixin Xu",
-      "Ziyi Wang",
-      "Xiyue Dong",
-      "Jie Tan",
-      "Lianghu Shao",
-      "Xianpeng Wang",
-      "Chuanyu Li",
-      "Renjing Xu"
-     ],
-     "url": "https://arxiv.org/abs/2611.08939",
-     "abstract": "We present RevoSim, a scalable and high-fidelity multimodal tactile simulator for the BrainCo Revo3 hand that jointly models 285 piezoresistive taxels and five visuotactile fingertips. RevoSim efficiently generates synchronized pressure, depth, RGB, and marker-displacement observations; on a single RTX 5090, its depth-conditioned marker-displacement configuration supports up to 4,096 parallel environments. We train in-hand manipulation and grasping policies entirely in simulation, establishing a foundation for future sim-to-real transfer. Project page: https://braincotech.github.io/RevoSim-web/.",
-     "published": "2026-11-06",
-     "comment": "",
-     "score": 17.0,
-     "routes": [
-      "data",
-      "grasp",
-      "tactile",
-      "learn"
-     ],
-     "route_hits": {
-      "grasp": 1,
-      "tactile": 1,
-      "learn": 1,
-      "data": 3
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": false,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出面向BrainCo Revo3手的可扩展高保真多模态触觉仿真器RevoSim，联合建模285个压阻触觉单元和5个视触觉指尖，并同步生成压力、深度、RGB与标记位移观测。<br><b>✨ 亮点</b> 在单张RTX 5090上，深度条件标记位移配置支持最多4096个并行环境，并完全在仿真中训练手内操作与抓取策略。<br><b>💡 启发</b> 多模态触觉仿真支撑大规模并行强化学习；为视触觉传感器建模和仿真到现实迁移提供可复用管线。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2611.08577",
-     "title": "Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation",
-     "authors": [
-      " Meituan Robotics Team",
-      "Caicheng Wang",
-      "Chen Zhao",
-      "Chengpeng Jin",
-      "Duo Xu",
-      "Fengjiao Chen",
-      "Guanglu Wan",
-      "Heqing Yang",
-      "Jia Wang",
-      "Jiacong Zhou",
-      "Jie Hu",
-      "Jiyuan Ru",
-      "Lingfeng Zhang",
-      "Linjiang Huang",
-      "Manyuan Zhang",
-      "Ningchu Liu",
-      "Shijie Zhou",
-      "Si Liu",
-      "Shuo Li",
-      "Tianyi Zhang",
-      "Xi Zhang",
-      "Xin Chen",
-      "Xuezhi Cao",
-      "Xunliang Cai",
-      "Yanbin Zeng",
-      "Yang Yang",
-      "Yang Yi",
-      "Yanli Tan",
-      "Yifu Xu",
-      "Yimeng Jia",
-      "Yuchen Tang",
-      "Yuchen Xie",
-      "Yuxiang Zheng",
-      "Zerwei Chng",
-      "Zilong Huang",
-      "Zipeng Ye",
-      "Ziyuan Qin",
-      "Ziqin Wang"
-     ],
-     "url": "https://arxiv.org/abs/2611.08577",
-     "abstract": "We present Meituan-Robotics-0 (MR0), a vision-language-action foundation model and embodied-agent system for stationary-base desktop manipulation. MR0 combines 147 million vision-language samples with 15,060 hours of curated robot trajectories spanning 12 embodiments. A three-stage training recipe aligns multimodal representations with robot behavior through discrete action-token pre-training, transfers these priors to continuous cross-embodiment control through flow-matching mid-training, and adapts the policy through real-world post-training. We introduce Rollback, which pairs replaced policy segments with human corrections to provide positive and negative supervision for CFG-DAgger without value learning or advantage labeling. A unified end-effector interface supports heterogeneous embodiments, while asynchronous action-chunk merging maintains smooth execution under variable inference latency. An event-driven agent maintains persistent task events and reassesses plans when progress or feasibility changes, enabling cross-task retrieval and conditional task resumption. MR0 achieves 93.6% success on RoboTwin 2.0 and ranks fifth in the RoboDojo VLA track. Under matched HG-DAgger post-training, MR0 achieves higher average success rate and progress score than $π_{0.5}$ across three real-robot tasks. On Ethernet insertion, CFG-DAgger trained with Rollback data reaches 70% success and a progress score of 0.90. Qualitative agent deployments demonstrate cross-task event retrieval and recovery from temporarily unsatisfied task conditions.",
-     "published": "2026-11-05",
-     "comment": "25 pages. Project page: https://meituan-robotics.github.io/Meituan-Robotics-0/ ; Code: https://github.com/Meituan-Robotics/Meituan-Robotics-0",
-     "score": 13.6,
-     "routes": [
-      "learn"
-     ],
-     "route_hits": {
-      "learn": 4
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 提出MR0桌面操作视觉语言动作基础模型，融合1.47亿视觉语言样本与15060小时、12种本体的机器人轨迹，经离散动作token预训练、流匹配跨本体中训练和真实世界后训练对齐多模态表示与机器人行为。提出Rollback，将替换策略片段与人工纠正配对，为CFG-DAgger提供无需价值学习和优势标注的正负监督。<br><b>✨ 亮点</b> RoboTwin 2.0成功率达93.6%，RoboDojo VLA赛道排名第五；真实机器人三任务在匹配HG-DAgger后训练下平均成功率和进度分高于π0.5，Ethernet insertion用Rollback数据训练CFG-DAgger达70%成功率和0.90进度分。<br><b>💡 启发</b> 跨本体统一末端接口与异步动作块合并；Rollback式人机纠正正负监督与事件驱动任务恢复。",
      "summary_source": "deepseek"
     }
    ]
