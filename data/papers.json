@@ -1,6 +1,257 @@
 {
- "generated_at": "2026-12-29 15:34",
+ "generated_at": "2026-12-30 15:01",
  "days": [
+  {
+   "date": "2026-12-30",
+   "papers": [
+    {
+     "id": "arxiv:2612.46224",
+     "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+     "authors": [
+      "Dahui Gao",
+      "Kewei Shi",
+      "Meishan Guo",
+      "Lu Liu",
+      "Ruonan Wu",
+      "Xiangrui Hou",
+      "Jiayi Zhou",
+      "Chaozhuo Li",
+      "Chenhao Yu",
+      "Yaodong Yang",
+      "Wei Cui",
+      "Bowen Qin",
+      "Xi Wang",
+      "Jiakang Liu",
+      "Wenxuan Song",
+      "Boyuan Chen",
+      "Yuhao Zhang",
+      "Huanran Wang",
+      "Huan Yang",
+      "Shaqi Luo",
+      "Guocai Yao",
+      "Pengwei Wang",
+      "Zhiwei Yu",
+      "Yance Jiao",
+      "Zhe Lin",
+      "Haoyu Zhu",
+      "Guozheng Li",
+      "Bingqing Wei",
+      "Yuanchen Su",
+      "Junyang Shu",
+      "Yuanzhi Liu",
+      "Shuo Zhang",
+      "Yuxuan Zhang",
+      "Ruining Chang",
+      "Tairan Peng",
+      "Jingbin Wang",
+      "Yufei Liao",
+      "Changwen Dong",
+      "Yongtao Wang",
+      "Kongming Liang",
+      "Zheqi He",
+      "Xuejing Li",
+      "Ying Liu",
+      "Jingshu Zheng",
+      "Haiyu Xu",
+      "Wenting Zhang",
+      "Borong Zhang",
+      "Tianlin Huo",
+      "Ziyuan He",
+      "Yuwan Liu",
+      "Zhaoxing Ren",
+      "Chenyang Zhao",
+      "Boning Zhao",
+      "Ruoxuan Feng",
+      "Di Hu",
+      "Wanyue Zhang",
+      "Shuo Ren",
+      "Han Dong",
+      "Zhi Lu",
+      "Yang Yang",
+      "Qiwei Ye",
+      "Chongxuan Li",
+      "Hongyang Li",
+      "Huazhe Xu",
+      "Bo An",
+      "Jun Wang",
+      "Yonghua Lin",
+      "Zhongyuan Wang",
+      "Tiejun Huang"
+     ],
+     "url": "https://arxiv.org/abs/2612.46224",
+     "abstract": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety.",
+     "published": "2026-12-29",
+     "comment": "",
+     "score": 17.0,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 2
+     },
+     "top_pis": [
+      "boyuan chen",
+      "huazhe xu"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR).",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.46176",
+     "title": "Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients",
+     "authors": [
+      "Ziqi Wang",
+      "Bruce Qing Tang",
+      "Lingbo Feng",
+      "Chang Liu",
+      "Zhibo Pang"
+     ],
+     "url": "https://arxiv.org/abs/2612.46176",
+     "abstract": "Contact-rich manipulation with highly compliant tools, such as wiping a surface with a sponge, challenges classical variable impedance control: the tool has nonlinear, hysteretic dynamics that are hard to model precisely. Reinforcement learning requires far more physical trials to tune gains. We adapt impedance online from a budget of 400 physical trials. A compact frozen surrogate reward model maps measured tactile states and candidate stiffness/damping gains to a bounded interaction-quality score. At each stroke boundary, a trust-region step along the model's analytic gradient updates gains for the next stroke, yielding smooth, bounded gain trajectories. A warm start combining a brief physical probe and model search handles expected context shifts, while online updates respond to abrupt changes. On an unseen low-friction surface, the controller recovers near-optimal compliance within roughly six strokes. On a high-friction surface far outside the training range, under identical reward and safety constraints, our bounded update keeps peak normal force about half that of Bayesian optimization and policy learning, which push the manipulator toward the 50 N cutoff. All methods optimize the same physical reward; the difference lies in their update rules. A bounded local gradient step on the fixed reward model keeps gains near the tested region and avoids out-of-distribution extrapolation. By contrast, exploration in acquisition functions and policy extrapolation drive gains toward untested extremes when surface properties change. This mechanism is validated on hardware and calibrated numerical simulations. Compared with trust-region Bayesian optimization, our surrogate achieves comparable performance and safety at much lower computational cost: a constant-time gradient step of about 0.3 ms instead of Gaussian-process refitting whose cost grows cubically with data size.",
+     "published": "2026-12-29",
+     "comment": "Accepted at AAAI 2027. This is the author's version, not the official published version",
+     "score": 15.0,
+     "routes": [
+      "learn",
+      "affordance",
+      "tactile",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 1,
+      "learn": 3,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> Contact-rich manipulation with highly compliant tools, such as wiping a surface with a sponge, challenges classical variable impedance control: the tool has nonlinear, hysteretic dynamics that are hard to model precisely.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.46047",
+     "title": "TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation",
+     "authors": [
+      "Shilin Zhu",
+      "Xincheng Yang",
+      "Haonan Jiang",
+      "Hang Sheng",
+      "Jingyi Wu",
+      "Boyan Li",
+      "Qingdong Xu",
+      "Chengpeng Quan",
+      "Zhengxue Cheng",
+      "Daolin Ma"
+     ],
+     "url": "https://arxiv.org/abs/2612.46047",
+     "abstract": "Contact-rich robotic manipulation depends on touch to resolve contact states that vision alone may fail to reveal. Yet tactile information should not influence control uniformly. Persistent tactile context can represent contact state and interaction progress, whereas tactile-driven local action refinement should be applied selectively. We present TCR-ARM, a vision-language-action policy that realizes this distinction through two tactile interfaces derived from a shared encoder. Compact tactile representations support future latent prediction and provide persistent VLM context for action generation, while spatially dense tactile features adaptively update wrist visual tokens through a learned gate to support local action refinement. Training with both routes always enabled does not explicitly train context to support control without refinement. We therefore introduce route-aware tactile pretraining (RAT), which samples no-tactile, context-only, and full-tactile routes to train tactile context representations with and without tactile-driven action refinement, retaining context whenever refinement is enabled. After pretraining on 1,500 hours of tactile manipulation data and post-training with 100 demonstrations per task, TCR-ARM achieves 70.3% average success across six real-world contact-rich robotic manipulation tasks, outperforming the strongest evaluated baseline by 15.9 percentage points. RAT further improves average success by 10.9 percentage points over full-tactile-only training.",
+     "published": "2026-12-29",
+     "comment": "Accepted at ICLR 2027",
+     "score": 14.3,
+     "routes": [
+      "learn",
+      "affordance",
+      "tactile"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 1,
+      "learn": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "ICLR",
+     "quant": true,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present TCR-ARM, a vision-language-action policy that realizes this distinction through two tactile interfaces derived from a shared encoder. After pretraining on 1,500 hours of tactile manipulation data and post-training with 100 demonstrations per task, TCR-ARM achieves 70.3% average success across six real-world contact-rich robotic manipulation tasks, outperforming the strongest evaluated baseline by 15.9 percentage points.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.45982",
+     "title": "One Action Protocol for All Robots",
+     "authors": [
+      "Fengxiaoxiao Li",
+      "Chao Liang",
+      "Xu Huang",
+      "Yufeng Sun",
+      "Ke Chen",
+      "Jianhuan Lai",
+      "Tianyi Ding",
+      "Jiawen Chen",
+      "Zhipeng Zhang"
+     ],
+     "url": "https://arxiv.org/abs/2612.45982",
+     "abstract": "Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves independently. Today, demonstrations and policies remain coupled to robot-specific action spaces and controllers, forcing costly per-robot adaptation and preventing control advances from benefiting existing upstream models. We present Unified-System0 (US0), a runtime framework that decouples upstream action intent from hardware actuation via an extensible 111D Action Interface. This protocol unifies base motion, body and foot increments, 22-DoF canonical hand shapes, and gripper openings under shared physical conventions, while each robot's System0 maps targets to native commands via bounded whole-body optimization, geometric hand retargeting, and substep feedback. Across arms, multifingered hands, mobile manipulators, quadrupeds, and humanoids in simulation and on hardware, one protocol executes multi-robot teleoperation, egocentric human-to-hardware transfer, cross-hand manipulation, and agile maneuvers from triple jumps to inversions. Holding upstream models fixed, US0 transfers frozen System1 policies zero-shot to three heterogeneous target embodiments on each of two benchmarks, achieving 57.92% mean success on 50 RoboTwin tasks after transfer from ALOHA-AgileX and 36.67% mean skill completion on 10 more demanding whole-body mobile manipulation tasks in BEHAVIOR-1K after transfer from R1 Pro, and supports closed-loop System2 agents across four mobile manipulators. Conversely, upgrading System0 under fixed 111D commands lifts mobile manipulation success on 100 tasks from 38% to 44% by combining steering feedback with collision avoidance and doubles dynamic quadruped pass rates from 50% to 100% without skill regression. Code and benchmarks will be publicly released.",
+     "published": "2026-12-29",
+     "comment": "20 pages, 11 figures, 11 tables",
+     "score": 13.4,
+     "routes": [
+      "data",
+      "grasp",
+      "learn"
+     ],
+     "route_hits": {
+      "grasp": 1,
+      "learn": 1,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present Unified-System0 (US0), a runtime framework that decouples upstream action intent from hardware actuation via an extensible 111D Action Interface.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.45830",
+     "title": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+     "authors": [
+      "Guozhong Luo",
+      "Jun Zhang",
+      "Cheng Ge",
+      "Bing Shen",
+      "Lihui Cheng"
+     ],
+     "url": "https://arxiv.org/abs/2612.45830",
+     "abstract": "A robot following a single instruction may need to track different spatial relations as it grasps, transports, and places an object. We present LongcheerVLA-1, a vision-language-action model that combines layerwise cross-tower conditioning with gaze supervision guided by task prompts. Each of the vision-language backbone's eight full-attention layers supplies keys and values from the observation prefix to a corresponding block in a flow-matching action expert. We train a gaze teacher on robot demonstrations with region annotations for selected frames. Given the same frame, a grasp prompt directs the teacher to the gripper tips and the object, whereas a placement prompt also brings the destination into focus. The teacher generates heatmaps offline to supervise the backbone's text-to-visual attention during training. The policy requires no gaze teacher at inference time. We pretrain on 13,284 hours of human and robot demonstrations and fine-tune the model separately on two simulation benchmarks. LongcheerVLA-1 achieves mean success rates of 98.30% on LIBERO and 68.2% on RoboCasa Panda, exceeding the published results for $π_{0.5}$ by 1.45 and 6.1 percentage points, respectively. The largest gain across the four LIBERO suites occurs on LIBERO-10, where our policy achieves 95.8% success on long-horizon tasks compared with 92.4% for $π_{0.5}$. Pretrained model weights are available at https://huggingface.co/alexanta/longcheervla-1-base.",
+     "published": "2026-12-29",
+     "comment": "8 pages, 3 figures, 4 tables",
+     "score": 12.4,
+     "routes": [
+      "data",
+      "grasp",
+      "learn"
+     ],
+     "route_hits": {
+      "grasp": 1,
+      "learn": 1,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present LongcheerVLA-1, a vision-language-action model that combines layerwise cross-tower conditioning with gaze supervision guided by task prompts.",
+     "summary_source": "heuristic"
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "papers": [
