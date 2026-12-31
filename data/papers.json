@@ -1,6 +1,205 @@
 {
- "generated_at": "2026-12-30 15:01",
+ "generated_at": "2026-12-31 15:05",
  "days": [
+  {
+   "date": "2026-12-31",
+   "papers": [
+    {
+     "id": "arxiv:2612.47745",
+     "title": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner",
+     "authors": [
+      "Lei Huang",
+      "Zihan Zhu",
+      "Tong Ren",
+      "Zhengbo Zou"
+     ],
+     "url": "https://arxiv.org/abs/2612.47745",
+     "abstract": "Video generation models are emerging as scalable robot planners that can be pretrained on internet-scale video data to capture broad physical priors. However, the inverse dynamics that grounds the generated videos to executable robot actions remains challenging. Current works approach this by supervised learning on demonstrations with action labels, intermediate representations like optical flow and depth as a bridge, or random exploration with hindsight relabeling to learn goal-conditioned policies online. However, despite being complemented with heuristic design, such as grasp contact points and object-gripper distances, for grasping primitive, they still struggle with fine-grained behaviors. In this work, we propose IRL4IDM, which uses inverse reinforcement learning to learn an inverse dynamics model from video demonstrations that are originally used to train or finetune video generation models, without relying on any action labels or heuristic design for robot behaviors. We first learn a dense reward function from videos using temporal alignment. Then, we learn the inverse dynamics model by sampling pseudo-subgoals from video demonstrations and training a goal-conditioned policy with learned rewards using online reinforcement learning. Finally, we substitute sampled pseudo-subgoals with model-generated videos for fine-tuning to bridge the domain shift between pseudo-subgoals and synthesized subgoals. We demonstrate the efficacy of our approach in robot manipulation benchmarks, including 5 tasks in Meta-World and 4 tasks in LIBERO, substantially improving the success rates, especially for precise manipulation.",
+     "published": "2026-12-30",
+     "comment": "IROS 2026",
+     "score": 16.5,
+     "routes": [
+      "grasp",
+      "learn",
+      "affordance",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "grasp": 2,
+      "learn": 2,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "IROS",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> In this work, we propose IRL4IDM, which uses inverse reinforcement learning to learn an inverse dynamics model from video demonstrations that are originally used to train or finetune video generation models, without relying on any action labels or heuristic design for robot behaviors. We first learn a dense reward function from videos using temporal alignment. We demonstrate the efficacy of our approach in robot manipulation benchmarks, including 5 tasks in Meta-World and 4 tasks in LIBERO, substantially improving the success rates, especially for precise manipulation.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.47800",
+     "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+     "authors": [
+      "Chak-Wing Mak",
+      "Zewen Yang",
+      "Xiaojie Zhang",
+      "Guanyu Zhu",
+      "Yuhan Rui",
+      "Yu-Kai Wang",
+      "Yinyu Wu",
+      "Chuyao Fu",
+      "Kuangzhi Ge",
+      "Shengjie Gao",
+      "Kevin Zhang",
+      "Xiaowei Chi",
+      "Yike Guo",
+      "Sirui Han",
+      "Shanghang Zhang"
+     ],
+     "url": "https://arxiv.org/abs/2612.47800",
+     "abstract": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation. Evaluating four policy architectures across 48 paired real-sim settings (960 human-scored rollouts), our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success, lower progress in five of six tasks at greater height, and strong real-sim correspondence (Pearson r = 0.880, normalized MMRV 0.1217). TOWER provides a unified, reproducible testbed for studying how policies respond to interaction-induced structural change and supports systematic policy evaluation across reality and simulation. Project materials are available at https://tower-benchmark.com.",
+     "published": "2026-12-30",
+     "comment": "Accepted at ICLR 2027. 44 pages, 22 figures, 23 tables",
+     "score": 16.1,
+     "routes": [
+      "data",
+      "affordance",
+      "learn"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "learn": 1,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "ICLR",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.48606",
+     "title": "MEMI: Reverse-Engineering What Robots Should Remember",
+     "authors": [
+      "Sooyoung Ryu",
+      "Yinpei Dai",
+      "Yilun Du",
+      "Chelsea Finn",
+      "Yuejiang Liu"
+     ],
+     "url": "https://arxiv.org/abs/2612.48606",
+     "abstract": "Long-horizon robotic tasks often require memory, yet identifying what information should be remembered remains a fundamental challenge. Existing approaches typically rely on human-written or model-generated annotations, such as textual summaries or visual keyframes. Unlike demonstrated actions, however, the memories underlying them are not directly observable, making such prescribed annotations potentially suboptimal as training targets. To address this, we introduce MEMI, a framework that casts robot memory modeling as an inverse problem: reasoning backward from demonstrated actions to infer the memories that support them. We constrain this underdetermined problem with three principles: (i) sufficiency, preserving the information needed to reproduce demonstrated actions; (ii) predictability, ensuring that memory can be reliably reconstructed from experience; and (iii) necessity, excluding information irrelevant to downstream actions. We instantiate MEMI using reasoning models in two complementary roles, each guided by its own prompt. An annotator model infers memory targets from complete demonstrations, and a policy model updates memory and predicts actions from its previous memory and current observation. By iteratively refining both prompts from the prediction errors, MEMI enables robot memory to self-improve beyond its initial supervision. Across 16 RoboMME, 5 MIKASA, and 2 real-world tasks, MEMI substantially boosts the performance of reasoning models on history-critical robotic manipulation. MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.",
+     "published": "2026-12-30",
+     "comment": "",
+     "score": 12.6,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 1,
+      "data": 1
+     },
+     "top_pis": [
+      "chelsea finn",
+      "yilun du"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> To address this, we introduce MEMI, a framework that casts robot memory modeling as an inverse problem: reasoning backward from demonstrated actions to infer the memories that support them. MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.48454",
+     "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
+     "authors": [
+      "Xiyue Xu",
+      "Xuanhan Wang",
+      "Taotao Lu",
+      "Duo Peng",
+      "Pengpeng Zeng",
+      "Ying Cheng",
+      "Peng-Fei Zhang",
+      "Yinjie Lei",
+      "Jingkuan Song"
+     ],
+     "url": "https://arxiv.org/abs/2612.48454",
+     "abstract": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut candidates, since no instruction alone can account for that activation. Then, semantic grounding of the instruction-referred region supplies the counter-evidence of what the task actually needs. Guided jointly by this candidate saliency and task-grounded evidence, COPC suppresses the biased response and redirects robot from visual shortcuts to task-relevant objects. Experiments on mainstream RFMs, including vision-language-action models (VLAs) and world-action models (WAMs), show that COPC reduces shortcut-driven attention and significantly improves robustness of existing RFMs in simulation and real-world scenes for reliable robot control.",
+     "published": "2026-12-30",
+     "comment": "",
+     "score": 11.8,
+     "routes": [
+      "learn",
+      "affordance",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 2,
+      "learn": 3,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut candidates, since no instruction alone can account for that activation.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.47051",
+     "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+     "authors": [
+      "Longyan Wu",
+      "Jieji Ren",
+      "Jun Jiang",
+      "Chenghang Jiang",
+      "Xinyu Yang",
+      "Junxi Zhou",
+      "Ziye Wang",
+      "Bangjun Wang",
+      "Ran Huang",
+      "Ningbin Zhang",
+      "Zhenjie Yang",
+      "Hongyang Li",
+      "Guoying Gu"
+     ],
+     "url": "https://arxiv.org/abs/2612.47051",
+     "abstract": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill. A soft hand adaptively accommodates diverse geometries and contact conditions, enabling primitive-based multifinger control. A policy learned from demonstrations guides task execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control required 72% fewer grasping demonstrations than joint-by-joint control. Following online adaptation, SoftSkill achieved 100% grasping success in the original environment (30/30) and six new environments (180/180), remaining robust to physical perturbations. Beyond grasping, SoftSkill reliably completed bookmark-aware page turning (30/30) and safely handled dynamic interactions with water during ingredient rinsing. Project resources are available at https://opendrivelab.com/SoftSkill.",
+     "published": "2026-12-29",
+     "comment": "",
+     "score": 11.6,
+     "routes": [
+      "learn",
+      "grasp",
+      "data"
+     ],
+     "route_hits": {
+      "grasp": 1,
+      "learn": 2,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill.",
+     "summary_source": "heuristic"
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "papers": [
