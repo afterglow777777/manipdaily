@@ -1,6 +1,191 @@
 {
- "generated_at": "2026-12-31 15:05",
+ "generated_at": "2027-01-01 15:28",
  "days": [
+  {
+   "date": "2027-01-01",
+   "papers": [
+    {
+     "id": "arxiv:2612.49752",
+     "title": "DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation",
+     "authors": [
+      "Junhao Wang",
+      "Jianshu Hu",
+      "Shuguang Li",
+      "Xiao Li",
+      "Yutong Ban"
+     ],
+     "url": "https://arxiv.org/abs/2612.49752",
+     "abstract": "Cross-embodiment dexterous grasping requires accommodating morphological differences among different robotic hands. Existing methods are often tied to a specific hand or require hand-specific training, limiting their applications on new hands. We present a cross-embodiment grasp generation framework named DexGenTransfer that uses hand Model with Articulated and Non-rigid defOrmations (MANO) as a canonical hand representation. Given a partial object point cloud, a conditional variational autoencoder (CVAE) with a diffusion decoder generates a MANO grasp. A training-free adaptation pipeline transfers it to a target hand through semantic-landmark fitting and finger-level contact refinement. Across four object datasets and five robotic hands, DexGenTransfer achieves competitive static grasp quality and consistently higher grasp-and-lift success rate than hand-specific baselines, with the best hand reaching an average success rate of 72.10%. We further show that DexGenTransfer enables zero-shot transfer of a gripper policy trained on a single cracker box to 24 unseen objects. Real-robot experiments further demonstrate training-free deployment, achieving a grasp success rate of 76%.",
+     "published": "2026-12-31",
+     "comment": "",
+     "score": 16.6,
+     "routes": [
+      "grasp",
+      "data"
+     ],
+     "route_hits": {
+      "grasp": 4,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We present a cross-embodiment grasp generation framework named DexGenTransfer that uses hand Model with Articulated and Non-rigid defOrmations (MANO) as a canonical hand representation.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.49210",
+     "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+     "authors": [
+      "Haoru Xue",
+      "Tonghe Zhang",
+      "Douglas Chen",
+      "Wenli Xiao",
+      "Chaoyi Pan",
+      "Ziqi Pang",
+      "Toru Lin",
+      "Sumedh Sontakke",
+      "Max Fu",
+      "Ken Goldberg",
+      "Pieter Abbeel",
+      "Rocky Duan",
+      "Peter Chen",
+      "Max Simchowitz",
+      "Shankar Sastry",
+      "Guanya Shi"
+     ],
+     "url": "https://arxiv.org/abs/2612.49210",
+     "abstract": "We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream. Rather than bolting a separate action expert, diffusion head, or tool-calling harness onto a vision-language model, Ora absorbs robot demonstrations directly inside Qwen3.5-9B using five fixed discrete FSQ tokens per five-step 30 Hz bimanual chunk, deciding with its first output token at every 6 Hz step whether to reason in camera-grounded text or act within a 166.7 ms budget. Because reasoning and actions share one vocabulary and exact token likelihoods, mid-training on 13.5k hours of grounded embodied reasoning and vision-language data, VLM-supervised Agentic DAgger, and end-to-end on-policy reinforcement learning (Dr. GRPO) run directly on standard LLM infrastructure (Megatron, Miles, and SGLang). From a single generalist checkpoint with no task-specific fine-tuning, Ora follows unseen human video demonstrations in context, recalls objects seen minutes earlier, recovers from failed grasps, adapts to mid-episode human or VLM steering, and executes dexterous real-world bimanual skills. On independent zero-shot physical benchmarks on bimanual YAM robots (Dec. 2026), Ora is the highest-scoring openweights robot model on RoboColosseum (Open Bimanual YAM track, without fine-tuning) and RoboCurve RoboDojo-RC Tier 1 (53.5% score in 32 s, fastest of 19 tested systems), and anchors the real-time Pareto frontier on XDOF Ember-0 (44.7% subtask completion in 3.1 min at 0.13 s prediction latency). We release model weights, training recipes, inference code, and an interactive playground.",
+     "published": "2026-12-30",
+     "comment": "Paper website: https://ora-omni.github.io",
+     "score": 16.6,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 2,
+      "data": 2
+     },
+     "top_pis": [
+      "abbeel",
+      "goldberg"
+     ],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream. Rather than bolting a separate action expert, diffusion head, or tool-calling harness onto a vision-language model, Ora absorbs robot demonstrations directly inside Qwen3.5-9B using five fixed discrete FSQ tokens per five-step 30 Hz bimanual chunk, deciding with its first output token at every 6 Hz step whether to reason in camera-grounded text or act within a 166.7 ms budget. We release model weights, training recipes, inference code, and an interactive playground.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.49912",
+     "title": "Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving",
+     "authors": [
+      "Parthib Roy",
+      "Wesley Maia",
+      "Ross Greer"
+     ],
+     "url": "https://arxiv.org/abs/2612.49912",
+     "abstract": "Real-world driving data in wildfire smoke are scarce, and testing in these conditions puts drivers at risk. We introduce a closed-loop benchmark in NVIDIA Isaac Sim that pairs clear air with simulated smoke across 18 driving scenarios. These include sharp curves, stalled vehicles, oncoming traffic, and pedestrians. We also generate paired videos with Cosmos-Transfer 2.5. We evaluate seven open driving models and openpilot. Six of the eight systems have a lower Driving Score under smoke, but several failures occur even in clear air. For example, ReCogDrive comes to a near stop without a collision in all 54 clear runs, illustrating how collision counts can conceal premature stalling. To test whether lane information in frozen model representations can improve predicted trajectories, we introduce Lane-Probe Pull (LPP). LPP estimates lateral offset and heading error from hidden states and uses them to correct trajectory curvature. Across 17 scenarios, LPP reduces mean lateral drift for Alpamayo 1.5 by 85.7% in clear air and 83.5% under smoke. For Alpamayo 2 Edge under smoke, drift falls by 62.5%, yet runs with collisions increase from 8 to 24 out of 51. Better lane centering can therefore coincide with more collisions. Code, simulation environments, and a four-camera dataset of 80 driving scenes in clear air and simulated smoke are available at https://github.com/Mi3-Lab/driving-through-weather.",
+     "published": "2026-12-31",
+     "comment": "",
+     "score": 14.9,
+     "routes": [
+      "data",
+      "learn"
+     ],
+     "route_hits": {
+      "learn": 1,
+      "data": 3
+     },
+     "top_pis": [],
+     "orgs": [
+      "nvidia"
+     ],
+     "venue": "",
+     "quant": true,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We introduce a closed-loop benchmark in NVIDIA Isaac Sim that pairs clear air with simulated smoke across 18 driving scenarios. To test whether lane information in frozen model representations can improve predicted trajectories, we introduce Lane-Probe Pull (LPP).",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.50100",
+     "title": "DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation",
+     "authors": [
+      "Shuaijie Li",
+      "Zezhi Liu",
+      "Jiaxing Yin",
+      "Hanqian Luo",
+      "Deyun Qin",
+      "Yupeng Zhou",
+      "Yongchun Fang"
+     ],
+     "url": "https://arxiv.org/abs/2612.50100",
+     "abstract": "Visual demonstrations show how a robot hand moves, but the fingers often obscure where they touch an object. Tactile feedback reveals changes in contact, yet their meaning depends on the task stage. A drop in fingertip force may signal a failing grasp during a lift or a deliberate release after placement. Can a multimodal agent use visuotactile demonstrations to decide when and how to respond to live tactile feedback? We introduce DexTactile-Harness, a framework for visuotactile in-context learning with closed-source multimodal agents. An offline agent analyzes synchronized images, tactile readings, and actions from demonstrations to link contact patterns to task stages. It encodes these patterns in a task package of instructions, references, and tools. During execution, the online agent can consult the package to interpret live tactile feedback and plan its next actions. Under the same standard control-step limit per task, our method achieves 88.5% success on 78 Bench2Dex episodes, compared with the 25.6% reported by RoboRSI. On 220 matched episodes across 11 selected contact-rich DexJoCo2 tasks, we achieve 90.5% success versus 87.3% for visual in-context learning.",
+     "published": "2026-12-31",
+     "comment": "",
+     "score": 13.4,
+     "routes": [
+      "affordance",
+      "tactile",
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "affordance": 1,
+      "tactile": 1,
+      "learn": 1,
+      "data": 1
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": true,
+     "solid": false,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We introduce DexTactile-Harness, a framework for visuotactile in-context learning with closed-source multimodal agents. On 220 matched episodes across 11 selected contact-rich DexJoCo2 tasks, we achieve 90.5% success versus 87.3% for visual in-context learning.",
+     "summary_source": "heuristic"
+    },
+    {
+     "id": "arxiv:2612.49599",
+     "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
+     "authors": [
+      "Zhaoyan Qian",
+      "Yanan Zhou",
+      "Jinhe Tang",
+      "Ruixiao Dai",
+      "Weiming Zhi"
+     ],
+     "url": "https://arxiv.org/abs/2612.49599",
+     "abstract": "Long-horizon bimanual dexterous manipulation requires bimanual coordination of the arms, dexterous control of the fingertips, and task reasoning about task progress. However, a policy learns only what its supervision contains, and each kind of supervision covers only part of these capabilities. Imitation learning reproduces demonstrated coordination but not the in-hand motion that teleoperation fails to show. Reinforcement learning (RL) discovers such motion yet explores a long task poorly. A language-model agent reasons about goals but cannot control the fingers. We hypothesize that assigning each capability to the supervision able to supply it completes tasks that no single kind completes alone. We introduce DexFacet, a capability-factored learning (CFL) paradigm. The agent gives each hand a goal in every stage, imitation learns the demonstrated coordination, and local RL learns the in-hand motion that one hand is missing. On a real robot, DexFacet performs cube brushing, barcode scanning and screwing by alternating imitation and local RL policies.Project website: https://aus.bot/research/dexfacet/",
+     "published": "2026-12-31",
+     "comment": "Project website: https://aus.bot/research/dexfacet/",
+     "score": 13.0,
+     "routes": [
+      "learn",
+      "data"
+     ],
+     "route_hits": {
+      "learn": 3,
+      "data": 2
+     },
+     "top_pis": [],
+     "orgs": [],
+     "venue": "",
+     "quant": false,
+     "solid": true,
+     "relevant": true,
+     "contribution": "<b>🎯 贡献</b> We introduce DexFacet, a capability-factored learning (CFL) paradigm.",
+     "summary_source": "heuristic"
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "papers": [
@@ -6168,129 +6353,6 @@
      "solid": true,
      "relevant": true,
      "contribution": "<b>🎯 贡献</b> 提出 multi-CONDOR，将模仿学习与潜在参考系统一致性损失结合，从示教中学习具有多个离散吸引子或连续吸引目标轮廓的运动基元，并用 Lyapunov 分析保证学习动力学的收敛性。<br><b>✨ 亮点</b> 仿真中轨迹 RMSE 较状态机选择的单目标基元降低约 72%；两目标与三目标任务中初始状态落在目标容差外比例由 StableNODE 的 0.31% 和 7.29% 均降至 0%；Franka 机械臂成功从示教运动实现双把手容器抓取。<br><b>💡 启发</b> 多吸引子与目标流形运动基元；多解操作与抓取任务；Lyapunov 约束下的示教学习与稳定性保证。",
-     "summary_source": "deepseek"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "papers": [
-    {
-     "id": "arxiv:2611.17619",
-     "title": "TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real",
-     "authors": [
-      "Huiwen Han",
-      "Nuo Chen",
-      "Ziyao Zeng",
-      "Dayou Li",
-      "Hao Wang",
-      "Amir Hossein Rahmati",
-      "Xiaoning Qian",
-      "Bangya Liu",
-      "Zhiwen Fan"
-     ],
-     "url": "https://arxiv.org/abs/2611.17619",
-     "abstract": "Human demonstrations are becoming the main source of data for dexterous manipulation, and real-to-sim-to-real pipelines multiply each demonstration in simulation. These pipelines rebuild the interaction from vision, which recovers how the hand moves. Which fingers touch, when, and how hard remain unobserved, because a hand pose shows where each finger stops on the surface rather than how far it is driven to close. This gap is a force gap: on held-out recordings, a hand policy that imitates the observed pose grips with 0.31x the recorded force, and a policy trained on physics replays of vision-tracked poses grips with 1.55x. TouchTwin closes the gap with measured human touch. Each selected TouchScale recording, captured with head and wrist RGB-D cameras and an 880-taxel glove, is rebuilt in MuJoCo. Coding agents write the objects as physics-tested programs, and a per-subject tactile hand replays the interaction with the recorded touch setting the contact and the closing force of each finger. In simulation, a policy trained on touch-grounded replays grips at 0.99x the recorded force and succeeds in 20/20 trials on held-out recordings and 35/36 unseen perturbations; a contact predictor trained on them misses 13% of real contact frames, against 32% for vision-based replays. Each replay also seeds perturbed demonstrations with simulated contact and force labels, rendered as realistic video in new views and scenes.",
-     "published": "2026-11-13",
-     "comment": "",
-     "score": 12.6,
-     "routes": [
-      "data",
-      "tactile",
-      "learn"
-     ],
-     "route_hits": {
-      "tactile": 1,
-      "learn": 1,
-      "data": 3
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": false,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> TouchTwin 用带880-taxel手套和头腕RGB-D采集的真实触觉数据，在MuJoCo中逐条重建人-物交互，并由按受试者建模的触觉手以记录的接触与每指闭合力重放，从而把视觉姿态无法观测的力信息补进 real-to-sim-to-real 流程。<br><b>✨ 亮点</b> 触觉重放训练的策略抓取力为记录值的0.99倍，在留出录制上20/20成功、在未见扰动上35/36成功；触觉数据训练的接触预测器仅漏检13%真实接触帧，视觉重放为32%。<br><b>💡 启发</b> 触觉力标注驱动的可扩展灵巧操作数据生成；接触与力感知策略的仿真到现实迁移；视觉重建与触觉重放互补的多模态机器人学习。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2611.18562",
-     "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
-     "authors": [
-      "Jiaming Tang",
-      "Zhuoyang Zhang",
-      "Junxian Guo",
-      "Fangzhou Zhao",
-      "Yilong Zhao",
-      "Zekai Li",
-      "Xingyang Li",
-      "Yuyang Zhao",
-      "Song Bian",
-      "Zhijian Liu",
-      "Song Han"
-     ],
-     "url": "https://arxiv.org/abs/2611.18562",
-     "abstract": "Robot-use agents (RUAs) have emerged as a promising approach to general-purpose robot control. However, strong performance has so far been achieved only by frontier proprietary models such as GPT-6 Astra and Claude Fable 5.2, whereas open-weight models remain substantially less capable. We show that an open-weight 27B reasoning model can be trained to use real robots natively through reinforcement learning, entirely in simulation and without demonstrations. Like a computer-use agent (CUA), the model observes the environment, reasons in a chain of thought, and generates the next end-effector pose, without any harness. We build a Post-training Engine for Agentic Robotics (PEAR) and use it to train the model on simulated robot tasks at scale with robot-use reinforcement learning (RURL), mirroring how frontier models acquire computer use. We find that the skills acquired in simulation generalize well beyond the training tasks: they transfer to an unseen robot, to the real world, and to novel instructions. After training on LIBERO and RoboDojo in simulation, the model succeeds in 60% of our trials on a real dual-arm robot, whereas the base model succeeds in none. On LIBERO, training raises the success rate from 1.6% to 74.4%, approaching GPT-6 Astra and GPT-6.1 Sol at maximum reasoning effort. Compared with $π_{0.5}$, a vision-language-action model fine-tuned on demonstrations, our model is substantially more robust to changes in the task itself. On LIBERO-Pro, $π_{0.5}$ succeeds in only 0.75% of episodes when assigned a new task in a familiar scene whereas our model succeeds in 57.4%. Finally, the model retains its general capabilities, with no measurable degradation on nine reasoning, coding and vision benchmarks. These results highlight robot-use reinforcement learning as a promising component of foundation-model post-training.",
-     "published": "2026-11-13",
-     "comment": "",
-     "score": 12.4,
-     "routes": [
-      "learn",
-      "data"
-     ],
-     "route_hits": {
-      "learn": 2,
-      "data": 2
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": true,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> 构建PEAR并用机器人使用强化学习RURL，在全仿真、无演示条件下训练开放权重27B推理模型，使其像CUA一样观察环境、链式思考并直接生成末端位姿，无需额外harness即可原生使用真实机器人。<br><b>✨ 亮点</b> 真实双臂机器人任务成功率从基座模型的0提升到60%，LIBERO成功率从1.6%提升到74.4%，LIBERO-Pro上新任务成功率57.4%而π0.5仅0.75%，且九项推理、编程和视觉基准无 measurable 退化。<br><b>💡 启发</b> 仿真到真实、跨机器人和新指令的泛化能力；将RURL作为基础模型后训练组件，用于通用机器人智能体。",
-     "summary_source": "deepseek"
-    },
-    {
-     "id": "arxiv:2611.17394",
-     "title": "Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training",
-     "authors": [
-      "Gongyue Teng",
-      "Yuqing Xie",
-      "Yixian Zhang",
-      "Feng Gao",
-      "Shu'ang Yu",
-      "Jiaji Rao",
-      "Sukai Wang",
-      "Guanghui Ren",
-      "Ya Zhang",
-      "Maoqing Yao",
-      "Yu Wang",
-      "Chao Yu",
-      "Xinlei Chen"
-     ],
-     "url": "https://arxiv.org/abs/2611.17394",
-     "abstract": "Improving a pretrained vision-language-action (VLA) model requires demonstrations that address its weaknesses and provide effective supervision for learning. Coding agents can autonomously generate demonstrations through environment interaction, yet successful execution alone does not ensure effective supervision for VLA learning. We introduce Agentic-Teacher, an autonomous data engine for failure-driven VLA post-training. Given a VLA checkpoint, a task specification, and configured environment tools, the engine analyzes failed rollouts, selects intervention states, and iteratively develops closed-loop code policies through execution feedback. Validated policies become reusable demonstration generators that collect successful continuations from states where the VLA struggles. To make these demonstrations suitable for learning, Agentic-Teacher introduces temporally correlated action noise to broaden state-action coverage, removes idle frames while preserving gripper transitions, and filters trajectories using the frozen base model's flow-matching loss. The resulting demonstrations are combined with successful VLA rollouts for post-training, yielding an updated policy that operates without coding-agent assistance. Agentic-Teacher thus connects the weaknesses of a target VLA to both the generation and curation of its training data. In simulation, it improves $π_0$ success rates from 79.4% to 87.8% on LIBERO-10, from 80.4% to 90.6% on MetaWorld-10, and from 0% to 30.0% across three RoboCasa tasks.",
-     "published": "2026-11-12",
-     "comment": "",
-     "score": 11.4,
-     "routes": [
-      "learn",
-      "grasp",
-      "data"
-     ],
-     "route_hits": {
-      "grasp": 1,
-      "learn": 2,
-      "data": 1
-     },
-     "top_pis": [],
-     "orgs": [],
-     "venue": "",
-     "quant": true,
-     "solid": false,
-     "relevant": true,
-     "contribution": "<b>🎯 贡献</b> Agentic-Teacher是面向VLA后训练的失败驱动自主数据引擎，分析失败回放并选择干预状态，迭代生成闭环代码策略，验证后复用为演示生成器，从VLA失败状态采集成功继续轨迹，并用时间相关动作噪声、去空闲帧保留夹爪转换、冻结基座模型流匹配损失筛选轨迹后与成功回放混合后训练。<br><b>✨ 亮点</b> π0在LIBERO-10成功率从79.4%提升至87.8%，在MetaWorld-10从80.4%提升至90.6%，在三个RoboCasa任务上从0%提升至30.0%。<br><b>💡 启发</b> 失败驱动数据闭环；代码代理演示生成与基座损失筛选可迁移至其他VLA和机器人操作策略的后训练数据构建。",
      "summary_source": "deepseek"
     }
    ]
